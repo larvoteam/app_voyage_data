@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Stations-service (amenity=fuel) d'un pays par Overpass (OpenStreetMap), découpées exactement à la frontière.
+Sortie : une ligne JSON par station : {"i": "n123", "la", "lo", "cc": "DE", "t": {étiquettes utiles}}.
+Usage : python3 overpass.py <code ISO du pays> >> stations.jsonl   (date des données écrite sur la sortie d'erreur)"""
+import json
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+SERVEURS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+UA = "Mundoo-app/1.0 (+https://github.com/larvoteam/app_voyage_data)"
+SKIP = ("name:", "old_name", "alt_name", "official_name:", "brand:", "operator:", "source", "note", "fixme", "FIXME",
+        "check_date", "survey", "wikipedia", "wikimedia", "image", "mapillary", "ref:", "description:")
+
+
+def demande(cc: str) -> dict:
+    q = f'[out:json][timeout:600];area["ISO3166-1"="{cc}"][admin_level=2]->.a;nwr["amenity"="fuel"](area.a);out center tags;'
+    err = None
+    for essai in range(8):
+        url = SERVEURS[essai % len(SERVEURS)]
+        try:
+            req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=700) as r:
+                j = json.load(r)
+            if "remark" in j and "runtime error" in j["remark"]:
+                raise RuntimeError(j["remark"][:200])
+            return j
+        except Exception as e:  # serveur occupé : on essaie le suivant, puis on attend
+            err = e
+            print(f"{cc} : {url} -> {e}", file=sys.stderr)
+            time.sleep(20 * (essai + 1))
+    raise SystemExit(f"{cc} : échec ({err})")
+
+
+def main():
+    cc = sys.argv[1]
+    j = demande(cc)
+    n = 0
+    for o in j.get("elements", []):
+        t = o.get("tags") or {}
+        if t.get("amenity") != "fuel":
+            continue
+        c = o if "lat" in o else o.get("center")
+        if not c:
+            continue
+        tags = {k: v for k, v in t.items() if not k.startswith(SKIP) and k != "amenity"}
+        print(json.dumps({"i": o["type"][0] + str(o["id"]), "la": round(c["lat"], 6), "lo": round(c["lon"], 6), "cc": cc, "t": tags},
+                         ensure_ascii=False, separators=(",", ":")))
+        n += 1
+    print(f"{cc} {(j.get('osm3s') or {}).get('timestamp_osm_base', '')} : {n} stations", file=sys.stderr)
+    if n == 0:
+        raise SystemExit(f"{cc} : aucune station (pays introuvable ?)")
+
+
+if __name__ == "__main__":
+    main()

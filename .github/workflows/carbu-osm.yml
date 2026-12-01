@@ -1,4 +1,4 @@
-# Stations-service d'Europe depuis OpenStreetMap (Geofabrik), pour l'appli Mundoo.
+# Stations-service d'Europe depuis OpenStreetMap (Overpass, découpées aux frontières), pour l'appli Mundoo.
 # Lancé à la main (onglet Actions -> « Stations-service OSM » -> Run workflow) : un fichier par groupe de pays, rangés dans la
 # branche « carbu-brut » (remplacée à chaque fois, sans historique), ensuite découpés en carrés par tools/carburant/europe.py
 # dans le dépôt de l'appli (qui les met dans v2/carbu/ de main).
@@ -12,45 +12,31 @@ permissions:
 jobs:
   extraire:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix:
         include:
-          - lot: de
-            pays: "germany:DE"
           - lot: ouest
-            pays: "great-britain:GB ireland-and-northern-ireland:IE isle-of-man:IM guernsey-jersey:GG faroe-islands:FO iceland:IS portugal:PT azores:PT"
-          - lot: benelux-alpes
-            pays: "netherlands:NL belgium:BE luxembourg:LU switzerland:CH liechtenstein:LI austria:AT monaco:MC andorra:AD malta:MT"
-          - lot: centre
-            pays: "poland:PL czech-republic:CZ slovakia:SK hungary:HU slovenia:SI"
-          - lot: nord
-            pays: "norway:NO sweden:SE finland:FI denmark:DK estonia:EE latvia:LV lithuania:LT"
-          - lot: sud-est
-            pays: "croatia:HR bosnia-herzegovina:BA serbia:RS montenegro:ME kosovo:XK albania:AL macedonia:MK bulgaria:BG greece:GR cyprus:CY moldova:MD ukraine:UA turkey:TR"
+            pays: "DE GB IE IM GG JE FO IS PT NL BE LU CH LI AT MC AD MT"
+          - lot: est
+            pays: "PL CZ SK HU SI NO SE FI DK EE LV LT HR BA RS ME XK AL MK BG GR CY MD UA TR"
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: .github
-      - name: osmium
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
       - name: Extraction
         run: |
           set -euo pipefail
-          T="$RUNNER_TEMP"; mkdir -p sortie
-          for x in ${{ matrix.pays }}; do
-            p="${x%%:*}"; cc="${x##*:}"
-            echo "::group::$p"
-            curl -4 -fsSL --retry 12 --retry-delay 60 --retry-all-errors -o "$T/x.osm.pbf" "https://download.geofabrik.de/europe/$p-latest.osm.pbf"
-            osmium fileinfo -g header.option.osmosis_replication_timestamp "$T/x.osm.pbf" | sed "s/^/$p /" >> sortie/dates.txt || true
-            osmium tags-filter "$T/x.osm.pbf" nwr/amenity=fuel -o "$T/f.osm.pbf" --overwrite
-            osmium export "$T/f.osm.pbf" -f geojsonseq -a type,id -x print_record_separator=false -o "$T/f.geojsonseq" --overwrite
-            python3 .github/carbu/compacte.py "$T/f.geojsonseq" "$cc" >> sortie/stations.jsonl
-            rm -f "$T/x.osm.pbf" "$T/f.osm.pbf" "$T/f.geojsonseq"
-            echo "::endgroup::"
+          mkdir -p sortie
+          for cc in ${{ matrix.pays }}; do
+            python3 .github/carbu/overpass.py "$cc" > "sortie/$cc.part" 2>> sortie/dates.txt && cat "sortie/$cc.part" >> sortie/stations.jsonl || echo "$cc" >> sortie/echecs.txt
+            rm -f "sortie/$cc.part"
+            tail -1 sortie/dates.txt
+            sleep 15
           done
-          wc -l sortie/stations.jsonl; cat sortie/dates.txt
+          wc -l sortie/stations.jsonl; if [ -f sortie/echecs.txt ]; then echo "::warning::Pays en échec : $(cat sortie/echecs.txt | tr '\n' ' ')"; fi
       - uses: actions/upload-artifact@v4
         with:
           name: carbu-${{ matrix.lot }}
@@ -69,9 +55,9 @@ jobs:
       - name: Branche carbu-brut
         run: |
           set -euo pipefail
-          cd brut; ls -R | head -50
+          cd brut
           for d in carbu-*; do mv "$d/stations.jsonl" "${d#carbu-}.jsonl"; mv "$d/dates.txt" "${d#carbu-}.dates.txt" || true; rmdir "$d" || true; done
           ls -la; wc -l *.jsonl
           git init -q -b carbu-brut && git add -A
-          git -c user.name="Mundoo robot" -c user.email="larvoteam@users.noreply.github.com" commit -qm "Stations-service OSM brutes ($(date -u +%F))"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Stations-service OSM brutes ($(date -u +%F))"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" carbu-brut
