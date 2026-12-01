@@ -15,13 +15,17 @@ jobs:
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 4
       matrix:
         include:
-          - lot: ouest
-            pays: "DE GB IE IM GG JE FO IS PT NL BE LU CH LI AT MC AD MT"
-          - lot: est
-            pays: "PL CZ SK HU SI NO SE FI DK EE LV LT HR BA RS ME XK AL MK BG GR CY MD UA TR"
+          - lot: a
+            pays: "DE IM GG JE FO IS MC AD MT LI LU ME XK"
+          - lot: b
+            pays: "GB IE PT NL BE CH AT SI HR BA"
+          - lot: c
+            pays: "PL CZ SK HU NO SE FI DK EE"
+          - lot: d
+            pays: "LV LT RS AL MK BG GR CY MD UA TR"
     steps:
       - uses: actions/checkout@v4
         with:

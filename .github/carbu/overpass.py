@@ -9,7 +9,7 @@ import urllib.parse
 import urllib.request
 
 SERVEURS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
-            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+            "https://overpass.kumi.systems/api/interpreter"]  # pas maps.mail.ru : données de mai 2026
 UA = "Mundoo-app/1.0 (+https://github.com/larvoteam/app_voyage_data)"
 SKIP = ("name:", "old_name", "alt_name", "official_name:", "brand:", "operator:", "source", "note", "fixme", "FIXME",
         "check_date", "survey", "wikipedia", "wikimedia", "image", "mapillary", "ref:", "description:")
