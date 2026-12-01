@@ -1,0 +1,57 @@
+# Stations-service d'Europe depuis OpenStreetMap (Geofabrik), pour l'appli Mundoo.
+# Lancé à la main (onglet Actions -> « Stations-service OSM » -> Run workflow) : un fichier par groupe de pays en sortie
+# (artefacts), ensuite découpés en carrés par tools/carburant/europe.py dans le dépôt de l'appli.
+# Données © contributeurs OpenStreetMap, licence ODbL. France, Espagne, Italie et Roumanie n'y sont pas : l'appli y a les
+# prix officiels. Russie et Biélorussie non plus.
+name: Stations-service OSM
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extraire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lot: de
+            pays: "germany:DE"
+          - lot: ouest
+            pays: "great-britain:GB ireland-and-northern-ireland:IE isle-of-man:IM guernsey-jersey:GG faroe-islands:FO iceland:IS portugal:PT azores:PT"
+          - lot: benelux-alpes
+            pays: "netherlands:NL belgium:BE luxembourg:LU switzerland:CH liechtenstein:LI austria:AT monaco:MC andorra:AD malta:MT"
+          - lot: centre
+            pays: "poland:PL czech-republic:CZ slovakia:SK hungary:HU slovenia:SI"
+          - lot: nord
+            pays: "norway:NO sweden:SE finland:FI denmark:DK estonia:EE latvia:LV lithuania:LT"
+          - lot: sud-est
+            pays: "croatia:HR bosnia-herzegovina:BA serbia:RS montenegro:ME kosovo:XK albania:AL macedonia:MK bulgaria:BG greece:GR cyprus:CY moldova:MD ukraine:UA turkey:TR"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - name: osmium
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - name: Extraction
+        run: |
+          set -euo pipefail
+          T="$RUNNER_TEMP"; mkdir -p sortie
+          for x in ${{ matrix.pays }}; do
+            p="${x%%:*}"; cc="${x##*:}"
+            echo "::group::$p"
+            curl -fsSL --retry 5 --retry-delay 20 -o "$T/x.osm.pbf" "https://download.geofabrik.de/europe/$p-latest.osm.pbf"
+            osmium fileinfo -g header.option.osmosis_replication_timestamp "$T/x.osm.pbf" | sed "s/^/$p /" >> sortie/dates.txt || true
+            osmium tags-filter "$T/x.osm.pbf" nwr/amenity=fuel -o "$T/f.osm.pbf" --overwrite
+            osmium export "$T/f.osm.pbf" -f geojsonseq -a type,id -x print_record_separator=false -o "$T/f.geojsonseq" --overwrite
+            python3 .github/carbu/compacte.py "$T/f.geojsonseq" "$cc" >> sortie/stations.jsonl
+            rm -f "$T/x.osm.pbf" "$T/f.osm.pbf" "$T/f.geojsonseq"
+            echo "::endgroup::"
+          done
+          wc -l sortie/stations.jsonl; cat sortie/dates.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: carbu-${{ matrix.lot }}
+          path: sortie/
+          retention-days: 7
