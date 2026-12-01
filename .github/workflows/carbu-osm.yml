@@ -42,7 +42,7 @@ jobs:
           for x in ${{ matrix.pays }}; do
             p="${x%%:*}"; cc="${x##*:}"
             echo "::group::$p"
-            curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o "$T/x.osm.pbf" "https://download.geofabrik.de/europe/$p-latest.osm.pbf"
+            curl -4 -fsSL --retry 12 --retry-delay 60 --retry-all-errors -o "$T/x.osm.pbf" "https://download.geofabrik.de/europe/$p-latest.osm.pbf"
             osmium fileinfo -g header.option.osmosis_replication_timestamp "$T/x.osm.pbf" | sed "s/^/$p /" >> sortie/dates.txt || true
             osmium tags-filter "$T/x.osm.pbf" nwr/amenity=fuel -o "$T/f.osm.pbf" --overwrite
             osmium export "$T/f.osm.pbf" -f geojsonseq -a type,id -x print_record_separator=false -o "$T/f.geojsonseq" --overwrite
