@@ -1,6 +1,7 @@
 # Stations-service d'Europe depuis OpenStreetMap (Geofabrik), pour l'appli Mundoo.
-# Lancé à la main (onglet Actions -> « Stations-service OSM » -> Run workflow) : un fichier par groupe de pays en sortie
-# (artefacts), ensuite découpés en carrés par tools/carburant/europe.py dans le dépôt de l'appli.
+# Lancé à la main (onglet Actions -> « Stations-service OSM » -> Run workflow) : un fichier par groupe de pays, rangés dans la
+# branche « carbu-brut » (remplacée à chaque fois, sans historique), ensuite découpés en carrés par tools/carburant/europe.py
+# dans le dépôt de l'appli (qui les met dans v2/carbu/ de main).
 # Données © contributeurs OpenStreetMap, licence ODbL. France, Espagne, Italie et Roumanie n'y sont pas : l'appli y a les
 # prix officiels. Russie et Biélorussie non plus.
 name: Stations-service OSM
@@ -41,7 +42,7 @@ jobs:
           for x in ${{ matrix.pays }}; do
             p="${x%%:*}"; cc="${x##*:}"
             echo "::group::$p"
-            curl -fsSL --retry 5 --retry-delay 20 -o "$T/x.osm.pbf" "https://download.geofabrik.de/europe/$p-latest.osm.pbf"
+            curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o "$T/x.osm.pbf" "https://download.geofabrik.de/europe/$p-latest.osm.pbf"
             osmium fileinfo -g header.option.osmosis_replication_timestamp "$T/x.osm.pbf" | sed "s/^/$p /" >> sortie/dates.txt || true
             osmium tags-filter "$T/x.osm.pbf" nwr/amenity=fuel -o "$T/f.osm.pbf" --overwrite
             osmium export "$T/f.osm.pbf" -f geojsonseq -a type,id -x print_record_separator=false -o "$T/f.geojsonseq" --overwrite
@@ -55,3 +56,22 @@ jobs:
           name: carbu-${{ matrix.lot }}
           path: sortie/
           retention-days: 7
+  publier:
+    needs: extraire
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: brut
+      - name: Branche carbu-brut
+        run: |
+          set -euo pipefail
+          cd brut; ls -R | head -50
+          for d in carbu-*; do mv "$d/stations.jsonl" "${d#carbu-}.jsonl"; mv "$d/dates.txt" "${d#carbu-}.dates.txt" || true; rmdir "$d" || true; done
+          ls -la; wc -l *.jsonl
+          git init -q -b carbu-brut && git add -A
+          git -c user.name="Mundoo robot" -c user.email="larvoteam@users.noreply.github.com" commit -qm "Stations-service OSM brutes ($(date -u +%F))"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" carbu-brut
