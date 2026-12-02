@@ -2,6 +2,7 @@
 """Stations-service (amenity=fuel) d'un pays par Overpass (OpenStreetMap), découpées exactement à la frontière.
 Sortie : une ligne JSON par station : {"i": "n123", "la", "lo", "cc": "DE", "t": {étiquettes utiles}}.
 Usage : python3 overpass.py <code ISO du pays> >> stations.jsonl   (date des données écrite sur la sortie d'erreur)"""
+import datetime
 import json
 import sys
 import time
@@ -18,7 +19,7 @@ SKIP = ("name:", "old_name", "alt_name", "official_name:", "brand:", "operator:"
 def demande(cc: str) -> dict:
     q = f'[out:json][timeout:600];area["ISO3166-1"="{cc}"][admin_level=2]->.a;nwr["amenity"="fuel"](area.a);out center tags;'
     err = None
-    for essai in range(8):
+    for essai in range(12):
         url = SERVEURS[essai % len(SERVEURS)]
         try:
             req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": UA})
@@ -26,11 +27,23 @@ def demande(cc: str) -> dict:
                 j = json.load(r)
             if "remark" in j and "runtime error" in j["remark"]:
                 raise RuntimeError(j["remark"][:200])
+            # certains serveurs ont une base ancienne ou abîmée (Royaume-Uni à 30 stations, Suisse à 0, données de juillet) :
+            # on refuse une base de plus de 10 jours ou une réponse vide, et on essaie le serveur suivant
+            base = (j.get("osm3s") or {}).get("timestamp_osm_base", "")
+            try:
+                age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(base.replace("Z", "+00:00"))).days
+            except ValueError:
+                age = 999
+            if age > 10:
+                raise RuntimeError(f"données trop anciennes ({base or 'date inconnue'})")
+            if not any(o.get("tags", {}).get("amenity") == "fuel" for o in j.get("elements", [])):
+                raise RuntimeError("aucune station dans la réponse")
+            j["serveur"] = url
             return j
         except Exception as e:  # serveur occupé : on essaie le suivant, puis on attend
             err = e
             print(f"{cc} : {url} -> {e}", file=sys.stderr)
-            time.sleep(20 * (essai + 1))
+            time.sleep(min(20 * (essai + 1), 120))
     raise SystemExit(f"{cc} : échec ({err})")
 
 
@@ -49,7 +62,7 @@ def main():
         print(json.dumps({"i": o["type"][0] + str(o["id"]), "la": round(c["lat"], 6), "lo": round(c["lon"], 6), "cc": cc, "t": tags},
                          ensure_ascii=False, separators=(",", ":")))
         n += 1
-    print(f"{cc} {(j.get('osm3s') or {}).get('timestamp_osm_base', '')} : {n} stations", file=sys.stderr)
+    print(f"{cc} {(j.get('osm3s') or {}).get('timestamp_osm_base', '')} : {n} stations ({j['serveur']})", file=sys.stderr)
     if n == 0:
         raise SystemExit(f"{cc} : aucune station (pays introuvable ?)")
 
