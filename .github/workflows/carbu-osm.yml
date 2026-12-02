@@ -3,7 +3,7 @@
 # branche « carbu-brut » (remplacée à chaque fois, sans historique), ensuite découpés en carrés par tools/carburant/europe.py
 # dans le dépôt de l'appli (qui les met dans v2/carbu/ de main).
 # Données © contributeurs OpenStreetMap, licence ODbL. France, Espagne, Italie et Roumanie n'y sont pas : l'appli y a les
-# prix officiels. Russie et Biélorussie non plus.
+# prix officiels.
 name: Stations-service OSM
 on:
   workflow_dispatch:
@@ -11,7 +11,7 @@ on:
       lots:
         description: "Groupes de pays (JSON) : pour ne relancer que certains pays, n'en mettre que ceux-là"
         required: false
-        default: '[{"lot":"a","pays":"DE IM GG JE FO IS MC AD MT LI LU ME XK"},{"lot":"b","pays":"GB IE PT NL BE CH AT SI HR BA"},{"lot":"c","pays":"PL CZ SK HU NO SE FI DK EE"},{"lot":"d","pays":"LV LT RS AL MK BG GR CY MD UA TR"}]'
+        default: '[{"lot":"a","pays":"DE IM GG JE FO IS MC AD MT LI LU ME XK"},{"lot":"b","pays":"GB IE PT NL BE CH AT SI HR BA"},{"lot":"c","pays":"PL CZ SK HU NO SE FI DK EE"},{"lot":"d","pays":"LV LT RS AL MK BG GR CY MD UA TR"},{"lot":"e","pays":"RU"},{"lot":"f","pays":"BY"}]'
 permissions:
   contents: read
 jobs:
