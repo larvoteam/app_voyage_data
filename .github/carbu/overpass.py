@@ -16,9 +16,14 @@ SKIP = ("name:", "old_name", "alt_name", "official_name:", "brand:", "operator:"
         "check_date", "survey", "wikipedia", "wikimedia", "image", "mapillary", "ref:", "description:")
 
 
+# territoires américains : ils ont leur code pays (PR, GU…) mais pas de frontière de niveau 2 dans OSM
+TERRITOIRES = {"PR": "US-PR", "GU": "US-GU", "VI": "US-VI", "AS": "US-AS", "MP": "US-MP", "UM": "US-UM"}
+
+
 def demande(cc: str) -> dict:
     # « US-CA » : une subdivision (État, province) pour les grands pays ; sinon le pays entier
-    zone = f'area["ISO3166-2"="{cc}"]' if "-" in cc else f'area["ISO3166-1"="{cc}"][admin_level=2]'
+    sub = TERRITOIRES.get(cc, cc)
+    zone = f'area["ISO3166-2"="{sub}"]' if "-" in sub else f'area["ISO3166-1"="{cc}"][admin_level=2]'
     q = f'[out:json][timeout:600];{zone}->.a;nwr["amenity"="fuel"](area.a);out center tags;'
     err = None
     for essai in range(12):
