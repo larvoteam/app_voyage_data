@@ -20,11 +20,16 @@ SKIP = ("name:", "old_name", "alt_name", "official_name:", "brand:", "operator:"
 TERRITOIRES = {"PR": "US-PR", "GU": "US-GU", "VI": "US-VI", "AS": "US-AS", "MP": "US-MP", "UM": "US-UM"}
 
 
+SANS_NIVEAU_2 = {"HK", "MO", "RE", "YT", "GP", "MQ", "GF", "PM", "BL", "MF", "NC", "PF", "WF", "AW", "CW", "SX", "BQ", "GL",
+                 "BM", "KY", "VG", "TC", "MS", "AI", "FK", "SH", "IO", "CK", "NU", "TK", "NF", "CX", "CC", "EH"}
+
+
 def demande(cc: str) -> dict:
     # « US-CA » : une subdivision (État, province) pour les grands pays ; sinon le pays entier
     sub = TERRITOIRES.get(cc, cc)
-    # Hong Kong, Macao : frontière de niveau 3 (sous la Chine)
-    niveau = "" if cc in ("HK", "MO") else "[admin_level=2]"
+    # Hong Kong, Macao (niveau 3 sous la Chine), territoires d'outre-mer français, néerlandais, britanniques, Groenland :
+    # pas de frontière de niveau 2 à leur code -> sans admin_level
+    niveau = "" if cc in SANS_NIVEAU_2 else "[admin_level=2]"
     zone = f'area["ISO3166-2"="{sub}"]' if "-" in sub else f'area["ISO3166-1"="{cc}"]{niveau}'
     q = f'[out:json][timeout:600];{zone}->.a;nwr["amenity"="fuel"](area.a);out center tags;'
     err = None
