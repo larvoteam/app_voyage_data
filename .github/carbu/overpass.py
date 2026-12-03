@@ -23,7 +23,9 @@ TERRITOIRES = {"PR": "US-PR", "GU": "US-GU", "VI": "US-VI", "AS": "US-AS", "MP":
 def demande(cc: str) -> dict:
     # « US-CA » : une subdivision (État, province) pour les grands pays ; sinon le pays entier
     sub = TERRITOIRES.get(cc, cc)
-    zone = f'area["ISO3166-2"="{sub}"]' if "-" in sub else f'area["ISO3166-1"="{cc}"][admin_level=2]'
+    # Hong Kong, Macao : frontière de niveau 3 (sous la Chine)
+    niveau = "" if cc in ("HK", "MO") else "[admin_level=2]"
+    zone = f'area["ISO3166-2"="{sub}"]' if "-" in sub else f'area["ISO3166-1"="{cc}"]{niveau}'
     q = f'[out:json][timeout:600];{zone}->.a;nwr["amenity"="fuel"](area.a);out center tags;'
     err = None
     for essai in range(12):
