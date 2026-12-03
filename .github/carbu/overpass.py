@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stations-service (amenity=fuel) d'un pays par Overpass (OpenStreetMap), découpées exactement à la frontière.
 Sortie : une ligne JSON par station : {"i": "n123", "la", "lo", "cc": "DE", "t": {étiquettes utiles}}.
-Usage : python3 overpass.py <code ISO du pays> >> stations.jsonl   (date des données écrite sur la sortie d'erreur)"""
+Usage : python3 overpass.py <code ISO du pays, ou d'une subdivision : US-CA> >> stations.jsonl   (date des données écrite sur la sortie d'erreur)"""
 import datetime
 import json
 import sys
@@ -17,7 +17,9 @@ SKIP = ("name:", "old_name", "alt_name", "official_name:", "brand:", "operator:"
 
 
 def demande(cc: str) -> dict:
-    q = f'[out:json][timeout:600];area["ISO3166-1"="{cc}"][admin_level=2]->.a;nwr["amenity"="fuel"](area.a);out center tags;'
+    # « US-CA » : une subdivision (État, province) pour les grands pays ; sinon le pays entier
+    zone = f'area["ISO3166-2"="{cc}"]' if "-" in cc else f'area["ISO3166-1"="{cc}"][admin_level=2]'
+    q = f'[out:json][timeout:600];{zone}->.a;nwr["amenity"="fuel"](area.a);out center tags;'
     err = None
     for essai in range(12):
         url = SERVEURS[essai % len(SERVEURS)]
