@@ -1,0 +1,12 @@
+HN : https://overpass-api.de/api/interpreter -> HTTP Error 504: Gateway Timeout
+HN : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+HN : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+HN 2026-12-03T17:52:51Z : 555 stations (https://overpass-api.de/api/interpreter)
+NI : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+NI : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+NI : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+NI : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+NI : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+NI : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+NI 2026-12-03T18:00:56Z : 284 stations (https://overpass-api.de/api/interpreter)
+CR 2026-12-03T18:01:56Z : 439 stations (https://overpass-api.de/api/interpreter)

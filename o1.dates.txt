@@ -1,0 +1,6 @@
+GT : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+GT : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+GT : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+GT 2026-12-03T17:52:51Z : 1161 stations (https://overpass-api.de/api/interpreter)
+BZ 2026-12-03T17:53:51Z : 119 stations (https://overpass-api.de/api/interpreter)
+SV 2026-12-03T17:54:50Z : 487 stations (https://overpass-api.de/api/interpreter)

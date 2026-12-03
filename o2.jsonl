@@ -1,0 +1,1278 @@
+{"i":"n349880871","la":15.845219,"lo":-87.941102,"cc":"HN","t":{"created_by":"Potlatch 0.10f"}}
+{"i":"n349888341","la":15.824732,"lo":-87.904615,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n349888978","la":15.813534,"lo":-87.934244,"cc":"HN","t":{"created_by":"Potlatch 0.10f"}}
+{"i":"n349899016","la":15.841633,"lo":-87.932994,"cc":"HN","t":{"created_by":"Potlatch 0.10f"}}
+{"i":"n474831521","la":14.042174,"lo":-87.211317,"cc":"HN","t":{"addr:city":"Tegucigalpa","name":"Texaco Salida del Sur"}}
+{"i":"n503215310","la":14.010754,"lo":-87.025561,"cc":"HN","t":{"addr:street":"Carretera a Danlí","brand":"Puma","name":"Puma"}}
+{"i":"n570750877","la":13.59301,"lo":-87.75065,"cc":"HN","t":{"name":"Dippsa El Amatillo"}}
+{"i":"n602752454","la":13.456492,"lo":-87.453756,"cc":"HN","t":{"name":"Dippsa Desvio Coyolito"}}
+{"i":"n745980567","la":16.093096,"lo":-86.89197,"cc":"HN","t":{"addr:city":"Utila","addr:place":"Isla de Utila","payment:lightning":"yes","self_service":"no"}}
+{"i":"n763056589","la":13.866591,"lo":-86.553476,"cc":"HN","t":{"brand":"Uno","ele":"813.0","name":"Uno","wpt_description":"Texaco"}}
+{"i":"n1288450832","la":15.198538,"lo":-85.772188,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n1317976450","la":15.481169,"lo":-86.589054,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n1317976979","la":15.468126,"lo":-86.563442,"cc":"HN","t":{}}
+{"i":"n1336648390","la":15.769506,"lo":-86.764591,"cc":"HN","t":{}}
+{"i":"n1945291492","la":14.76971,"lo":-88.780374,"cc":"HN","t":{}}
+{"i":"n1963049753","la":14.06648,"lo":-87.211138,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Boulevard Fuerzas Armadas","name":"Gasolinera DIPPSA"}}
+{"i":"n2125203920","la":15.780293,"lo":-88.024197,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n2287096279","la":14.464362,"lo":-87.646745,"cc":"HN","t":{"operator":"Puma"}}
+{"i":"n2677312639","la":16.320699,"lo":-86.537131,"cc":"HN","t":{"name":"Petrosun"}}
+{"i":"n2707104566","la":16.355964,"lo":-86.457653,"cc":"HN","t":{"air_conditioning":"yes","atm":"yes","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:kerosene":"no","name":"Petrosun","opening_hours":"Mo-Su 05:30-22:00","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"n2738429556","la":16.442989,"lo":-85.889472,"cc":"HN","t":{"name":"fuel dock"}}
+{"i":"n3155171191","la":14.80983,"lo":-88.410473,"cc":"HN","t":{"name":"Gasolinera Santa Lucia"}}
+{"i":"n3171553691","la":15.521612,"lo":-88.022783,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"3a Avenida NO","brand":"Texaco","name":"Texaco"}}
+{"i":"n3430181924","la":14.740282,"lo":-86.089121,"cc":"HN","t":{}}
+{"i":"n3430181925","la":14.72318,"lo":-86.138088,"cc":"HN","t":{"brand":"Uno","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:octane_91":"yes","fuel:octane_93":"yes","name":"Gasolinera UNO","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes","self_service":"no"}}
+{"i":"n3518276972","la":13.289584,"lo":-87.179282,"cc":"HN","t":{"name":"Shell | El Recreo","not:brand:wikidata":"Q775060"}}
+{"i":"n3667606992","la":14.386042,"lo":-87.70595,"cc":"HN","t":{}}
+{"i":"n3744717557","la":15.601489,"lo":-87.954338,"cc":"HN","t":{"name":"Gasolinera UNO"}}
+{"i":"n3744717558","la":15.6094,"lo":-87.956856,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n3744717559","la":15.613138,"lo":-87.956425,"cc":"HN","t":{"name":"Gasolinera Texaco"}}
+{"i":"n3752397656","la":13.064526,"lo":-86.963888,"cc":"HN","t":{"name":"Dippsa"}}
+{"i":"n4017447887","la":15.632912,"lo":-87.949753,"cc":"HN","t":{}}
+{"i":"n4017449306","la":15.75939,"lo":-87.865049,"cc":"HN","t":{}}
+{"i":"n4017449307","la":15.76226,"lo":-87.862841,"cc":"HN","t":{}}
+{"i":"n4017449310","la":15.822757,"lo":-87.889797,"cc":"HN","t":{}}
+{"i":"n4166488190","la":14.219807,"lo":-87.357636,"cc":"HN","t":{"name":"Puma"}}
+{"i":"n4188709347","la":15.495669,"lo":-87.720004,"cc":"HN","t":{"name":"Puma"}}
+{"i":"n4188779654","la":15.524708,"lo":-87.657408,"cc":"HN","t":{}}
+{"i":"n4227636489","la":15.02312,"lo":-88.982396,"cc":"HN","t":{"name":"Car Wash y venta de gasolina"}}
+{"i":"n4283495690","la":14.478422,"lo":-87.990994,"cc":"HN","t":{"addr:street":"carretera hacia La Esperanza","name":"Gasolinera Texaco del Valle"}}
+{"i":"n4451208531","la":14.471458,"lo":-87.647492,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n4536687214","la":14.133705,"lo":-87.233073,"cc":"HN","t":{"name":"Gasolinera UNO"}}
+{"i":"n4547351219","la":14.424769,"lo":-87.633752,"cc":"HN","t":{"addr:street":"Carretera del Norte","brand":"Uno","name":"UNO","shop":"convenience"}}
+{"i":"n4604136565","la":15.089593,"lo":-88.722131,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n4607112289","la":15.262137,"lo":-88.541733,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n4610817690","la":14.78523,"lo":-88.7802,"cc":"HN","t":{"addr:city":"Santa Rosa de Copán","addr:street":"Carretera Santa Rosa - La Entrada","brand":"Puma","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Puma Santa Fe","self_service":"no"}}
+{"i":"n4610852389","la":15.153939,"lo":-88.663399,"cc":"HN","t":{}}
+{"i":"n4610852590","la":14.651391,"lo":-88.876912,"cc":"HN","t":{"name":"Texaco"}}
+{"i":"n4610852889","la":14.667437,"lo":-88.866319,"cc":"HN","t":{"name":"Puma"}}
+{"i":"n4682602289","la":15.54486,"lo":-88.013807,"cc":"HN","t":{"name":"La uno"}}
+{"i":"n4689678296","la":13.595641,"lo":-87.76191,"cc":"HN","t":{"name":"PUMA"}}
+{"i":"n4691513389","la":13.532262,"lo":-87.501265,"cc":"HN","t":{"addr:city":"Nacaome","addr:street":"Carretera Panamericana","brand":"Puma","name":"PUMA"}}
+{"i":"n4691513590","la":13.454415,"lo":-87.453817,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n4692920790","la":13.323847,"lo":-87.21422,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n4692923993","la":13.431445,"lo":-87.449686,"cc":"HN","t":{"name":"PUMA"}}
+{"i":"n4692923994","la":13.315665,"lo":-87.197754,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n4692931995","la":13.430556,"lo":-87.428452,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n4692960893","la":13.439489,"lo":-87.451376,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n4692964790","la":13.308596,"lo":-87.178648,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n4694304291","la":13.342863,"lo":-87.253144,"cc":"HN","t":{"name":"PUMA"}}
+{"i":"n4750522513","la":14.157295,"lo":-88.036705,"cc":"HN","t":{"name":"Texaco"}}
+{"i":"n4795878521","la":13.375525,"lo":-86.898822,"cc":"HN","t":{"name":"Gasolinera"}}
+{"i":"n4796670223","la":13.37128,"lo":-86.966939,"cc":"HN","t":{"name":"Gasolinera"}}
+{"i":"n4810197623","la":13.095292,"lo":-87.057225,"cc":"HN","t":{"name":"Gasolinera"}}
+{"i":"n4812282821","la":15.0727,"lo":-88.739399,"cc":"HN","t":{"name":"Dipsa"}}
+{"i":"n4814121121","la":15.481411,"lo":-87.976406,"cc":"HN","t":{"name":"Cemcol"}}
+{"i":"n4974296022","la":14.921828,"lo":-88.237272,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n5132123221","la":14.028325,"lo":-87.206432,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n5136863512","la":15.321695,"lo":-87.598285,"cc":"HN","t":{"name":"Gasolinera Dipsa"}}
+{"i":"n5136863930","la":15.307312,"lo":-87.599512,"cc":"HN","t":{"name":"Gasolinera Uno"}}
+{"i":"n5136863931","la":15.31233,"lo":-87.592576,"cc":"HN","t":{"name":"Gasolinera Uno"}}
+{"i":"n5335387924","la":15.620354,"lo":-87.094058,"cc":"HN","t":{"name":"Gasolinera La Masica"}}
+{"i":"n5550310522","la":14.191039,"lo":-87.633741,"cc":"HN","t":{"brand":"Puma","name":"Puma","shop":"convenience"}}
+{"i":"n5630959773","la":15.139575,"lo":-87.126471,"cc":"HN","t":{"addr:city":"Yoro","addr:street":"2a Avenida NE","brand":"Uno","name":"Uno"}}
+{"i":"n5630959791","la":15.145297,"lo":-87.130437,"cc":"HN","t":{"addr:city":"Yoro","addr:street":"9a Calle NO","brand":"Texaco","name":"Texaco"}}
+{"i":"n5728694071","la":15.779843,"lo":-86.800961,"cc":"HN","t":{"addr:city":"La Ceiba","brand":"Texaco","name":"Texaco"}}
+{"i":"n5819370572","la":14.595234,"lo":-88.581638,"cc":"HN","t":{"name":"Puma"}}
+{"i":"n5824587057","la":14.585151,"lo":-88.586496,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n5866565861","la":14.110535,"lo":-87.164796,"cc":"HN","t":{"brand":"Uno","name":"Uno El Molino","operator":"Ecsa"}}
+{"i":"n5907206251","la":14.545911,"lo":-86.829848,"cc":"HN","t":{"name":"Gasolinera UNO"}}
+{"i":"n6050014707","la":14.100049,"lo":-87.181294,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n6066665255","la":14.10059,"lo":-87.180266,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n6133899985","la":14.59743,"lo":-87.834607,"cc":"HN","t":{"name":"Gasolinera UNO Valeriano"}}
+{"i":"n6250568194","la":14.484998,"lo":-88.979336,"cc":"HN","t":{"brand":"Texaco"}}
+{"i":"n6254836488","la":16.304198,"lo":-86.557584,"cc":"HN","t":{"name":"Petrosun"}}
+{"i":"n6275025487","la":14.081079,"lo":-87.209448,"cc":"HN","t":{"name":"Tropigas"}}
+{"i":"n6370919787","la":14.485928,"lo":-87.99069,"cc":"HN","t":{"addr:street":"Boulevard Mauro Membreño","name":"Uno Montecinas","opening_hours":"Mo-Su 06:00-22:00"}}
+{"i":"n6392272388","la":15.776574,"lo":-88.034287,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n6455656286","la":14.239112,"lo":-87.900846,"cc":"HN","t":{"name":"Gasolinera Leo"}}
+{"i":"n6496352478","la":14.028957,"lo":-86.570357,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n6578903689","la":15.564551,"lo":-87.963393,"cc":"HN","t":{}}
+{"i":"n6741585706","la":16.440567,"lo":-85.892544,"cc":"HN","t":{}}
+{"i":"n6789374387","la":15.658794,"lo":-88.185115,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n6864865489","la":14.309267,"lo":-88.165912,"cc":"HN","t":{"brand":"Texaco","fuel:Gasoline":"yes","fuel:diesel":"yes","name":"Texaco","payment:cash":"yes","payment:credit_cards":"yes"}}
+{"i":"n6864865490","la":14.299056,"lo":-88.200612,"cc":"HN","t":{"name":"Puma"}}
+{"i":"n6864875186","la":14.313614,"lo":-88.161262,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n6864880485","la":14.310501,"lo":-88.164887,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7003047466","la":15.776036,"lo":-86.379823,"cc":"HN","t":{"addr:city":"Balfate","name":"Gasolinera Las Minas"}}
+{"i":"n7015321465","la":14.758305,"lo":-87.612731,"cc":"HN","t":{"addr:city":"La Libertad","brand":"Uno","name":"Uno"}}
+{"i":"n7021803386","la":13.31002,"lo":-87.190682,"cc":"HN","t":{"brand":"Circle K","name":"Circle K","opening_hours":"24/7"}}
+{"i":"n7032910154","la":15.030602,"lo":-88.830843,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n7047464495","la":14.993376,"lo":-87.894794,"cc":"HN","t":{"addr:city":"Santa Cruz de Yojoa","name":"Gasolinera Dippsa"}}
+{"i":"n7047464529","la":14.984448,"lo":-87.89098,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n7049477368","la":15.338356,"lo":-87.914025,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7052881098","la":15.240595,"lo":-87.965593,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n7064005000","la":13.479079,"lo":-87.100941,"cc":"HN","t":{"addr:city":"Orocuina","name":"Gasolinera"}}
+{"i":"n7066496759","la":13.303966,"lo":-87.117994,"cc":"HN","t":{"addr:city":"Santa Ana de Yusguare","brand":"Puma","name":"Puma"}}
+{"i":"n7067359929","la":14.025331,"lo":-86.586482,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7067359934","la":14.028173,"lo":-86.579613,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n7133207522","la":15.375275,"lo":-86.820663,"cc":"HN","t":{"addr:city":"Arenal","name":"Gasolinera Lozano"}}
+{"i":"n7137569097","la":15.20936,"lo":-87.878008,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n7137569119","la":15.20603,"lo":-87.881223,"cc":"HN","t":{"addr:city":"Santa Rita","brand":"Puma","name":"Gasolinera Puma","not:brand:wikidata":"Q7259769"}}
+{"i":"n7146964727","la":14.848123,"lo":-88.30674,"cc":"HN","t":{"addr:city":"Arada","name":"Servicentro La Arada"}}
+{"i":"n7183209585","la":14.605611,"lo":-88.583471,"cc":"HN","t":{"name":"Gasolinera"}}
+{"i":"n7265451985","la":15.042033,"lo":-87.977457,"cc":"HN","t":{"name":"El Campeón"}}
+{"i":"n7278451885","la":14.907575,"lo":-87.936956,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7283263585","la":15.825442,"lo":-87.87029,"cc":"HN","t":{"addr:street":"Autopista San Pedro Sula - Puerto Cortés","internet_access":"wlan"}}
+{"i":"n7317310779","la":14.057935,"lo":-88.690707,"cc":"HN","t":{"addr:city":"La Virtud","name":"Gasolinera Petro Lempira"}}
+{"i":"n7326963020","la":14.806203,"lo":-86.547933,"cc":"HN","t":{"addr:city":"Silca","name":"Gasolinera American"}}
+{"i":"n7329182791","la":14.827386,"lo":-85.925944,"cc":"HN","t":{"addr:city":"Santa María del Real","brand":"Puma","name":"Puma"}}
+{"i":"n7329260518","la":14.86936,"lo":-86.183807,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n7329851566","la":14.351014,"lo":-85.88778,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7333641022","la":15.030847,"lo":-86.068621,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7365497985","la":15.530064,"lo":-88.022982,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n7557474200","la":15.827415,"lo":-87.908569,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n7978703418","la":14.778765,"lo":-88.59321,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n8343017919","la":15.472534,"lo":-88.029681,"cc":"HN","t":{"fuel:lpg":"yes"}}
+{"i":"n8443620229","la":13.318645,"lo":-87.15827,"cc":"HN","t":{"addr:city":"Choluteca","brand":"Puma","name":"Puma"}}
+{"i":"n9499753333","la":13.79434,"lo":-86.571937,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n9794100924","la":14.166079,"lo":-88.0357,"cc":"HN","t":{"brand":"Puma","fuel:Gasoline":"yes","fuel:diesel":"yes","name":"Gasolinera Puma","operator":"Manuel Castañeda","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"n9795911467","la":14.149381,"lo":-88.027218,"cc":"HN","t":{"name":"autoservicio combustible"}}
+{"i":"n9821579545","la":15.497498,"lo":-87.98694,"cc":"HN","t":{"name":"Gasolinera uno"}}
+{"i":"n9910591517","la":14.65874,"lo":-86.215438,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n10177410246","la":14.461421,"lo":-87.665564,"cc":"HN","t":{"brand":"Uno","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Uno","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"n10293514568","la":14.612805,"lo":-88.587084,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n10762957709","la":14.425967,"lo":-87.629599,"cc":"HN","t":{"brand":"Uno","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Uno Valle Dorado","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"n10802247815","la":14.410403,"lo":-88.421398,"cc":"HN","t":{"addr:city":"San Juan","brand":"Texaco","name":"Texaco"}}
+{"i":"n10802247841","la":14.395218,"lo":-88.418007,"cc":"HN","t":{"addr:city":"San Juan","brand":"Uno","name":"Uno"}}
+{"i":"n10823074506","la":14.940888,"lo":-87.890685,"cc":"HN","t":{"internet_access":"wlan","opening_hours":"Mo-Su 06:00-08:00"}}
+{"i":"n10895915830","la":14.339395,"lo":-87.649271,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n10895915831","la":14.261848,"lo":-87.845683,"cc":"HN","t":{"brand":"Texaco"}}
+{"i":"n10896037922","la":14.700522,"lo":-88.620634,"cc":"HN","t":{}}
+{"i":"n10896153555","la":14.583569,"lo":-88.577099,"cc":"HN","t":{}}
+{"i":"n10896153556","la":14.398071,"lo":-88.414128,"cc":"HN","t":{"addr:city":"San Juan","addr:street":"Carretera La Esperanza - Gracias","brand":"Puma","fuel:diesel":"yes","name":"Puma","payment:cash":"yes","payment:credit_cards":"yes"}}
+{"i":"n10896529016","la":14.313645,"lo":-88.17265,"cc":"HN","t":{"brand":"Puma","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Puma Circunvalación","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"n10896529017","la":14.308306,"lo":-88.161358,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n11051537932","la":15.119392,"lo":-88.44274,"cc":"HN","t":{"addr:city":"San Luis","name":"Gasolinera San Luis"}}
+{"i":"n11051881986","la":15.140356,"lo":-88.238492,"cc":"HN","t":{"addr:city":"Trinidad","brand":"Puma","name":"Puma"}}
+{"i":"n11085870963","la":14.834843,"lo":-89.156291,"cc":"HN","t":{"addr:city":"Copán Ruinas","addr:street":"Carretera del Occidente","brand":"Uno","name":"Uno"}}
+{"i":"n11094589353","la":15.373164,"lo":-88.394008,"cc":"HN","t":{"name":"Estación de servicio"}}
+{"i":"n11099732376","la":13.28842,"lo":-87.239649,"cc":"HN","t":{"addr:city":"Choluteca","addr:street":"Carretera Choluteca - Los Mangles","name":"Petro 7"}}
+{"i":"n11100838780","la":15.922771,"lo":-85.941941,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n11115323614","la":13.954849,"lo":-86.854611,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11126675194","la":14.66728,"lo":-86.20824,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11126792601","la":14.684021,"lo":-86.199985,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11126792832","la":14.679964,"lo":-86.205601,"cc":"HN","t":{"addr:city":"Juticalpa","addr:street":"Carretera a Olancho","brand":"Texaco","name":"texaco"}}
+{"i":"n11128467190","la":14.656347,"lo":-86.215662,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11128621866","la":14.641975,"lo":-86.218296,"cc":"HN","t":{"addr:city":"Juticalpa","addr:street":"Carretera a Olancho","brand":"Uno","name":"Uno"}}
+{"i":"n11128963122","la":14.925198,"lo":-88.238329,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n11128985531","la":14.95344,"lo":-88.235854,"cc":"HN","t":{"addr:city":"Santa Bárbara","addr:street":"Carretera San Pedro Sula - Santa Bárbara","brand":"Uno","name":"Uno"}}
+{"i":"n11139895405","la":15.548786,"lo":-88.010348,"cc":"HN","t":{"name":"Texaco"}}
+{"i":"n11147370251","la":14.207794,"lo":-87.624602,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11151768992","la":14.112843,"lo":-87.156515,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Carretera Tegucigalpa - Valle de Ángeles","brand":"Shell","name":"Shell"}}
+{"i":"n11159273481","la":14.05298,"lo":-87.157312,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n11168681194","la":14.851131,"lo":-85.893218,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n11169549638","la":14.460625,"lo":-87.664128,"cc":"HN","t":{}}
+{"i":"n11285120569","la":15.770657,"lo":-86.75583,"cc":"HN","t":{"name":"Gasolinera Uno"}}
+{"i":"n11295073270","la":15.093421,"lo":-85.548312,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11374300688","la":14.392451,"lo":-87.615141,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11601014529","la":15.77727,"lo":-86.702826,"cc":"HN","t":{}}
+{"i":"n11601014530","la":15.780311,"lo":-86.716029,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n11606546659","la":15.206435,"lo":-87.881638,"cc":"HN","t":{"brand":"Uno","name":"Gasolinera Uno","not:brand:wikidata":"Q62535574"}}
+{"i":"n11606782877","la":15.260709,"lo":-87.869236,"cc":"HN","t":{}}
+{"i":"n11606785654","la":15.302099,"lo":-87.842226,"cc":"HN","t":{"brand":"Texaco"}}
+{"i":"n11606792519","la":15.608114,"lo":-87.612826,"cc":"HN","t":{}}
+{"i":"n11606792522","la":15.763404,"lo":-87.474964,"cc":"HN","t":{"brand":"Texaco"}}
+{"i":"n11606901250","la":15.387012,"lo":-87.805147,"cc":"HN","t":{"brand":"Texaco"}}
+{"i":"n11608596716","la":14.509347,"lo":-87.657238,"cc":"HN","t":{"name":"NASCAR"}}
+{"i":"n11609514893","la":15.597924,"lo":-87.22622,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n11609514899","la":15.628041,"lo":-87.074884,"cc":"HN","t":{}}
+{"i":"n11609514907","la":15.703525,"lo":-86.957655,"cc":"HN","t":{}}
+{"i":"n11688956569","la":14.933171,"lo":-87.607045,"cc":"HN","t":{}}
+{"i":"n11688956669","la":14.904256,"lo":-87.586653,"cc":"HN","t":{}}
+{"i":"n11950390161","la":14.16777,"lo":-87.045584,"cc":"HN","t":{}}
+{"i":"n11950410098","la":14.156044,"lo":-87.044793,"cc":"HN","t":{}}
+{"i":"n12018809604","la":16.305872,"lo":-86.589245,"cc":"HN","t":{"brand":"Petrosun"}}
+{"i":"n12018809605","la":16.344477,"lo":-86.544017,"cc":"HN","t":{"brand":"BIP"}}
+{"i":"n12018815529","la":16.329263,"lo":-86.503049,"cc":"HN","t":{"brand":"BIP","fuel:Gasoline":"yes","fuel:diesel":"yes","self_service":"no"}}
+{"i":"n12474954494","la":16.396948,"lo":-86.354465,"cc":"HN","t":{"fuel:diesel":"yes","fuel:gasoline":"yes","fuel:kerosene":"yes","fuel:lpg":"yes","name":"G & J","opening_hours":"Mo-Fr 07:00-18:00; Su 07:00-15:00"}}
+{"i":"n12568567701","la":15.610141,"lo":-85.719163,"cc":"HN","t":{"name":"Uno Río Bonito"}}
+{"i":"n12568567801","la":15.874375,"lo":-85.825625,"cc":"HN","t":{"name":"Petrocolon"}}
+{"i":"n12568567802","la":15.769735,"lo":-85.795418,"cc":"HN","t":{"name":"Uno"}}
+{"i":"n12568567803","la":15.665896,"lo":-85.988202,"cc":"HN","t":{"name":"Uno"}}
+{"i":"n12568567804","la":15.65182,"lo":-86.006325,"cc":"HN","t":{"name":"Texaco"}}
+{"i":"n12568567805","la":15.775837,"lo":-85.794083,"cc":"HN","t":{"name":"Texaco"}}
+{"i":"n12568567806","la":15.525801,"lo":-86.229195,"cc":"HN","t":{"name":"Uno"}}
+{"i":"n12568567807","la":15.74466,"lo":-86.518326,"cc":"HN","t":{"name":"Uno"}}
+{"i":"n12692234101","la":15.479326,"lo":-88.00694,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n12981425372","la":14.792342,"lo":-88.762842,"cc":"HN","t":{"brand":"Texaco","name":"Texaco","self_service":"no"}}
+{"i":"n13014762149","la":14.331042,"lo":-87.671854,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13014762150","la":14.177171,"lo":-87.998571,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13043724952","la":14.783003,"lo":-88.713263,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n13179295501","la":14.788823,"lo":-85.522,"cc":"HN","t":{"name":"Estación de Servicio Sosa"}}
+{"i":"n13353527301","la":15.404107,"lo":-88.154505,"cc":"HN","t":{"brand":"Shell","name":"Shell"}}
+{"i":"n13380035149","la":14.484311,"lo":-88.994515,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"n13380035150","la":14.562912,"lo":-88.934472,"cc":"HN","t":{"brand":"Diez"}}
+{"i":"n13396842393","la":15.366704,"lo":-88.189761,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n13396842394","la":15.406206,"lo":-88.147191,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13409817923","la":15.398002,"lo":-88.168966,"cc":"HN","t":{"brand":"Uno","name":"uno"}}
+{"i":"n13472598772","la":15.383717,"lo":-88.18212,"cc":"HN","t":{}}
+{"i":"n13474945967","la":15.505299,"lo":-87.931657,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13747251902","la":15.267395,"lo":-83.772007,"cc":"HN","t":{"name":"Venta de gasolina y  aceites para motor"}}
+{"i":"n13796950814","la":15.313399,"lo":-88.251393,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13796950816","la":15.342715,"lo":-88.388279,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13796950817","la":15.29188,"lo":-88.493327,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13798496626","la":14.992122,"lo":-88.770036,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"n13959271687","la":14.042451,"lo":-87.223119,"cc":"HN","t":{"addr:city":"Distrito Toncontín","addr:place":"Colonia Lomas de Toncontín","brand":"Puma","fuel:diesel":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Puma Valle Escondido","not:brand:wikidata":"Q7259769"}}
+{"i":"n13989042834","la":14.580878,"lo":-88.585984,"cc":"HN","t":{"addr:city":"Gracias","addr:place":"Barrio Enamorados","brand":"Texaco","name":"Texaco"}}
+{"i":"n13989053041","la":14.44102,"lo":-88.672938,"cc":"HN","t":{"addr:city":"San Manuel Colohete","brand":"Uno","name":"Uno"}}
+{"i":"n14097521701","la":14.553604,"lo":-86.656273,"cc":"HN","t":{"name":"Gasolinera Puma"}}
+{"i":"n14105215501","la":15.748287,"lo":-85.740489,"cc":"HN","t":{"name":"Gasolinera UNO"}}
+{"i":"n14105215502","la":15.952973,"lo":-84.93515,"cc":"HN","t":{"name":"Gasolinera tres hermanos"}}
+{"i":"n14113876801","la":15.816977,"lo":-85.422582,"cc":"HN","t":{"name":"Gasolinera la cabaña"}}
+{"i":"n14246535546","la":14.769723,"lo":-88.771413,"cc":"HN","t":{"addr:city":"Santa Rosa","addr:street":"Carretera Santa Rosa - Cucuyagua","fuel:lpg":"only","operator":"Tropigas de Honduras"}}
+{"i":"n14389954201","la":14.216183,"lo":-88.781383,"cc":"HN","t":{"name":"Gasolinera El Ceibo"}}
+{"i":"n14421858601","la":13.241006,"lo":-87.351356,"cc":"HN","t":{"addr:street":"Las cumbas","name":"Puma"}}
+{"i":"w99872986","la":15.774802,"lo":-86.803623,"cc":"HN","t":{"addr:city":"La Ceiba","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w119116723","la":15.787005,"lo":-86.796268,"cc":"HN","t":{"fuel:diesel":"yes","fuel:octane_91":"yes","fuel:octane_98":"yes","shop":"yes"}}
+{"i":"w119116745","la":15.782867,"lo":-86.791644,"cc":"HN","t":{"addr:city":"La Ceiba","brand":"Texaco","building":"yes","fuel:diesel":"yes","fuel:octane_100":"yes","fuel:octane_91":"yes","name":"Texaco"}}
+{"i":"w125359430","la":15.501378,"lo":-88.03762,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Circunvalacion","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w125359432","la":15.538199,"lo":-88.016016,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Bulevar del Norte","brand":"Texaco","building":"yes","fuel:diesel":"yes","name":"Texaco","operator":"Texaco"}}
+{"i":"w155761536","la":14.075375,"lo":-87.181342,"cc":"HN","t":{"addr:street":"Bulevar Fuerzas Armadas","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w224041313","la":15.455649,"lo":-88.025891,"cc":"HN","t":{"name":"Uno"}}
+{"i":"w224041321","la":15.455777,"lo":-88.025724,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w237960271","la":14.072208,"lo":-87.214318,"cc":"HN","t":{"addr:city":"Tegucigalpa","brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w237987358","la":15.82721,"lo":-87.918226,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w252182136","la":14.544458,"lo":-87.088947,"cc":"HN","t":{"building":"yes","name":"Gasolinera Suarez"}}
+{"i":"w262962130","la":14.105996,"lo":-87.197862,"cc":"HN","t":{"addr:street":"Avenida Juan Gutemberg","building":"yes","name":"Puma"}}
+{"i":"w274988326","la":15.475356,"lo":-88.034233,"cc":"HN","t":{"addr:city":"San Pedro Sula","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w302636733","la":14.839275,"lo":-89.14766,"cc":"HN","t":{"building":"yes","name":"Texaco"}}
+{"i":"w308924692","la":14.08939,"lo":-87.177925,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Juan Pablo II","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w309991805","la":14.082131,"lo":-87.186015,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Boulevard Centroamerica","brand":"Puma","building":"roof","compressed_air":"yes","name":"Puma"}}
+{"i":"w310416939","la":14.920203,"lo":-88.243852,"cc":"HN","t":{"addr:city":"Santa Bárbara","addr:street":"10a Avenida NO","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w311056483","la":13.309179,"lo":-87.188028,"cc":"HN","t":{"addr:city":"Choluteca","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w313310949","la":14.093205,"lo":-87.215412,"cc":"HN","t":{"building":"yes","name":"UNO"}}
+{"i":"w313720017","la":14.780122,"lo":-88.779362,"cc":"HN","t":{"addr:street":"Boulevard Jorge Bueso Arias","brand":"Uno","building":"roof","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Uno Santa Rosa","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"w313720018","la":14.758915,"lo":-88.776045,"cc":"HN","t":{"brand":"Puma","name":"Gasolinera El Duende"}}
+{"i":"w313730344","la":14.104914,"lo":-87.242576,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Blv Fuerzas Armadas","building":"roof","name":"Puma Carrizal"}}
+{"i":"w314462715","la":14.099883,"lo":-87.197062,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Francisco Morazán","building":"yes","name":"Puma"}}
+{"i":"w315548313","la":14.103714,"lo":-87.191635,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Avenida Juan Lindo","building":"yes","name":"Texaco"}}
+{"i":"w315780580","la":15.530046,"lo":-88.02298,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"25 Calle","building":"roof","name":"Uno"}}
+{"i":"w315782180","la":15.533368,"lo":-88.018789,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Bulevar del Norte","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w316461400","la":14.042176,"lo":-87.211405,"cc":"HN","t":{"addr:city":"Tegucigalpa","building":"yes","name":"Texaco"}}
+{"i":"w316840557","la":15.545116,"lo":-88.013818,"cc":"HN","t":{"addr:city":"San Pedro Sula","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w317587395","la":14.086288,"lo":-87.192234,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Blv Suyapa","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w317588921","la":14.087451,"lo":-87.191264,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Boulevard Centroamerica","building":"yes","name":"Texaco"}}
+{"i":"w317846920","la":14.043161,"lo":-87.211601,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Carretera del Sur","building":"yes","name":"UNO - Loarque"}}
+{"i":"w317846921","la":14.043233,"lo":-87.211397,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Carretera del Sur","brand":"UNO Petrol","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Gasolinera UNO","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes","self_service":"yes"}}
+{"i":"w320881275","la":14.099693,"lo":-87.231119,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Del Norte","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w321061333","la":14.08448,"lo":-87.173599,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar La Hacienda","building":"yes","name":"Uno"}}
+{"i":"w321689489","la":14.834583,"lo":-88.606954,"cc":"HN","t":{"building":"yes","name":"YPF"}}
+{"i":"w321703792","la":15.339659,"lo":-88.40343,"cc":"HN","t":{"building":"yes"}}
+{"i":"w321703870","la":15.33929,"lo":-88.402685,"cc":"HN","t":{"building":"yes"}}
+{"i":"w322132841","la":15.505974,"lo":-88.029009,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Bulevar Morazán","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w323695749","la":15.469436,"lo":-87.991235,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Blvd. del Este","building":"roof","name":"Gasolinera UNO Perfecto Vasquez"}}
+{"i":"w337256814","la":14.777075,"lo":-88.778628,"cc":"HN","t":{"brand":"Texaco","building":"yes","fuel:diesel":"yes","fuel:gasoline":"yes","layer":"1","name":"La Reyna","opening_hours":"Mo-Su 06:00-22:00","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"w337883664","la":15.019239,"lo":-89.095822,"cc":"HN","t":{"name":"Venta de Gasolinera"}}
+{"i":"w360367160","la":14.935273,"lo":-88.322318,"cc":"HN","t":{"building":"yes","name":"ESAN"}}
+{"i":"w361443189","la":14.809588,"lo":-88.414019,"cc":"HN","t":{"building":"yes"}}
+{"i":"w386261266","la":14.663088,"lo":-86.214491,"cc":"HN","t":{"brand":"Texaco","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:kerosene":"yes","fuel:octane_91":"yes","fuel:octane_93":"yes","name":"Texaco Sandoval","operator":"Texaco Sandoval Salida a Catacamas","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes","self_service":"no"}}
+{"i":"w412536938","la":16.31858,"lo":-86.528109,"cc":"HN","t":{"building":"yes","fuel:diesel":"yes","name":"PetroSun"}}
+{"i":"w412974182","la":14.092786,"lo":-87.206959,"cc":"HN","t":{"building":"yes","name":"Texaco"}}
+{"i":"w413207855","la":14.494834,"lo":-87.986366,"cc":"HN","t":{"building":"yes","name":"Uno"}}
+{"i":"w416749665","la":14.116348,"lo":-87.251955,"cc":"HN","t":{"addr:street":"Carretera del Norte","building":"roof","name":"Uno"}}
+{"i":"w416764377","la":14.218878,"lo":-87.357887,"cc":"HN","t":{"addr:street":"Carretera del Norte","building":"roof","name":"Puma"}}
+{"i":"w416773876","la":15.403439,"lo":-87.812183,"cc":"HN","t":{"addr:city":"El Progreso","brand":"Puma","building":"yes","building_1":"roof","name":"Puma"}}
+{"i":"w416773920","la":15.404118,"lo":-87.81,"cc":"HN","t":{"addr:city":"El Progreso","brand":"Uno","building":"yes","building_1":"roof","name":"Uno"}}
+{"i":"w416783750","la":14.283079,"lo":-87.403571,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w416789880","la":14.053827,"lo":-87.222029,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Boulevard Comunidad Economica Europea","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w416796814","la":14.274002,"lo":-87.511682,"cc":"HN","t":{"building":"roof","name":"Mobil"}}
+{"i":"w416802781","la":14.332451,"lo":-87.589392,"cc":"HN","t":{"addr:street":"Carretera del Norte","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w416820299","la":14.065286,"lo":-87.218314,"cc":"HN","t":{"building":"yes","name":"Texaco"}}
+{"i":"w416826068","la":15.404545,"lo":-87.80822,"cc":"HN","t":{"addr:city":"El Progreso","brand":"Texaco","building":"yes","building_1":"roof"}}
+{"i":"w417010255","la":14.057923,"lo":-87.254801,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417023460","la":14.421801,"lo":-87.629609,"cc":"HN","t":{"brand":"Texaco","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Texaco","payment:cash":"yes","payment:credit_cards":"yes"}}
+{"i":"w417055211","la":14.446197,"lo":-87.63952,"cc":"HN","t":{"addr:city":"Comayagua","addr:street":"Antigua Carretera del Norte","brand":"Puma","building":"roof","name":"Puma","operator":"Puma"}}
+{"i":"w417055220","la":14.441708,"lo":-87.636342,"cc":"HN","t":{"addr:city":"Comayagua","addr:street":"Antigua Carretera del Norte","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w417057699","la":14.449658,"lo":-87.642994,"cc":"HN","t":{"addr:city":"Comayagua","addr:street":"Antigua Carretera del Norte","brand":"Texaco","building":"roof","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:kerosene":"yes","fuel:lpg":"yes","name":"Texaco El Tucán","operator":"Texaco"}}
+{"i":"w417059618","la":14.448224,"lo":-87.641188,"cc":"HN","t":{"addr:city":"Comayagua","addr:street":"Antigua Carretera del Norte","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w417091802","la":14.456727,"lo":-87.629049,"cc":"HN","t":{"addr:city":"Comayagua","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w417101307","la":15.507896,"lo":-87.690567,"cc":"HN","t":{"name":"Uno"}}
+{"i":"w417107195","la":15.40728,"lo":-87.805653,"cc":"HN","t":{"name":"Uno"}}
+{"i":"w417107197","la":15.422398,"lo":-87.799836,"cc":"HN","t":{"brand":"Texaco"}}
+{"i":"w417343965","la":14.577825,"lo":-87.836176,"cc":"HN","t":{"addr:city":"Siguatepeque","addr:street":"Carretera del Norte","building":"roof","name":"Texaco"}}
+{"i":"w417349270","la":14.119312,"lo":-87.224762,"cc":"HN","t":{"building":"yes"}}
+{"i":"w417352723","la":14.578055,"lo":-87.836227,"cc":"HN","t":{"addr:city":"Siguatepeque","addr:street":"Avenida Francisco Morazán","building":"roof","name":"Texaco"}}
+{"i":"w417356865","la":14.584533,"lo":-87.847784,"cc":"HN","t":{"addr:city":"Siguatepeque","addr:street":"Carretera del Norte","building":"roof","name":"Puma"}}
+{"i":"w417367284","la":14.584057,"lo":-87.84806,"cc":"HN","t":{"addr:city":"Siguatepeque","addr:street":"Carretera del Norte","building":"roof","name":"Uno"}}
+{"i":"w417367299","la":14.587333,"lo":-87.853832,"cc":"HN","t":{"addr:street":"Carretera del Norte","building":"roof","name":"Uno"}}
+{"i":"w417367302","la":14.589007,"lo":-87.856483,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417367320","la":14.592887,"lo":-87.862456,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417367323","la":14.592919,"lo":-87.862751,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417369131","la":14.596292,"lo":-87.854836,"cc":"HN","t":{"addr:city":"Siguatepeque","addr:street":"Calle 21 de Agosto","building":"roof","name":"Puma"}}
+{"i":"w417398476","la":14.124122,"lo":-87.224176,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w417416710","la":15.414996,"lo":-87.802013,"cc":"HN","t":{"addr:city":"El Progreso","name":"Puma"}}
+{"i":"w417420299","la":15.431576,"lo":-87.795457,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"w417640529","la":14.096238,"lo":-87.210212,"cc":"HN","t":{"addr:city":"Comayaguela","addr:street":"Blv Santa Fe","building":"yes","name":"Texaco"}}
+{"i":"w417641572","la":15.535,"lo":-87.652635,"cc":"HN","t":{"name":"Mencon"}}
+{"i":"w417677063","la":14.093305,"lo":-87.214331,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma","shop":"convenience"}}
+{"i":"w417677733","la":14.695667,"lo":-87.962082,"cc":"HN","t":{"building":"roof","name":"Puma"}}
+{"i":"w417677759","la":14.717448,"lo":-87.965807,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417677775","la":14.733294,"lo":-87.963938,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417689827","la":14.986285,"lo":-87.929526,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417692051","la":15.035858,"lo":-87.928285,"cc":"HN","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w417692054","la":15.036069,"lo":-87.92827,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417693261","la":15.074864,"lo":-87.929029,"cc":"HN","t":{"building":"roof","name":"Puma"}}
+{"i":"w417693265","la":15.107251,"lo":-87.93012,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno La Barca"}}
+{"i":"w417705585","la":15.329547,"lo":-87.992092,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417711796","la":15.352177,"lo":-87.983757,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417711811","la":15.37722,"lo":-87.987702,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417754590","la":14.095874,"lo":-87.218343,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w417890095","la":14.09868,"lo":-87.225701,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w417903392","la":15.438519,"lo":-88.020524,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417907351","la":15.450881,"lo":-88.022421,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417908687","la":15.479978,"lo":-88.033806,"cc":"HN","t":{"brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w417910456","la":15.313976,"lo":-87.990186,"cc":"HN","t":{"brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w417910459","la":15.316809,"lo":-87.990846,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417912834","la":15.379002,"lo":-87.989953,"cc":"HN","t":{"building":"roof","name":"Zeta Gas"}}
+{"i":"w417912835","la":15.393688,"lo":-87.994269,"cc":"HN","t":{"building":"roof","name":"American"}}
+{"i":"w417912842","la":15.402211,"lo":-88.002867,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w417914682","la":14.093558,"lo":-87.21513,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w417914820","la":15.409547,"lo":-88.012323,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w417915066","la":14.096115,"lo":-87.217351,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w417917934","la":15.440078,"lo":-88.02113,"cc":"HN","t":{"building":"roof","name":"Puma"}}
+{"i":"w417917941","la":15.463228,"lo":-88.031936,"cc":"HN","t":{"building":"roof","compressed_air":"yes","name":"Texaco"}}
+{"i":"w417917945","la":15.468801,"lo":-88.033731,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w417922004","la":15.490459,"lo":-88.034618,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"20 Calle SO","building":"roof","name":"Uno"}}
+{"i":"w417922012","la":15.496002,"lo":-88.034183,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Carretera del Norte","brand":"Shell","building":"roof","name":"Shell"}}
+{"i":"w417923481","la":14.101138,"lo":-87.231486,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w417923484","la":14.103911,"lo":-87.232043,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w417930208","la":15.505851,"lo":-88.013068,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Juan Pablo II","building":"roof","name":"Texaco"}}
+{"i":"w417930209","la":15.505958,"lo":-88.013157,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Juan Pablo II","building":"roof","name":"Texaco"}}
+{"i":"w417934608","la":14.095051,"lo":-87.239654,"cc":"HN","t":{"building":"yes","name":"Texaco"}}
+{"i":"w417951141","la":15.517803,"lo":-88.016834,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w417951150","la":15.518233,"lo":-88.022981,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Juan Pablo II","building":"roof","name":"Uno"}}
+{"i":"w417951151","la":15.518393,"lo":-88.023145,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Juan Pablo II","building":"roof","name":"Uno"}}
+{"i":"w417951154","la":15.51881,"lo":-88.025011,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Boulevard del Norte N->S","building":"roof","name":"Puma"}}
+{"i":"w417960121","la":15.507157,"lo":-88.037558,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Circunvalacion","brand":"Texaco","building":"roof","name":"Texaco","payment:cards":"yes","self_service":"no"}}
+{"i":"w417968655","la":14.075581,"lo":-87.198491,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w417970330","la":15.496388,"lo":-88.034684,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Circunvalacion","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w417976481","la":15.491332,"lo":-88.026286,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w417978378","la":15.505451,"lo":-88.013865,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Juan Pablo II","building":"roof","name":"Gasolinera Uno"}}
+{"i":"w417979766","la":15.517894,"lo":-88.025966,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Circunvalacion","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w418593620","la":15.507121,"lo":-88.036874,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Circunvalacion","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w418655100","la":15.493967,"lo":-88.025577,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"3 Avenida SO","building":"roof","name":"Texaco"}}
+{"i":"w418710390","la":15.497537,"lo":-88.025519,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w418740512","la":15.514144,"lo":-88.023938,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"3 Avenida NO","building":"roof","name":"Texaco"}}
+{"i":"w418799733","la":15.501202,"lo":-88.029311,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"7 Calle SO","building":"roof","name":"Estación San Pedro"}}
+{"i":"w418881276","la":15.738115,"lo":-87.538234,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w418996975","la":15.50438,"lo":-88.017235,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"1ra Calle Este","building":"roof","name":"Uno"}}
+{"i":"w419010285","la":15.759573,"lo":-87.486584,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"w419014491","la":15.493645,"lo":-88.019688,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"13 Calle SE","building":"roof","name":"Dippsa"}}
+{"i":"w419022025","la":15.499347,"lo":-88.018064,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"7 Calle SE","building":"roof","name":"Texaco"}}
+{"i":"w419050552","la":15.504849,"lo":-88.017657,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"1ra Calle Este","building":"roof","name":"Uno"}}
+{"i":"w419106457","la":14.087268,"lo":-87.232133,"cc":"HN","t":{"building":"yes","name":"Uno"}}
+{"i":"w419107899","la":14.085626,"lo":-87.221904,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w419107903","la":14.073028,"lo":-87.203954,"cc":"HN","t":{"addr:street":"Bulevar Fuerzas Armadas","brand":"Texaco","building":"yes","name":"Texaco","operator":"Texaco"}}
+{"i":"w419108226","la":14.075731,"lo":-87.19975,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w419108633","la":14.066439,"lo":-87.172543,"cc":"HN","t":{"addr:city":"Tegucigalpa","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w419120507","la":15.707459,"lo":-87.584061,"cc":"HN","t":{}}
+{"i":"w419172275","la":15.76248,"lo":-87.479848,"cc":"HN","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419258140","la":14.052945,"lo":-87.181719,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w419263005","la":15.520678,"lo":-88.016834,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Junior","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w419274672","la":15.537834,"lo":-88.017255,"cc":"HN","t":{"addr:city":"San Pedro Sula","brand":"Texaco","building":"roof","fuel:1_25":"no","fuel:1_50":"no","fuel:GTL_diesel":"no","fuel:HGV_diesel":"no","fuel:biodiesel":"no","fuel:biogas":"no","fuel:cng":"no","fuel:diesel":"yes","fuel:e10":"no","fuel:e85":"no","fuel:electricity":"no","fuel:lpg":"yes","fuel:octane_100":"no","fuel:octane_91":"no","fuel:octane_95":"no","fuel:octane_98":"no","name":"Texaco"}}
+{"i":"w419279506","la":15.532481,"lo":-88.019852,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Bulevar Del Norte","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419293615","la":15.513735,"lo":-88.025054,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"10 Calle NO","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419318925","la":15.513844,"lo":-88.024961,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"10 Calle NO","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419321820","la":14.047075,"lo":-87.191751,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w419332308","la":14.051044,"lo":-87.204698,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w419345106","la":14.051743,"lo":-87.182385,"cc":"HN","t":{"addr:street":"Anillo Periférico","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w419352373","la":14.049034,"lo":-87.194528,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w419358588","la":14.059332,"lo":-87.229581,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w419373361","la":14.066193,"lo":-87.216987,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w419374099","la":14.061336,"lo":-87.223799,"cc":"HN","t":{"building":"yes","fuel:diesel":"yes","fuel:octane_95":"yes","name":"Puma"}}
+{"i":"w419374349","la":14.072104,"lo":-87.213798,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w419558734","la":14.084241,"lo":-87.206836,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w419563432","la":14.081511,"lo":-87.202899,"cc":"HN","t":{"building":"yes","name":"Puma","operator":"Puma"}}
+{"i":"w419563996","la":14.087881,"lo":-87.201259,"cc":"HN","t":{"building":"yes","name":"Uno"}}
+{"i":"w419566407","la":14.098801,"lo":-87.203057,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w419566409","la":14.099212,"lo":-87.203042,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w419586742","la":14.088489,"lo":-87.207995,"cc":"HN","t":{"building":"yes","name":"Uno"}}
+{"i":"w419597471","la":14.090128,"lo":-87.192256,"cc":"HN","t":{"building":"yes","name":"Texaco"}}
+{"i":"w419719571","la":14.100798,"lo":-87.173561,"cc":"HN","t":{"addr:street":"Bulevar Francisco Morazán","building":"yes","compressed_air":"yes","name":"Uno"}}
+{"i":"w419742467","la":15.55038,"lo":-87.997118,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Segundo Anillo Pereferico","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419750193","la":15.49306,"lo":-88.005116,"cc":"HN","t":{"addr:street":"Segunda Circunvalacion Carrl Int","brand":"Uno","building":"roof","fuel:diesel":"yes","name":"Uno"}}
+{"i":"w419755186","la":15.484161,"lo":-88.006304,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Segunda Circunvalacion Carrl Int","brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w419782116","la":14.09935,"lo":-87.198738,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w419782307","la":15.473582,"lo":-88.013481,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"33 Calle","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w419783831","la":15.486097,"lo":-88.029079,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Nueva Orleans","building":"roof","name":"Z Gas"}}
+{"i":"w419788818","la":15.48736,"lo":-88.024474,"cc":"HN","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419940830","la":15.773312,"lo":-87.448103,"cc":"HN","t":{"building":"roof","name":"Puma"}}
+{"i":"w419991760","la":15.782192,"lo":-87.449589,"cc":"HN","t":{"addr:city":"Tela","building":"roof","name":"Gasolinera Uno"}}
+{"i":"w420128970","la":15.773846,"lo":-87.448083,"cc":"HN","t":{"addr:city":"Tela","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w420144975","la":15.783881,"lo":-87.450414,"cc":"HN","t":{"addr:city":"Tela","building":"roof","name":"Texaco"}}
+{"i":"w420293546","la":15.478377,"lo":-87.996588,"cc":"HN","t":{"addr:street":"27 Calle","building":"roof","name":"Texaco"}}
+{"i":"w420302962","la":15.477932,"lo":-87.999101,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"27 Calle","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w420349390","la":15.471696,"lo":-88.000666,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Blvd. del Este","building":"roof","name":"Gasolinera UNO Luisiana"}}
+{"i":"w420366933","la":15.464038,"lo":-87.962171,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Autopista Sps-La Lima E->O","brand":"Uno","building":"roof","fuel:diesel":"yes","name":"UNO 33 Calle"}}
+{"i":"w420390086","la":15.388286,"lo":-87.805569,"cc":"HN","t":{"addr:city":"El Progreso","addr:street":"1 Avenida","building":"roof","building_1":"yes","name":"Puma"}}
+{"i":"w420397718","la":15.747447,"lo":-86.854692,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w420397727","la":15.765355,"lo":-86.808379,"cc":"HN","t":{"building":"yes","name":"Uno"}}
+{"i":"w420397730","la":15.768937,"lo":-86.801749,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w420402106","la":15.769664,"lo":-86.792096,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w420411710","la":15.78585,"lo":-86.79272,"cc":"HN","t":{"addr:city":"La Ceiba","brand":"Puma","name":"Puma"}}
+{"i":"w420553687","la":14.085174,"lo":-87.187188,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Suyapa","building":"roof","name":"Uno"}}
+{"i":"w420563131","la":15.756462,"lo":-86.831684,"cc":"HN","t":{"addr:street":"Carretera a Tela","building":"yes","name":"Texaco"}}
+{"i":"w420565928","la":15.436134,"lo":-87.912504,"cc":"HN","t":{"building":"roof","name":"Uno"}}
+{"i":"w420566128","la":14.083597,"lo":-87.173496,"cc":"HN","t":{"building":"roof","name":"Puma"}}
+{"i":"w420570080","la":15.436511,"lo":-87.922231,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w420571691","la":15.77662,"lo":-86.786926,"cc":"HN","t":{"addr:city":"La Ceiba","brand":"Puma","name":"Puma"}}
+{"i":"w420571712","la":15.77267,"lo":-86.786877,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"w420572413","la":14.077279,"lo":-87.167021,"cc":"HN","t":{"addr:street":"Anillo Periférico","building":"roof","name":"Uno"}}
+{"i":"w420573230","la":15.709822,"lo":-86.918299,"cc":"HN","t":{"building":"yes","name":"Dippsa"}}
+{"i":"w420595712","la":14.087926,"lo":-87.19109,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Centroamerica","building":"roof","name":"Uno"}}
+{"i":"w420613517","la":15.78065,"lo":-87.436834,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w420613528","la":15.672583,"lo":-87.333732,"cc":"HN","t":{"area":"yes","building":"yes","name":"Seal"}}
+{"i":"w420613568","la":15.598481,"lo":-87.212502,"cc":"HN","t":{"addr:city":"San Juan Pueblo","building":"yes","name":"Puma"}}
+{"i":"w420618038","la":14.104976,"lo":-87.173311,"cc":"HN","t":{"addr:street":"Anillo Periférico","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w420620095","la":15.599739,"lo":-87.198086,"cc":"HN","t":{"addr:city":"San Juan Pueblo","building":"roof","name":"Gasolinera Efrata"}}
+{"i":"w420623862","la":14.0958,"lo":-87.15876,"cc":"HN","t":{"addr:street":"Anillo Periférico","building":"roof","name":"Uno"}}
+{"i":"w420626041","la":14.084691,"lo":-87.180886,"cc":"HN","t":{"addr:street":"Bulevar Suyapa","building":"yes","name":"Uno"}}
+{"i":"w420627943","la":15.477922,"lo":-87.973337,"cc":"HN","t":{"addr:street":"27 Calle","building":"retail","name":"American"}}
+{"i":"w420627959","la":15.452975,"lo":-87.947946,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w420627975","la":15.446944,"lo":-87.943058,"cc":"HN","t":{"building":"roof","name":"Texaco"}}
+{"i":"w420627977","la":15.447149,"lo":-87.943111,"cc":"HN","t":{"building":"yes","name":"Texaco"}}
+{"i":"w420635973","la":15.782735,"lo":-86.790634,"cc":"HN","t":{"addr:city":"La Ceiba","name":"Comer Q"}}
+{"i":"w420641349","la":14.08038,"lo":-87.163531,"cc":"HN","t":{"addr:city":"tegucigalpa","addr:street":"Anillo Periférico","building":"yes","name":"Puma"}}
+{"i":"w420644750","la":15.474671,"lo":-87.970766,"cc":"HN","t":{"addr:street":"Autopista Sps-La Lima E->O","building":"yes","name":"Puma"}}
+{"i":"w420675118","la":14.060392,"lo":-87.18272,"cc":"HN","t":{"addr:street":"Bulevar Centroamerica","brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w420677061","la":14.067267,"lo":-87.184354,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Centroamerica","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w420799890","la":14.072359,"lo":-87.184878,"cc":"HN","t":{"addr:street":"Bulevar Centroamerica","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w420826319","la":14.090961,"lo":-87.190327,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Calle Real de Minas","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w420885913","la":15.410114,"lo":-87.841246,"cc":"HN","t":{"addr:street":"Autopista SPS - La Lima","building":"roof","layer":"1","name":"Texaco"}}
+{"i":"w420970201","la":14.104734,"lo":-87.194437,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Avenida La Paz","building":"roof","name":"Texaco"}}
+{"i":"w421126551","la":14.08901,"lo":-87.225943,"cc":"HN","t":{"brand":"Puma","building":"roof","compressed_air":"yes","layer":"1","name":"Puma"}}
+{"i":"w421141204","la":14.091326,"lo":-87.210252,"cc":"HN","t":{"brand":"Uno","building":"roof","name":"UNO"}}
+{"i":"w421155931","la":14.092129,"lo":-87.208059,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w421176666","la":15.059852,"lo":-88.753441,"cc":"HN","t":{"building":"yes"}}
+{"i":"w421187867","la":14.79689,"lo":-88.777593,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w421204319","la":14.105854,"lo":-87.161075,"cc":"HN","t":{"addr:street":"Anillo Periférico","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w421207084","la":14.086804,"lo":-87.157497,"cc":"HN","t":{"addr:street":"Anillo Periférico","building":"roof","name":"Uno"}}
+{"i":"w421308769","la":14.066326,"lo":-87.211176,"cc":"HN","t":{"building":"yes","name":"Puma"}}
+{"i":"w421320624","la":14.07287,"lo":-87.198466,"cc":"HN","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w422276223","la":15.762052,"lo":-86.785708,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w426289425","la":15.269766,"lo":-83.774516,"cc":"HN","t":{"addr:city":"Puerto Lempira","building":"yes","name":"Gasolinera Elvir"}}
+{"i":"w449567850","la":14.106521,"lo":-87.192636,"cc":"HN","t":{"name":"Gasolinera Uno"}}
+{"i":"w449572089","la":14.404982,"lo":-87.079115,"cc":"HN","t":{"name":"Mobil 1"}}
+{"i":"w450834884","la":14.418307,"lo":-87.080445,"cc":"HN","t":{"name":"gasolinera Puma"}}
+{"i":"w453626763","la":15.78703,"lo":-86.79621,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w454574866","la":15.773822,"lo":-86.766391,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w469415578","la":15.93846,"lo":-85.902878,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w469521519","la":14.730856,"lo":-88.432089,"cc":"HN","t":{"description":"Estacion de Servicios FaresAgroferreteria Fares","fuel:diesel":"yes","fuel:octane_92":"yes","fuel:octane_98":"yes","name":"Estacion de Servicios Fares","opening_hours":"05:30-20:30","operator":"Fares, Grupo Ari"}}
+{"i":"w490673669","la":13.542268,"lo":-87.483694,"cc":"HN","t":{"addr:city":"Nacaome","addr:street":"Carretera Panamericana","brand":"Uno","building":"yes","name":"UNO"}}
+{"i":"w490673676","la":13.542608,"lo":-87.482794,"cc":"HN","t":{"addr:city":"Nacaome","name":"Gasolinera Puma"}}
+{"i":"w512684071","la":16.342476,"lo":-86.474049,"cc":"HN","t":{"addr:city":"Mount Pleasant","addr:street":"Carretera Principal de la Isla de Roatán","brand":"BIP","building":"yes"}}
+{"i":"w512699170","la":16.347894,"lo":-86.466977,"cc":"HN","t":{"addr:street":"Carretera Principal de la Isla de Roatán","building":"yes","name":"Petrosun","self_service":"no"}}
+{"i":"w513050798","la":16.305777,"lo":-86.589162,"cc":"HN","t":{"building":"yes","name":"Petrosun"}}
+{"i":"w513840093","la":16.442386,"lo":-85.88842,"cc":"HN","t":{}}
+{"i":"w542006476","la":14.41956,"lo":-87.066005,"cc":"HN","t":{"name":"Gasolinera Pehón"}}
+{"i":"w587837636","la":13.523972,"lo":-87.47762,"cc":"HN","t":{"brand":"Independent","building":"yes"}}
+{"i":"w624755944","la":14.556324,"lo":-86.83489,"cc":"HN","t":{"addr:city":"Guaimaca","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Gasolinera Puma"}}
+{"i":"w624755947","la":14.555442,"lo":-86.827524,"cc":"HN","t":{"addr:city":"Guaimaca","addr:street":"Entrada principal a Guaimaca","name":"Gasolinera UNO"}}
+{"i":"w626288394","la":14.773954,"lo":-89.07882,"cc":"HN","t":{"name":"Gasolinera"}}
+{"i":"w628147313","la":14.128804,"lo":-87.227504,"cc":"HN","t":{"addr:city":"Tegucigalpa","brand":"Texaco","fuel:diesel":"yes","fuel:octane_92":"yes","fuel:octane_95":"yes","name":"Texaco Cerro Grande 4","payment:cash":"yes","payment:credit_cards":"yes"}}
+{"i":"w659556052","la":14.870173,"lo":-89.062646,"cc":"HN","t":{"addr:city":"Santa Rita","addr:housenumber":"El Jaral","addr:street":"CA-11","brand":"Uno","building":"roof","fuel:diesel":"yes","name":"Uno-El Jaral","operator":"Gasolinera EL Jaral","payment:american_express":"yes","payment:cash":"yes","payment:mastercard":"yes","payment:visa":"yes"}}
+{"i":"w661904569","la":14.015397,"lo":-86.569487,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w717322669","la":14.84524,"lo":-85.901565,"cc":"HN","t":{"addr:city":"Catacamas","addr:postcode":"16201","name":"Gasolinera DIPPSA"}}
+{"i":"w721698389","la":15.485368,"lo":-87.979765,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w722305410","la":14.073489,"lo":-87.165723,"cc":"HN","t":{"brand":"Puma","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Puma","self_service":"no"}}
+{"i":"w761369120","la":15.457988,"lo":-87.952977,"cc":"HN","t":{"brand":"Uno","name":"Uno"}}
+{"i":"w770782955","la":15.255986,"lo":-83.783386,"cc":"HN","t":{"name":"Hayloock"}}
+{"i":"w770782957","la":15.268974,"lo":-83.773686,"cc":"HN","t":{"name":"Hayloock"}}
+{"i":"w841503247","la":14.016161,"lo":-87.197723,"cc":"HN","t":{"brand":"Puma","name":"Puma Germania"}}
+{"i":"w841560807","la":14.028349,"lo":-87.206288,"cc":"HN","t":{}}
+{"i":"w857331523","la":14.012768,"lo":-87.012589,"cc":"HN","t":{"name":"Gasolinera Callejón Central"}}
+{"i":"w863416274","la":14.089111,"lo":-87.22643,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w884491176","la":14.794562,"lo":-87.34261,"cc":"HN","t":{"name":"Gasolinera Davis"}}
+{"i":"w889654678","la":14.809103,"lo":-87.342874,"cc":"HN","t":{"name":"Gasolinera Medina"}}
+{"i":"w893785620","la":15.467254,"lo":-87.781472,"cc":"HN","t":{"brand":"Texaco","building":"yes"}}
+{"i":"w893971319","la":15.37116,"lo":-87.802702,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w904760483","la":14.034248,"lo":-87.143333,"cc":"HN","t":{"building":"yes","name":"Gasolinera American"}}
+{"i":"w918194496","la":13.308487,"lo":-87.17849,"cc":"HN","t":{}}
+{"i":"w931231736","la":14.022749,"lo":-87.105272,"cc":"HN","t":{"addr:city":"Tatumbla","brand":"Gasolinera Puma","building":"residential","fuel:Gasolina":"yes","fuel:diesel":"yes","fuel:octane_98":"yes","name":"Gasolinera PUMA"}}
+{"i":"w935818293","la":14.119706,"lo":-87.255985,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w936179833","la":14.028908,"lo":-86.570446,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"w936179834","la":14.02925,"lo":-86.57125,"cc":"HN","t":{"addr:city":"Danlí","brand":"Texaco","name":"Texaco"}}
+{"i":"w961695881","la":14.03925,"lo":-86.573952,"cc":"HN","t":{}}
+{"i":"w965297968","la":14.022297,"lo":-86.595625,"cc":"HN","t":{"name":"Gasolinera Puma"}}
+{"i":"w965297969","la":14.022513,"lo":-86.595667,"cc":"HN","t":{}}
+{"i":"w965297985","la":14.021268,"lo":-86.602547,"cc":"HN","t":{}}
+{"i":"w965299631","la":14.025324,"lo":-86.58653,"cc":"HN","t":{}}
+{"i":"w965299632","la":14.025122,"lo":-86.586316,"cc":"HN","t":{}}
+{"i":"w976189390","la":14.412938,"lo":-88.95437,"cc":"HN","t":{}}
+{"i":"w976189391","la":14.412757,"lo":-88.947821,"cc":"HN","t":{"name":"Gasolinera La Herradura"}}
+{"i":"w979444467","la":15.658809,"lo":-88.185234,"cc":"HN","t":{"name":"Gasolinera Puma"}}
+{"i":"w1032731595","la":14.042884,"lo":-87.227431,"cc":"HN","t":{"brand":"Puma","name":"Puma"}}
+{"i":"w1032731598","la":14.044087,"lo":-87.226709,"cc":"HN","t":{"addr:street":"Anillo Periférico","brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w1032778779","la":14.048633,"lo":-87.223182,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w1049212270","la":14.441369,"lo":-89.182608,"cc":"HN","t":{"brand":"Texaco","building":"roof","name":"Texaco"}}
+{"i":"w1050126696","la":14.421447,"lo":-89.188003,"cc":"HN","t":{"brand":"Puma","building":"roof","name":"Gasolinera Bella Vista"}}
+{"i":"w1104819913","la":14.043576,"lo":-87.148706,"cc":"HN","t":{"brand":"Puma","name":"Puma Villa Vieja"}}
+{"i":"w1104821641","la":14.047428,"lo":-87.155208,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w1105971234","la":13.990923,"lo":-88.354601,"cc":"HN","t":{"name":"los mal encarados ,Camasca"}}
+{"i":"w1162655208","la":14.046395,"lo":-88.018338,"cc":"HN","t":{"addr:city":"Cabañas","building":"yes","name":"Gasolinera Big Petrol"}}
+{"i":"w1175463332","la":14.046316,"lo":-87.248722,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w1182013888","la":14.857166,"lo":-88.828518,"cc":"HN","t":{"addr:city":"Dulce Nombre","addr:street":"Avenida Central Norte","building":"industrial","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:lpg":"yes","name":"Gasolinera de la entrada"}}
+{"i":"w1182013891","la":14.861994,"lo":-88.823743,"cc":"HN","t":{"addr:city":"Dulce Nombre","brand":"OXXI","building":"industrial","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Gasolinera OXXI","operator":"Privado"}}
+{"i":"w1182140846","la":15.129865,"lo":-87.147804,"cc":"HN","t":{"brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w1182352097","la":14.539518,"lo":-88.946324,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w1185475656","la":13.488072,"lo":-87.55002,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w1185706617","la":14.642423,"lo":-88.890804,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w1190119640","la":14.817447,"lo":-88.777442,"cc":"HN","t":{"addr:street":"Carretera Santa Rosa - La Entrada","brand":"Texaco","building":"roof","name":"Texaco El Mirador"}}
+{"i":"w1193380849","la":15.770395,"lo":-86.73822,"cc":"HN","t":{"building":"yes","name":"Gasolinera Cordillera"}}
+{"i":"w1193385283","la":15.77432,"lo":-86.728566,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w1194159282","la":14.010818,"lo":-87.025605,"cc":"HN","t":{}}
+{"i":"w1202970110","la":14.109955,"lo":-87.178495,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w1203875853","la":14.078167,"lo":-87.203203,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w1218675785","la":14.076502,"lo":-87.194715,"cc":"HN","t":{"brand":"Uno","building":"yes","covered":"yes","name":"Uno"}}
+{"i":"w1258911278","la":14.028423,"lo":-86.579587,"cc":"HN","t":{"building":"yes"}}
+{"i":"w1273849913","la":15.263265,"lo":-88.5404,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w1290539529","la":16.360821,"lo":-86.448561,"cc":"HN","t":{"brand":"BIP","building":"roof","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:kerosene":"no","layer":"1","payment:cash":"yes","payment:credit_cards":"yes","self_service":"no"}}
+{"i":"w1362897506","la":15.467325,"lo":-87.965941,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:postcode":"21103","addr:street":"Bulevar del Este","brand":"Texaco","building":"yes","fuel:Regular":"yes","fuel:diesel":"yes","fuel:octane_95":"yes","name":"Texaco","self_service":"yes"}}
+{"i":"w1363036009","la":14.663815,"lo":-88.871311,"cc":"HN","t":{"brand":"Puma","building":"yes","name":"Puma"}}
+{"i":"w1394007612","la":14.061185,"lo":-87.23798,"cc":"HN","t":{"brand":"UNO","fuel:diesel":"yes","fuel:octane_92":"yes","name":"Uno los alcaldes"}}
+{"i":"w1394007905","la":14.060454,"lo":-87.233332,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w1415749218","la":14.372502,"lo":-87.605655,"cc":"HN","t":{"brand":"Texaco","building":"roof","layer":"1","name":"Texaco","self_service":"no"}}
+{"i":"w1419480999","la":14.778409,"lo":-88.77902,"cc":"HN","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w1430107143","la":14.779371,"lo":-88.765663,"cc":"HN","t":{"atm":"no","brand":"Puma","name":"Puma Los Ángeles","opening_hours":"24/7","self_service":"no"}}
+{"i":"w1432391960","la":14.019821,"lo":-86.573899,"cc":"HN","t":{}}
+{"i":"w1449675151","la":14.102547,"lo":-87.185248,"cc":"HN","t":{}}
+{"i":"w1460865375","la":14.554213,"lo":-86.651322,"cc":"HN","t":{"building":"yes","layer":"1","name":"Gasolinera UNO"}}
+{"i":"w1474026231","la":15.475319,"lo":-88.008522,"cc":"HN","t":{"brand":"Texaco","building":"yes","name":"Texaco"}}
+{"i":"w1485465954","la":14.829723,"lo":-85.836784,"cc":"HN","t":{}}
+{"i":"w1531568111","la":14.042341,"lo":-87.223162,"cc":"HN","t":{"brand":"Puma","name":"Puma Valle Escondido","not:brand:wikidata":"Q7259769"}}
+{"i":"w1558585679","la":15.489633,"lo":-88.026063,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Avenida Nueva Orleans","brand":"Texaco","name":"Texaco"}}
+{"i":"w1584076858","la":13.293413,"lo":-87.193141,"cc":"HN","t":{"addr:city":"Choluteca","addr:street":"10ª Avenida SO, Barrio El Estadio","brand":"Shell","compressed_air":"yes","name":"Shell | El Estadio"}}
+{"i":"w1587937808","la":13.302769,"lo":-87.183838,"cc":"HN","t":{"addr:city":"Choluteca","addr:street":"3ª Calle SE","brand":"Puma","fuel:diesel":"yes","fuel:octane_80":"yes","fuel:octane_90":"yes","name":"Puma Energy | El Aterrizaje"}}
+{"i":"w1587951339","la":13.305823,"lo":-87.189482,"cc":"HN","t":{"addr:city":"Choluteca","addr:street":"Calle Vicente Williams","brand":"Uno","name":"Uno"}}
+{"i":"w1587951340","la":13.306237,"lo":-87.189673,"cc":"HN","t":{"addr:city":"Choluteca","addr:street":"Avenida Central Paulino Valladares","brand":"Puma","name":"Puma"}}
+{"i":"r6251493","la":15.503175,"lo":-88.008214,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Autopista Sps-La Lima E->O","building":"yes","building_1":"roof","name":"Puma","type":"multipolygon"}}
+{"i":"r6251494","la":15.501609,"lo":-87.994756,"cc":"HN","t":{"building":"yes","building_1":"roof=permanent","name":"Puma","type":"multipolygon"}}
+{"i":"r6251496","la":15.494332,"lo":-87.98628,"cc":"HN","t":{"addr:city":"San Pedro Sula","addr:street":"Autopista Sps-La Lima E->O","building":"yes","building_1":"roof","name":"Uno","type":"multipolygon"}}
+{"i":"r6256359","la":15.42168,"lo":-87.92583,"cc":"HN","t":{"addr:street":"Autopista Sps-La Lima O->E","building":"yes","building_2":"roof","name":"Puma","type":"multipolygon"}}
+{"i":"r6258950","la":14.080585,"lo":-87.209583,"cc":"HN","t":{"building":"yes","name":"Uno","type":"multipolygon"}}
+{"i":"r6260915","la":14.085965,"lo":-87.186966,"cc":"HN","t":{"addr:city":"Tegucigalpa","addr:street":"Bulevar Suyapa","brand":"Texaco","building":"yes;roof","name":"Texaco","shop":"convenience","type":"multipolygon"}}
+{"i":"n497377771","la":12.144247,"lo":-86.224107,"cc":"NI","t":{"brand":"Puma","name":"Puma - Larreynaga","operator":"Puma Energy"}}
+{"i":"n699201983","la":12.095524,"lo":-86.323853,"cc":"NI","t":{"name":"UNO - Ticomo","operator":"Uno"}}
+{"i":"n699202222","la":12.13288,"lo":-86.340464,"cc":"NI","t":{"fuel:HGV_diesel":"no","fuel:diesel":"no","operator":"Indipend."}}
+{"i":"n816331865","la":12.110008,"lo":-85.371707,"cc":"NI","t":{"brand":"Uno","name":"Uno","operator":"Uno"}}
+{"i":"n1746094415","la":12.091509,"lo":-86.324165,"cc":"NI","t":{"name":"Gasolinera Uno - Ticomo","operator":"Grupo Terra"}}
+{"i":"n1793253309","la":12.147186,"lo":-86.191113,"cc":"NI","t":{"brand":"Uno","fuel:diesel":"yes","kerosene":"yes","name":"UNO - La Subasta","operator":"Grupo Terra"}}
+{"i":"n1848778400","la":13.211835,"lo":-86.111257,"cc":"NI","t":{"name":"Petronic","operator":"Petronic"}}
+{"i":"n1848788724","la":12.146896,"lo":-86.188338,"cc":"NI","t":{"name":"Petronic","operator":"Petronic","reference_point":"yes"}}
+{"i":"n1995471484","la":12.163652,"lo":-83.066189,"cc":"NI","t":{"name":"Gasolinera El Isleño"}}
+{"i":"n2034337029","la":11.999611,"lo":-86.115136,"cc":"NI","t":{"brand":"Puma","name":"PUMA - Nindirí","operator":"Puma Energy"}}
+{"i":"n2124165067","la":12.414843,"lo":-85.748104,"cc":"NI","t":{}}
+{"i":"n2188752104","la":11.123423,"lo":-84.776205,"cc":"NI","t":{"brand":"DNP-Petronic","name":"Petronic"}}
+{"i":"n2206264631","la":12.920929,"lo":-85.921486,"cc":"NI","t":{"name":"Gasolinera UNO"}}
+{"i":"n2206283989","la":12.920556,"lo":-85.929982,"cc":"NI","t":{"name":"Gasolinera UNO"}}
+{"i":"n2245901926","la":12.150536,"lo":-86.24942,"cc":"NI","t":{"brand":"Uno","name":"Uno","operator":"Grupo Terra"}}
+{"i":"n2339854513","la":12.047086,"lo":-86.194796,"cc":"NI","t":{"brand":"Uno","name":"UNO - San Donato","operator":"UNO"}}
+{"i":"n2339860585","la":12.042717,"lo":-86.202633,"cc":"NI","t":{"addr:street":"Carretera a Ticuantepe","brand":"UNO","name":"Gasolinera Uno Ticuantepe"}}
+{"i":"n2339947774","la":12.113701,"lo":-86.272989,"cc":"NI","t":{"brand":"Puma","name":"Puma - Americano","operator":"Puma Energy"}}
+{"i":"n2345175949","la":12.112928,"lo":-86.260647,"cc":"NI","t":{"brand":"Uno","name":"Uno - Villa Fontana CM11854","operator":"Grupo Terra"}}
+{"i":"n2435838235","la":12.734435,"lo":-86.126042,"cc":"NI","t":{"addr:street":"UNO DARIO","building":"yes","name":"Shell Darío"}}
+{"i":"n2462598802","la":12.146486,"lo":-86.178098,"cc":"NI","t":{"brand":"Puma","name":"Puma","operator":"Puma Energy"}}
+{"i":"n2462598909","la":12.134412,"lo":-86.255718,"cc":"NI","t":{"name":"Puma - Cristo Rey","opening_hours":"24/7"}}
+{"i":"n2463235648","la":12.106988,"lo":-86.317502,"cc":"NI","t":{"name":"Puma - Nejapa","operator":"Puma Energy"}}
+{"i":"n2463311682","la":12.146043,"lo":-86.173915,"cc":"NI","t":{"brand":"Uno","name":"Uno","operator":"Grupo Terra"}}
+{"i":"n2468016332","la":11.99351,"lo":-84.760431,"cc":"NI","t":{}}
+{"i":"n2539247387","la":11.938896,"lo":-86.18991,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n2539247395","la":11.909714,"lo":-86.140269,"cc":"NI","t":{"name":"DNP Petronic"}}
+{"i":"n2539247452","la":12.145496,"lo":-86.289215,"cc":"NI","t":{"compressed_air":"yes","name":"S-mart","opening_hours":"24/7"}}
+{"i":"n2571516077","la":12.575805,"lo":-87.026318,"cc":"NI","t":{"addr:city":"Chichigalpa","name":"Gasolinera UNO"}}
+{"i":"n2610439604","la":11.880292,"lo":-86.050555,"cc":"NI","t":{"atm":"yes","brand":"DNP","name":"DNP Shalom","official_name":"DNP Shalom Diria"}}
+{"i":"n2648674874","la":14.04063,"lo":-83.378898,"cc":"NI","t":{"fuel:biodiesel":"no","fuel:biogas":"no","fuel:diesel":"yes","fuel:electricity":"yes","name":"Gasolinera Manati"}}
+{"i":"n2664321264","la":12.133649,"lo":-86.19885,"cc":"NI","t":{"name":"UNO - Mayoreo","operator":"Grupo Terra"}}
+{"i":"n2664321266","la":12.128318,"lo":-86.202889,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n2667748240","la":11.909064,"lo":-86.205612,"cc":"NI","t":{}}
+{"i":"n2676352476","la":11.849146,"lo":-86.194765,"cc":"NI","t":{"name":"Uno"}}
+{"i":"n2676352477","la":11.849366,"lo":-86.195013,"cc":"NI","t":{"name":"Uno"}}
+{"i":"n2676352478","la":11.851502,"lo":-86.202497,"cc":"NI","t":{"name":"Puma"}}
+{"i":"n2782572870","la":12.103536,"lo":-86.247415,"cc":"NI","t":{}}
+{"i":"n2785615861","la":12.067043,"lo":-85.102573,"cc":"NI","t":{"operator":"Petronic"}}
+{"i":"n2837461301","la":12.308685,"lo":-86.054373,"cc":"NI","t":{"name":"UNO"}}
+{"i":"n2892704328","la":11.899526,"lo":-85.929397,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n3108347594","la":13.145349,"lo":-85.734757,"cc":"NI","t":{}}
+{"i":"n3112034254","la":12.068641,"lo":-85.09336,"cc":"NI","t":{"name":"Gasolinear Santo Tomas"}}
+{"i":"n3132184561","la":12.198485,"lo":-84.279522,"cc":"NI","t":{}}
+{"i":"n3138765616","la":12.256391,"lo":-85.642915,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n3217633063","la":12.577872,"lo":-87.026329,"cc":"NI","t":{"addr:city":"Chichigalpa","name":"Gasolinera Petronic"}}
+{"i":"n3275101645","la":12.471773,"lo":-85.657676,"cc":"NI","t":{"addr:city":"Boaco","name":"Gasolinera UNO","operator":"Uno Petrol","website":"https://www.uno-terra.com"}}
+{"i":"n3408012149","la":12.004573,"lo":-83.775679,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n3529525090","la":11.691018,"lo":-84.458513,"cc":"NI","t":{"addr:city":"Nueva Guinea","addr:street":"Zona # 8","name":"Cootraprica R.L."}}
+{"i":"n3529525091","la":11.691279,"lo":-84.457381,"cc":"NI","t":{"addr:city":"Nueva Guinea RACCS","addr:street":"Zona # 8","name":"Petronic"}}
+{"i":"n3553844953","la":11.453887,"lo":-86.069494,"cc":"NI","t":{"fuel:diesel":"yes","fuel:octane_91":"yes","name":"Bar Coquito"}}
+{"i":"n3621539270","la":12.108081,"lo":-86.249003,"cc":"NI","t":{"name":"Distribuidora de Gas Eben-Ezer","phone":"2252-6300 / 2277-5747 / 8652-9917 / 8811-2501"}}
+{"i":"n3758372886","la":13.396948,"lo":-86.269724,"cc":"NI","t":{}}
+{"i":"n3762138179","la":13.350836,"lo":-86.397184,"cc":"NI","t":{}}
+{"i":"n3766694979","la":13.37713,"lo":-86.401357,"cc":"NI","t":{}}
+{"i":"n3861633996","la":11.557199,"lo":-85.577144,"cc":"NI","t":{"name":"Gasolinera Santa Isabel"}}
+{"i":"n3930929472","la":12.514258,"lo":-87.198927,"cc":"NI","t":{"name":"DNP Petronic","operator":"UNO"}}
+{"i":"n3936365351","la":12.147842,"lo":-86.318885,"cc":"NI","t":{"brand":"UNO","geonames:id":"12036882","name":"UNO Petroleos","operator":"UNO Petroleos","wikidata":"Q139627476"}}
+{"i":"n3961704558","la":12.218727,"lo":-86.690818,"cc":"NI","t":{"brand":"DNP Petronic","name":"Petronic Tizcuco","operator":"Petronic","phone":"+505 86276821","website":"http://www.dnppetronic.com.ni"}}
+{"i":"n3964779421","la":11.780795,"lo":-86.515292,"cc":"NI","t":{"geonames:id":"3617593","name":"Petronic Masachapa","wikidata":"Q139548325"}}
+{"i":"n4010994339","la":11.997778,"lo":-83.767965,"cc":"NI","t":{}}
+{"i":"n4026526648","la":13.614517,"lo":-86.473978,"cc":"NI","t":{"name":"Petronic San Ramon. Ootal."}}
+{"i":"n4040319943","la":13.640941,"lo":-86.480108,"cc":"NI","t":{}}
+{"i":"n4068671972","la":13.487663,"lo":-86.582322,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n4068677699","la":13.489512,"lo":-86.579495,"cc":"NI","t":{"name":"Puma"}}
+{"i":"n4071113923","la":12.924235,"lo":-85.84083,"cc":"NI","t":{}}
+{"i":"n4088594710","la":12.14072,"lo":-85.848271,"cc":"NI","t":{}}
+{"i":"n4100514606","la":12.881593,"lo":-86.535985,"cc":"NI","t":{"addr:street":"NIC-38","fuel:diesel":"yes","fuel:gasoline":"yes","internet_access":"wlan","name":"Gasolinera Los Ángeles","opening_hours":"24/7","payment:cash":"yes","payment:credit_cards":"yes","payment:mastercard":"yes","payment:visa_debit":"yes","phone":"+50523192344"}}
+{"i":"n4100910390","la":13.050374,"lo":-86.588138,"cc":"NI","t":{"name":"Gasolinera","opening_hours":"Mo-Su 06:00-18:00"}}
+{"i":"n4272705092","la":12.483603,"lo":-87.172386,"cc":"NI","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n4285675026","la":13.715978,"lo":-84.772371,"cc":"NI","t":{"name":"Puma"}}
+{"i":"n4285675029","la":12.927877,"lo":-85.22628,"cc":"NI","t":{}}
+{"i":"n4285675122","la":14.030096,"lo":-84.610832,"cc":"NI","t":{}}
+{"i":"n4285675598","la":13.165005,"lo":-84.966604,"cc":"NI","t":{"addr:city":"MULUKUKU","addr:street":"527M+W9 Mulukuku, Nicaragua","brand":"PUMA","name":"Puma"}}
+{"i":"n4357967894","la":12.936085,"lo":-85.920215,"cc":"NI","t":{}}
+{"i":"n4417493855","la":13.088908,"lo":-85.999942,"cc":"NI","t":{"name":"Gas Central"}}
+{"i":"n4491310689","la":13.087377,"lo":-86.35669,"cc":"NI","t":{"name":"Petronic Central"}}
+{"i":"n4545226401","la":13.063705,"lo":-86.347138,"cc":"NI","t":{"name":"A.Mairena (el pelon)"}}
+{"i":"n4545313090","la":12.966204,"lo":-86.2333,"cc":"NI","t":{"name":"Petronic La Trinidad"}}
+{"i":"n4545314092","la":13.07082,"lo":-86.350951,"cc":"NI","t":{"name":"Petronic Estelí"}}
+{"i":"n4581465745","la":12.443437,"lo":-86.867907,"cc":"NI","t":{"name":"UNO la Terminal","operator":"UNO"}}
+{"i":"n4600879191","la":13.376092,"lo":-86.484175,"cc":"NI","t":{"name":"gasolinera san Isidro"}}
+{"i":"n4690619592","la":13.722178,"lo":-84.772792,"cc":"NI","t":{"addr:street":"NIC-21","name":"Gasolinera 1"}}
+{"i":"n4692923997","la":13.033487,"lo":-86.89851,"cc":"NI","t":{"name":"UNO"}}
+{"i":"n4700151190","la":12.193279,"lo":-86.370836,"cc":"NI","t":{"name":"PUMA"}}
+{"i":"n4725245195","la":13.730924,"lo":-84.77749,"cc":"NI","t":{"addr:city":"siuna","addr:street":"NIC-5","name":"Puma"}}
+{"i":"n4755328749","la":11.792815,"lo":-84.606554,"cc":"NI","t":{"fuel:diesel":"yes","fuel:octane_95":"yes"}}
+{"i":"n4757169621","la":12.858538,"lo":-86.104772,"cc":"NI","t":{"name":"Ines Galeano Estación De Servicio","opening_hours":"24/7"}}
+{"i":"n4763211821","la":13.566492,"lo":-86.024205,"cc":"NI","t":{"addr:street":"Nic-51","name":"Petronic"}}
+{"i":"n4765330665","la":11.679075,"lo":-84.700032,"cc":"NI","t":{}}
+{"i":"n4810540494","la":11.278646,"lo":-84.715477,"cc":"NI","t":{"name":"Gasolinera"}}
+{"i":"n4819049978","la":11.968655,"lo":-85.167071,"cc":"NI","t":{"fuel:GTL_diesel":"no","fuel:diesel":"yes","fuel:octane_95":"yes"}}
+{"i":"n4831801925","la":12.109025,"lo":-86.251937,"cc":"NI","t":{"addr:street":"Carretera Masaya","brand":"Puma","name":"PUMA - Santo Domingo","phone":"22705324"}}
+{"i":"n4921506327","la":12.146739,"lo":-86.282568,"cc":"NI","t":{"addr:street":"Calle Colon","name":"Gasolinera Uno CST."}}
+{"i":"n4921506328","la":12.146537,"lo":-86.282457,"cc":"NI","t":{"addr:street":"Avenida Monumental o Av William Romero","name":"Uno CST."}}
+{"i":"n5000845021","la":11.529403,"lo":-85.700338,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n5049820125","la":13.456724,"lo":-86.405069,"cc":"NI","t":{"brand":"Petronic","name":"Petronic Palacagüina","operator":"Petronic"}}
+{"i":"n5186614375","la":14.74411,"lo":-83.973073,"cc":"NI","t":{"addr:city":"waspam","name":"PETRONIC","phone":"8910-8923"}}
+{"i":"n5319550321","la":12.442587,"lo":-86.863169,"cc":"NI","t":{"addr:postcode":"21000","name":"Gasolinera DNP Petronic","opening_hours":"24/7","operator":"DNP"}}
+{"i":"n5467729201","la":12.145435,"lo":-86.260921,"cc":"NI","t":{"name":"Estacion Policial No. 1"}}
+{"i":"n5661587595","la":13.348544,"lo":-85.945834,"cc":"NI","t":{"addr:city":"Santa María de Pantasma"}}
+{"i":"n6089148275","la":12.125977,"lo":-86.265651,"cc":"NI","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n6090333471","la":12.123589,"lo":-86.26171,"cc":"NI","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n6093289906","la":12.145151,"lo":-86.274974,"cc":"NI","t":{"name":"Puma"}}
+{"i":"n6231495491","la":14.745266,"lo":-83.971237,"cc":"NI","t":{}}
+{"i":"n6441595029","la":12.067673,"lo":-85.100634,"cc":"NI","t":{"name":"Servicensa"}}
+{"i":"n6441595030","la":11.993771,"lo":-84.760761,"cc":"NI","t":{"name":"Petronic"}}
+{"i":"n6441595655","la":11.915359,"lo":-84.645043,"cc":"NI","t":{"name":"Gasolinera"}}
+{"i":"n6682514966","la":13.100882,"lo":-86.000263,"cc":"NI","t":{"name":"Gasolinera DNP Petronic"}}
+{"i":"n6682521721","la":13.110249,"lo":-86.005806,"cc":"NI","t":{"name":"Gasolinera Petronic El Chipote"}}
+{"i":"n6744609386","la":13.079634,"lo":-86.366221,"cc":"NI","t":{"name":"Venta de Gas"}}
+{"i":"n7098153686","la":12.814071,"lo":-83.961964,"cc":"NI","t":{}}
+{"i":"n7098153687","la":12.813946,"lo":-83.961738,"cc":"NI","t":{"name":"Gasolinera","opening_hours":"Mo-Su 07:00-18:00"}}
+{"i":"n7328404785","la":13.093269,"lo":-85.998131,"cc":"NI","t":{"name":"Gasolinera dnp petronic"}}
+{"i":"n7667677789","la":12.138108,"lo":-86.289671,"cc":"NI","t":{"addr:street":"18a Avenida S.O.","name":"Gasolinera Puma Güegüense (Bo. Altagracia)."}}
+{"i":"n8911577353","la":12.826081,"lo":-85.483171,"cc":"NI","t":{"name":"Girasol Mart"}}
+{"i":"n8931444517","la":12.638515,"lo":-86.541367,"cc":"NI","t":{"name":"Gasolinera Julio Negro"}}
+{"i":"n8931455317","la":12.669466,"lo":-86.435209,"cc":"NI","t":{"name":"Gasolinera"}}
+{"i":"n9395909721","la":11.858992,"lo":-86.236547,"cc":"NI","t":{}}
+{"i":"n9512094879","la":11.441505,"lo":-85.833336,"cc":"NI","t":{}}
+{"i":"n9672096162","la":12.385187,"lo":-85.502182,"cc":"NI","t":{"name":"UNO"}}
+{"i":"n9718430217","la":11.999496,"lo":-86.104773,"cc":"NI","t":{"name":"Gasolinera Puma"}}
+{"i":"n10004484596","la":13.7769,"lo":-85.415611,"cc":"NI","t":{"name":"Uno","operator":"Uno"}}
+{"i":"n11160129705","la":13.092465,"lo":-86.351841,"cc":"NI","t":{"name":"Gasolinera UNO Shell"}}
+{"i":"n11160132805","la":13.103402,"lo":-86.352757,"cc":"NI","t":{"name":"Gasolinera Uno Star Mar"}}
+{"i":"n11498412560","la":11.953874,"lo":-86.302139,"cc":"NI","t":{"name":"Puma"}}
+{"i":"n11537238443","la":13.362934,"lo":-85.669703,"cc":"NI","t":{"name":"El Chavo"}}
+{"i":"n11727160145","la":12.469984,"lo":-85.658284,"cc":"NI","t":{"addr:city":"Boaco","fuel:diesel":"yes","fuel:octane_95":"yes","name":"Gasolinera PETRONIC","operator":"Uno Petrol"}}
+{"i":"n11727216561","la":12.452192,"lo":-85.669134,"cc":"NI","t":{"addr:city":"Boaco","name":"Gasolinera de los taxista"}}
+{"i":"n12255325089","la":11.93667,"lo":-85.962618,"cc":"NI","t":{"addr:city":"Granada","addr:street":"Calle La Inmaculada","brand":"Puma","name":"Puma","shop":"convenience"}}
+{"i":"n12764578714","la":12.169222,"lo":-86.365239,"cc":"NI","t":{}}
+{"i":"n13018272466","la":12.112658,"lo":-85.372013,"cc":"NI","t":{"name":"Gasolina"}}
+{"i":"n14032218101","la":12.108796,"lo":-86.251747,"cc":"NI","t":{"name":"Gasolinera"}}
+{"i":"w45388387","la":13.09246,"lo":-86.351878,"cc":"NI","t":{"building":"yes","name":"Gasolinera","operator":"Shell"}}
+{"i":"w45775755","la":13.096884,"lo":-86.351502,"cc":"NI","t":{"addr:city":"Estelí","addr:street":"NIC-1","building":"yes","name":"Puma"}}
+{"i":"w45779430","la":13.103393,"lo":-86.352765,"cc":"NI","t":{"addr:city":"Estelí","addr:street":"NIC-1","brand":"UNO","building":"yes","name":"Uno"}}
+{"i":"w97567868","la":11.925324,"lo":-85.955348,"cc":"NI","t":{"addr:city":"Granada","addr:street":"Calle Centroamérica","building":"roof","name":"Uno"}}
+{"i":"w162783758","la":12.116523,"lo":-86.250966,"cc":"NI","t":{"building":"roof","layer":"1","name":"Petronic"}}
+{"i":"w165076017","la":12.118999,"lo":-86.314992,"cc":"NI","t":{"building":"yes","name":"UNO -","operator":"Grupo Terra"}}
+{"i":"w165076022","la":12.122839,"lo":-86.313824,"cc":"NI","t":{"building":"roof","fuel:HGV_diesel":"yes","fuel:diesel":"yes","fuel:octane_91":"yes","layer":"1","name":"PUMA - 7 Sur","operator":"Puma Energy"}}
+{"i":"w165082281","la":12.112943,"lo":-86.26568,"cc":"NI","t":{"brand":"DNA Petronic","building":"roof","layer":"1","name":"PETRONIC - Villa Fontana","operator":"Inversiones Zanzibar S.A."}}
+{"i":"w169186304","la":12.104088,"lo":-86.247498,"cc":"NI","t":{"brand":"Uno","building":"roof","layer":"1","name":"UNO - Galería"}}
+{"i":"w186698896","la":12.10905,"lo":-86.251943,"cc":"NI","t":{"addr:street":"Carretera Masaya","building":"roof","layer":"1"}}
+{"i":"w203417690","la":12.15362,"lo":-86.267409,"cc":"NI","t":{"brand":"Puma","building":"roof","layer":"1","name":"Puma - Loyola","operator":"Puma Energy"}}
+{"i":"w209133836","la":12.093943,"lo":-85.354878,"cc":"NI","t":{"brand":"Petronic","fuel:1_25":"no","fuel:1_50":"no","fuel:biodiesel":"no","fuel:biogas":"no","fuel:diesel":"yes","fuel:e85":"yes","fuel:electricity":"no","name":"Petronic Juigalpa","operator":"Petronic"}}
+{"i":"w209156760","la":12.107951,"lo":-85.371091,"cc":"NI","t":{"old_ref":"Esso","operator":"Puma"}}
+{"i":"w219477854","la":12.909933,"lo":-85.949173,"cc":"NI","t":{"brand":"Petronic","building":"roof","fuel:diesel":"yes","fuel:octane_91":"yes","name":"DNP"}}
+{"i":"w225510438","la":12.135921,"lo":-86.274662,"cc":"NI","t":{"name":"DNP Petronic"}}
+{"i":"w225622143","la":12.087007,"lo":-86.231934,"cc":"NI","t":{"addr:street":"NIC-4","brand":"Uno","building":"roof","name":"UNO - Universitaria","operator":"Grupo Terra"}}
+{"i":"w225622656","la":12.081842,"lo":-86.227198,"cc":"NI","t":{"addr:street":"NIC-4","brand":"Uno","building":"roof","fuel:diesel":"yes","fuel:octane_95":"yes","layer":"1","name":"Uno","operator":"Uno"}}
+{"i":"w225761888","la":12.089435,"lo":-86.234073,"cc":"NI","t":{"addr:street":"NIC-4","brand":"DNP","building":"roof","layer":"1","name":"Petronic DNP"}}
+{"i":"w225762280","la":12.097748,"lo":-86.240525,"cc":"NI","t":{"addr:street":"NIC-4","brand":"Puma","building":"yes","name":"Puma Las Colinas","operator":"Puma Energy"}}
+{"i":"w225763406","la":12.113693,"lo":-86.273006,"cc":"NI","t":{"brand":"Puma","building":"yes","name":"PUMA"}}
+{"i":"w228613054","la":12.159066,"lo":-84.2203,"cc":"NI","t":{"name":"Gasolinera Puma"}}
+{"i":"w229030000","la":11.999526,"lo":-86.11514,"cc":"NI","t":{"addr:city":"Nindiri","addr:postcode":"43200","brand":"Puma","building":"yes","name":"Puma - Nindiri"}}
+{"i":"w235753051","la":12.116,"lo":-86.257214,"cc":"NI","t":{"addr:street":"Contralle Paseo Naciones Unides","brand":"Uno","building":"roof","layer":"1","name":"Uno - Bel Air"}}
+{"i":"w236807547","la":12.125868,"lo":-86.283974,"cc":"NI","t":{"brand":"Puma","building":"roof","layer":"1","name":"Puma - El Periodista (country)","operator":"Grupo Terra"}}
+{"i":"w236893956","la":12.114479,"lo":-86.254602,"cc":"NI","t":{"building":"roof","layer":"1","name":"Petronic","operator":"DNP Petronic"}}
+{"i":"w237414884","la":12.124866,"lo":-86.282442,"cc":"NI","t":{"brand":"Uno","building":"roof","layer":"1","name":"Uno - El Periodista"}}
+{"i":"w239136898","la":12.15952,"lo":-86.338459,"cc":"NI","t":{"addr:street":"NIC-28","building":"roof","building_1":"yes","layer":"1","name":"DNP"}}
+{"i":"w240323439","la":12.130064,"lo":-86.262167,"cc":"NI","t":{"addr:city":"Managua","addr:street":"Pista de la Resistencia","brand":"Uno","building":"roof","layer":"1","name":"UNO - Plaza El Sol","operator":"Grupo Terra"}}
+{"i":"w242426103","la":12.098206,"lo":-86.240871,"cc":"NI","t":{"addr:street":"NIC-4","brand":"Uno","building":"roof","layer":"1","name":"UNO - Las Colinas","operator":"Grupo Terra"}}
+{"i":"w243448284","la":12.145778,"lo":-86.241826,"cc":"NI","t":{"building":"roof","layer":"1","name":"Petronic"}}
+{"i":"w262617798","la":12.152043,"lo":-86.30426,"cc":"NI","t":{"building":"roof","name":"Puma - Las Brisas","operator":"Puma Energy"}}
+{"i":"w262617812","la":12.150812,"lo":-86.304351,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno - El Cortijo","operator":"Grupo Terra"}}
+{"i":"w262929883","la":12.129902,"lo":-86.231894,"cc":"NI","t":{"building":"roof","layer":"1","name":"Puma - Rubenia","operator":"Puma Energy"}}
+{"i":"w265142506","la":12.615232,"lo":-87.099155,"cc":"NI","t":{"building":"roof","name":"Tropigas"}}
+{"i":"w265330800","la":12.458267,"lo":-86.86775,"cc":"NI","t":{"building":"roof","name":"Puma"}}
+{"i":"w265330801","la":12.458365,"lo":-86.867392,"cc":"NI","t":{"building":"roof","layer":"1","name":"Puma"}}
+{"i":"w265330804","la":12.457418,"lo":-86.868118,"cc":"NI","t":{"building":"roof","fuel:octane_92":"yes","layer":"1","name":"UNO"}}
+{"i":"w270543637","la":12.150662,"lo":-86.268546,"cc":"NI","t":{"building":"yes","name":"Petronic"}}
+{"i":"w271243061","la":12.153027,"lo":-86.304925,"cc":"NI","t":{"brand":"Uno","building":"roof","layer":"1","name":"Uno - Las Brisas","operator":"Grupo Terra"}}
+{"i":"w277484756","la":11.987385,"lo":-86.095792,"cc":"NI","t":{"brand":"Puma","building":"roof","layer":"1","name":"PUMA - Masaya","operator":"Puma Energy"}}
+{"i":"w277484780","la":11.978583,"lo":-86.094732,"cc":"NI","t":{"brand":"Uno","compressed_air":"yes","name":"San Jerónimo","operator":"UNO"}}
+{"i":"w277484781","la":11.978625,"lo":-86.094766,"cc":"NI","t":{"brand":"Uno","building":"yes","compressed_air":"yes","name":"UNO - San Jerónimo","operator":"Grupo Terra"}}
+{"i":"w278144475","la":13.093269,"lo":-85.998121,"cc":"NI","t":{"addr:city":"Jinotega","building":"roof","wheelchair":"limited"}}
+{"i":"w284352739","la":11.908768,"lo":-86.14636,"cc":"NI","t":{"name":"Gasolinera UNO-Masatepe"}}
+{"i":"w288654116","la":12.128436,"lo":-86.266736,"cc":"NI","t":{"addr:city":"Managua","addr:street":"Pista Juan Pablo II","brand":"Puma","building":"roof","name":"Puma","operator":"Puma Energy"}}
+{"i":"w302825315","la":13.625513,"lo":-86.477966,"cc":"NI","t":{"name":"Servicentro Ocotal"}}
+{"i":"w305157244","la":12.420561,"lo":-86.87075,"cc":"NI","t":{"brand":"UNO","building":"yes","fuel:e85":"no","name":"UNO"}}
+{"i":"w331546037","la":13.721711,"lo":-86.137858,"cc":"NI","t":{"building":"yes","operator":"Petronic"}}
+{"i":"w333294345","la":12.200422,"lo":-86.096329,"cc":"NI","t":{"building":"yes","name":"Gasolinera UNO"}}
+{"i":"w333301827","la":12.195503,"lo":-86.103902,"cc":"NI","t":{"building":"roof","name":"Petronic"}}
+{"i":"w333326300","la":12.207251,"lo":-86.100451,"cc":"NI","t":{"name":"Gasolinera UNO"}}
+{"i":"w400683315","la":12.85297,"lo":-86.098461,"cc":"NI","t":{"building":"roof","name":"Uno"}}
+{"i":"w401126929","la":12.924554,"lo":-86.193184,"cc":"NI","t":{"addr:city":"San Isidro","addr:street":"Panamerican Highway","building":"roof","name":"Uno"}}
+{"i":"w406081488","la":12.308713,"lo":-86.054318,"cc":"NI","t":{"name":"UNO"}}
+{"i":"w408342657","la":12.155614,"lo":-86.282726,"cc":"NI","t":{"building":"roof","name":"Puma"}}
+{"i":"w415136880","la":12.860578,"lo":-86.095208,"cc":"NI","t":{"addr:city":"Sébaco","name":"Mairena"}}
+{"i":"w415153625","la":12.920912,"lo":-85.921453,"cc":"NI","t":{"building":"roof","name":"Gas"}}
+{"i":"w415390774","la":12.126419,"lo":-86.290255,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno","operator":"Grupo Terra"}}
+{"i":"w415410325","la":12.140661,"lo":-86.296747,"cc":"NI","t":{"brand":"Uno","building":"yes","name":"Uno","operator":"Grupo Terra"}}
+{"i":"w415410326","la":12.141293,"lo":-86.295779,"cc":"NI","t":{"area":"yes","brand":"Puma","building":"roof","name":"Puma - Guanacaste","operator":"Grupo Terra"}}
+{"i":"w415556051","la":11.256011,"lo":-85.869548,"cc":"NI","t":{"addr:city":"San Juan Del Sur","addr:street":"16","building":"roof","name":"Uno"}}
+{"i":"w415602054","la":12.423917,"lo":-86.875676,"cc":"NI","t":{"addr:city":"Leon","building":"roof","name":"Puma - El Paraíso"}}
+{"i":"w415613028","la":12.438532,"lo":-86.87459,"cc":"NI","t":{"area":"yes"}}
+{"i":"w415640546","la":11.936134,"lo":-85.962257,"cc":"NI","t":{"addr:city":"Granada","addr:street":"Avenida Elena Arellano","atm":"yes","brand":"Uno","building":"roof","name":"Uno","shop":"yes"}}
+{"i":"w416169825","la":13.083498,"lo":-86.351752,"cc":"NI","t":{"building":"roof","name":"UNO (Shell Esquipula)"}}
+{"i":"w416209655","la":12.132083,"lo":-86.293256,"cc":"NI","t":{"area":"yes","building":"roof","name":"Puma"}}
+{"i":"w417095003","la":12.143263,"lo":-86.293128,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w417095006","la":12.141877,"lo":-86.295013,"cc":"NI","t":{"brand":"Uno","building":"roof","compressed_air":"yes","name":"Uno","operator":"Grupo Terra"}}
+{"i":"w417102988","la":11.87664,"lo":-86.045734,"cc":"NI","t":{"addr:city":"Diriomos","addr:street":"Calle Central","building":"roof","name":"DNP"}}
+{"i":"w417109714","la":11.932084,"lo":-85.962128,"cc":"NI","t":{"addr:city":"Granada","addr:street":"Avenida Elena Arellano","building":"roof","name":"Petronic"}}
+{"i":"w417334334","la":11.250223,"lo":-85.875592,"cc":"NI","t":{"addr:city":"San Juan Del Sur","addr:street":"Calle del Paseo del Rey","building":"roof","name":"DNP Petronic"}}
+{"i":"w417390283","la":12.452829,"lo":-86.870322,"cc":"NI","t":{"building":"yes","name":"Uno"}}
+{"i":"w417641712","la":13.0889,"lo":-85.999933,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Gasolinera Central Gas"}}
+{"i":"w417652866","la":11.985932,"lo":-86.096547,"cc":"NI","t":{"area":"yes","building":"roof","name":"Petronic"}}
+{"i":"w417652910","la":11.982466,"lo":-86.096606,"cc":"NI","t":{"addr:city":"Masaya","addr:street":"Calle Central","area":"yes","brand":"Uno","building":"roof","name":"UNO - Coyotepe","operator":"Grupo Terra"}}
+{"i":"w417688202","la":12.128473,"lo":-86.22045,"cc":"NI","t":{"addr:street":"Pista La Sabana","building":"yes","name":"UNO - Las Américas","operator":"Grupo Terra"}}
+{"i":"w417704142","la":12.15776,"lo":-86.290014,"cc":"NI","t":{"building":"yes","name":"Petronic","website":"http://www.dnppetronic.com.ni"}}
+{"i":"w417763225","la":12.152128,"lo":-86.287908,"cc":"NI","t":{"area":"yes","building":"roof","name":"Uno","opening_hours":"24/7"}}
+{"i":"w417882994","la":11.444194,"lo":-85.826521,"cc":"NI","t":{"addr:city":"Barrio Obrero","addr:street":"NIC-2","brand":"Uno","building":"roof","name":"Uno","operator":"Grupo Terra"}}
+{"i":"w417884918","la":11.444676,"lo":-85.827104,"cc":"NI","t":{"addr:city":"Barrio Obrero","addr:street":"Pan American Highway","brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w417888619","la":11.442136,"lo":-85.824759,"cc":"NI","t":{"addr:city":"Barrio Obrero","addr:street":"NIC-2","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w417926528","la":13.093037,"lo":-86.001928,"cc":"NI","t":{"addr:city":"Jinotega","brand":"Puma","building":"roof","name":"Puma central"}}
+{"i":"w418623613","la":12.630849,"lo":-87.132089,"cc":"NI","t":{"addr:city":"Chinandega","addr:street":"1ra Calle Oeste","building":"roof","name":"Uno"}}
+{"i":"w418649385","la":12.622596,"lo":-87.120139,"cc":"NI","t":{"addr:street":"gasolinera petronif","building":"roof","layer":"1","name":"Petronic Chinandega"}}
+{"i":"w418712510","la":12.112309,"lo":-86.234917,"cc":"NI","t":{"addr:street":"Avenida Isidro Centeno Lopéz","building":"roof","name":"Cooperativa Carlos Núñez"}}
+{"i":"w418723111","la":12.623845,"lo":-87.120516,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w418750876","la":13.088744,"lo":-85.994277,"cc":"NI","t":{"addr:city":"Jinotega","addr:street":"NIC-3","brand":"Puma","building":"roof","layer":"1","name":"Puma El Chagüite"}}
+{"i":"w418776980","la":12.632876,"lo":-87.135317,"cc":"NI","t":{"addr:city":"Chinandega","addr:street":"NIC-12","building":"roof","name":"DNP"}}
+{"i":"w418787004","la":13.098871,"lo":-85.99793,"cc":"NI","t":{"addr:city":"Jinotega","addr:street":"NIC-3","building":"roof","name":"Servicentro Apanas"}}
+{"i":"w418814777","la":12.625007,"lo":-87.125137,"cc":"NI","t":{"brand":"Puma","building":"roof","name":"Puma"}}
+{"i":"w419012865","la":12.625898,"lo":-87.131328,"cc":"NI","t":{"addr:city":"Chinandega","addr:street":"NIC-12","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419034372","la":12.93877,"lo":-85.906546,"cc":"NI","t":{"building":"roof","name":"Uno"}}
+{"i":"w419034383","la":12.941018,"lo":-85.904148,"cc":"NI","t":{"building":"roof","name":"Puma"}}
+{"i":"w419048714","la":12.936083,"lo":-85.920224,"cc":"NI","t":{"addr:street":"NIC-3","building":"roof","name":"Puma"}}
+{"i":"w419083571","la":12.630276,"lo":-87.128097,"cc":"NI","t":{"addr:city":"Chinandega","building":"roof","name":"Puma"}}
+{"i":"w419108421","la":12.646916,"lo":-87.12683,"cc":"NI","t":{"addr:city":"Chinandega","addr:street":"NIC-24","building":"roof","name":"Uno"}}
+{"i":"w419109250","la":11.988925,"lo":-86.097251,"cc":"NI","t":{"addr:city":"Masaya","addr:street":"Carretera a Masaya","brand":"Uno","building":"roof","name":"UNO - Masaya","operator":"Grupo Terra"}}
+{"i":"w419266231","la":12.153473,"lo":-86.252391,"cc":"NI","t":{"brand":"Uno","building":"yes","name":"UNO - Xolotlán","operator":"Grupo Terra"}}
+{"i":"w419286061","la":12.149015,"lo":-86.208877,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"UNO Waspán"}}
+{"i":"w419334526","la":12.145929,"lo":-86.253832,"cc":"NI","t":{"brand":"Puma","building":"roof","name":"Puma - El Porvenir","operator":"Puma Energy"}}
+{"i":"w419334529","la":12.145135,"lo":-86.253345,"cc":"NI","t":{"brand":"Uno","building":"yes","name":"Uno","operator":"Uno"}}
+{"i":"w419353625","la":12.335094,"lo":-86.678416,"cc":"NI","t":{"building":"roof"}}
+{"i":"w419354115","la":12.141022,"lo":-86.238177,"cc":"NI","t":{"brand":"Puma","building":"yes","loc_name":"Gasolinera La Salvadorita","name":"Puma - Salvadorita CM17682","operator":"Puma Energy"}}
+{"i":"w419508610","la":12.640085,"lo":-87.127661,"cc":"NI","t":{"addr:city":"Chinandega","addr:street":"NIC-24","building":"roof","name":"Estación de Servicio Panamericana"}}
+{"i":"w419517260","la":12.26988,"lo":-86.555237,"cc":"NI","t":{"addr:street":"NIC-28","building":"commercial","name":"Uno"}}
+{"i":"w419521033","la":12.117809,"lo":-86.249102,"cc":"NI","t":{"brand":"Puma","building":"roof","name":"Puma - Centro Comercial Managua","operator":"Puma Energy"}}
+{"i":"w419522435","la":12.591767,"lo":-87.023639,"cc":"NI","t":{"building":"roof","description":"survey by friend","name":"Uno"}}
+{"i":"w419544072","la":12.146551,"lo":-86.281429,"cc":"NI","t":{"building":"roof","name":"Fenicootaxi, R.L."}}
+{"i":"w419551042","la":12.147523,"lo":-86.284354,"cc":"NI","t":{"brand":"Uno","building":"yes","name":"Uno - El Carmen","opening_hours":"24/7","operator":"Grupo Terra"}}
+{"i":"w419551988","la":12.151416,"lo":-86.230424,"cc":"NI","t":{"building":"roof","compressed_air":"yes","name":"Uno - Santa Clara"}}
+{"i":"w419556029","la":12.435015,"lo":-86.890543,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w419574278","la":12.146255,"lo":-86.234306,"cc":"NI","t":{"brand":"UNO","building":"yes","name":"UNO - Bello Horizonte","operator":"Grupo Terra"}}
+{"i":"w419720083","la":11.758963,"lo":-86.046813,"cc":"NI","t":{"addr:city":"Nandaime","addr:street":"Pan American Highway","building":"roof","compressed_air":"yes","name":"Uno","opening_hours":"24/7","operator":"Grupo Terra"}}
+{"i":"w419720084","la":11.758937,"lo":-86.046916,"cc":"NI","t":{"addr:city":"Nandaime","addr:street":"Pan American Highway","building":"yes","compressed_air":"yes","name":"UNO - Nandaime","opening_hours":"24/7","operator":"Grupo Terra","shop":"convenience"}}
+{"i":"w419771263","la":12.153231,"lo":-86.258312,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"UNO - El Calvario","operator":"Grupo Terra"}}
+{"i":"w419774368","la":12.152465,"lo":-86.249292,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"UNO","operator":"Grupo Terra"}}
+{"i":"w419809446","la":11.758175,"lo":-86.046604,"cc":"NI","t":{"addr:city":"Nandaime","addr:street":"Pan American Highway","building":"roof"}}
+{"i":"w420386010","la":12.145649,"lo":-86.281493,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w420395865","la":12.144846,"lo":-86.260619,"cc":"NI","t":{"brand":"Uno","building":"roof","name":"Uno","operator":"Grupo Terra"}}
+{"i":"w432513570","la":13.36756,"lo":-85.672703,"cc":"NI","t":{"addr:city":"El Cuá","brand":"Estación"}}
+{"i":"w489466470","la":14.051899,"lo":-83.407893,"cc":"NI","t":{"building":"yes","name":"Harry Mycol Salinas Valle"}}
+{"i":"w494740627","la":11.998155,"lo":-84.782623,"cc":"NI","t":{"addr:city":"La Gateada","addr:street":"Carretera al Rama, km 224,NIC-7","name":"Servicensa La Gateada"}}
+{"i":"w496975768","la":12.280444,"lo":-85.510784,"cc":"NI","t":{"addr:city":"Comalapa","opening_hours":"07:00-17:00"}}
+{"i":"w525032543","la":13.731014,"lo":-84.777514,"cc":"NI","t":{"name":"Puma"}}
+{"i":"w525677314","la":11.854226,"lo":-86.427238,"cc":"NI","t":{"addr:city":"San Rafael del Sur","name":"Gasolinera"}}
+{"i":"w526877518","la":12.813928,"lo":-83.962396,"cc":"NI","t":{"brand":"Privat","fuel:octane_91":"yes","fuel:octane_95":"yes"}}
+{"i":"w529788657","la":13.722576,"lo":-84.772956,"cc":"NI","t":{"addr:city":"siuna","addr:street":"NIC-5","name":"Gasolinera San Fernando"}}
+{"i":"w532781527","la":12.452696,"lo":-86.870353,"cc":"NI","t":{"name":"Uno","operator":"UNO"}}
+{"i":"w532785611","la":12.456658,"lo":-86.865941,"cc":"NI","t":{}}
+{"i":"w532785614","la":12.455727,"lo":-86.866216,"cc":"NI","t":{"name":"Petronic","operator":"PETRONIC"}}
+{"i":"w534916156","la":12.443464,"lo":-86.86794,"cc":"NI","t":{"name":"Uno"}}
+{"i":"w537988366","la":12.066534,"lo":-85.103444,"cc":"NI","t":{"compressed_air":"yes","name":"Petronic"}}
+{"i":"w556808226","la":11.557175,"lo":-85.57714,"cc":"NI","t":{}}
+{"i":"w559492388","la":11.540394,"lo":-85.699099,"cc":"NI","t":{"building":"house","name":"Santa Ana"}}
+{"i":"w725729396","la":13.029227,"lo":-86.631902,"cc":"NI","t":{"building":"residential","shop":"car_repair"}}
+{"i":"w731135975","la":12.065727,"lo":-86.475903,"cc":"NI","t":{"building":"yes","name":"Petronic - Los Cedros"}}
+{"i":"w822802674","la":12.495741,"lo":-87.179753,"cc":"NI","t":{}}
+{"i":"w839850064","la":11.999692,"lo":-86.104521,"cc":"NI","t":{"brand":"Puma","building":"yes","name":"Puma - Las Flores"}}
+{"i":"w840992358","la":11.838088,"lo":-86.183782,"cc":"NI","t":{"building":"yes","name":"petronic"}}
+{"i":"w867327617","la":14.051851,"lo":-83.407602,"cc":"NI","t":{"building":"yes","name":"Petronic Loma Verde"}}
+{"i":"w974797409","la":12.272885,"lo":-85.084593,"cc":"NI","t":{"addr:city":"SANTO DOMINGO","addr:street":"NIC-23B","name":"Mario Junior","phone":"505 8555 4274"}}
+{"i":"w974797410","la":12.258408,"lo":-85.084223,"cc":"NI","t":{"addr:city":"Santo Domingo","addr:postcode":"56800","addr:street":"NIC-23B","name":"UNO","self_service":"no"}}
+{"i":"w1091092894","la":12.465543,"lo":-85.662238,"cc":"NI","t":{"fuel:diesel":"yes","name":"Gasolinera UNO","operator":"Gasolinera UNO"}}
+{"i":"w1481123449","la":12.152058,"lo":-86.28796,"cc":"NI","t":{"addr:street":"Calle 15 de Septiembre","car_wash":"yes","fuel:diesel":"yes","fuel:octane_95":"yes","name":"Gasolinera Uno Las Delicias del Volga","operator":"Uno","service:vehicle:filters":"yes"}}
+{"i":"w1549403946","la":11.141349,"lo":-84.764231,"cc":"NI","t":{"brand":"Uno","name":"Uno"}}
+{"i":"w1558943159","la":13.211905,"lo":-86.111426,"cc":"NI","t":{}}
+{"i":"w1573203305","la":11.511869,"lo":-85.886986,"cc":"NI","t":{"brand":"Uno","name":"UNO"}}
+{"i":"w1580229172","la":12.17323,"lo":-86.347041,"cc":"NI","t":{"building":"yes"}}
+{"i":"w1580841797","la":11.988021,"lo":-86.096862,"cc":"NI","t":{"addr:city":"Masaya","addr:postcode":"41000","addr:street":"Carretera Managua - Masaya","brand":"Uno","building":"service","layer":"1","name":"UNO-Las Flores","operator":"Uno Nicaragua"}}
+{"i":"r6233950","la":12.146675,"lo":-86.282522,"cc":"NI","t":{"building":"roof","name":"Puma","type":"multipolygon"}}
+{"i":"r6236899","la":12.132868,"lo":-86.258211,"cc":"NI","t":{"addr:city":"Managua","addr:street":"Rotonda Santo Domingo","brand":"Uno","building":"yes","layer":"1","name":"UNO - Cristo Rey","opening_hours":"24/7","operator":"Grupo Terra","type":"multipolygon"}}
+{"i":"n288651120","la":9.90294,"lo":-83.681629,"cc":"CR","t":{"addr:city":"Turrialba","addr:street":"Calle 2","brand":"Servicentro","name":"Gasolinera Hnos Orozco","opening_hours":"24/7","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes"}}
+{"i":"n288667863","la":9.889754,"lo":-83.884936,"cc":"CR","t":{"addr:city":"Cot","addr:street":"Vía 219","name":"Servicentro Corazón de Jesús"}}
+{"i":"n440365967","la":10.358143,"lo":-83.734854,"cc":"CR","t":{"brand":"Uno","name":"Uno"}}
+{"i":"n440680441","la":10.091201,"lo":-83.503413,"cc":"CR","t":{"addr:city":"Siquirres","brand":"Servicentro","compressed_air":"yes","name":"Servicentro Siquirres","operator":"Servicentro"}}
+{"i":"n510604199","la":10.334297,"lo":-83.950088,"cc":"CR","t":{"addr:city":"Las Horquetas","is_in":"Horquetas","name":"Servicientro Horquetas","opening_hours":"24/7"}}
+{"i":"n573505917","la":9.870715,"lo":-84.081327,"cc":"CR","t":{"addr:city":"Aserrí","addr:street":"Ruta Nacional 209","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Estación de Servicio La Trinidad"}}
+{"i":"n765181625","la":9.954805,"lo":-84.088166,"cc":"CR","t":{"name":"Gas Caribe"}}
+{"i":"n834562871","la":8.818759,"lo":-82.909871,"cc":"CR","t":{"name":"Gasolinera Sabalito"}}
+{"i":"n858116787","la":10.07102,"lo":-84.48766,"cc":"CR","t":{"name":"JSM"}}
+{"i":"n859265416","la":10.521379,"lo":-85.254963,"cc":"CR","t":{"addr:city":"Bagaces","name":"Servicentro Bagaces"}}
+{"i":"n869822830","la":10.211572,"lo":-83.678142,"cc":"CR","t":{"name":"Gasolinera Mayecasi"}}
+{"i":"n875618272","la":8.53127,"lo":-82.8386,"cc":"CR","t":{"name":"Servicentro El Parqueo"}}
+{"i":"n924942050","la":10.710388,"lo":-85.221337,"cc":"CR","t":{"addr:city":"Mogote","fuel:biodiesel":"yes","fuel:diesel":"no","fuel:e10":"yes","fuel:octane_91":"yes","name":"Gasolinera Miravalles","opening_hours":"06:00-19:00","shop":"no"}}
+{"i":"n937296416","la":9.962753,"lo":-84.047615,"cc":"CR","t":{}}
+{"i":"n1215764487","la":10.455374,"lo":-83.704097,"cc":"CR","t":{"addr:city":"Rita","addr:street":"Vía 247","name":"Servicentro Las Palmitas"}}
+{"i":"n1215790250","la":10.350589,"lo":-83.738045,"cc":"CR","t":{"addr:city":"Cariari","name":"Servicentro Astua Pirie"}}
+{"i":"n1216930906","la":11.197448,"lo":-85.620153,"cc":"CR","t":{"addr:city":"La Cruz","addr:street":"Carretera Interamericana Norte","name":"Estación de Servicio La Cruz #2"}}
+{"i":"n1217099980","la":9.821468,"lo":-84.931814,"cc":"CR","t":{"name":"Servicentro"}}
+{"i":"n1241258073","la":9.920689,"lo":-85.523726,"cc":"CR","t":{"brand":"Samara","name":"Estacion de Servicio Sámara","operator":"Samara"}}
+{"i":"n1267660205","la":9.753637,"lo":-84.053942,"cc":"CR","t":{"addr:city":"Frailes","addr:street":"Vía 222","name":"Estación de Servicio Frailes"}}
+{"i":"n1331858629","la":10.393807,"lo":-83.967201,"cc":"CR","t":{"name":"Gasolinera Isla Grande","opening_hours":"24/7","wheelchair":"yes"}}
+{"i":"n1331886536","la":10.397851,"lo":-83.829905,"cc":"CR","t":{"addr:city":"Rita","addr:street":"Vía 249","brand":"Uno","name":"Uno"}}
+{"i":"n1352131481","la":10.073777,"lo":-83.340831,"cc":"CR","t":{"name":"Gasolinera HBQ"}}
+{"i":"n1398306475","la":9.30689,"lo":-83.65941,"cc":"CR","t":{"name":"Gasolinera El Rodeo"}}
+{"i":"n1408666217","la":8.966657,"lo":-83.5216,"cc":"CR","t":{"addr:city":"Ciudad Cortés","name":"Gasolinera La Palma"}}
+{"i":"n1433884761","la":10.88939,"lo":-85.03229,"cc":"CR","t":{"addr:city":"Upala","name":"Gasolinera Enersol"}}
+{"i":"n1438070460","la":9.90557,"lo":-83.818798,"cc":"CR","t":{"name":"Servicentro Pacayas"}}
+{"i":"n1491013637","la":9.904228,"lo":-84.105925,"cc":"CR","t":{"addr:city":"San Felipe","addr:street":"Calle Herrera","name":"Estación de Servicio Trova"}}
+{"i":"n1537547779","la":9.963369,"lo":-85.664485,"cc":"CR","t":{"addr:city":"Nosara","addr:street":"Vía 160","brand":"Independent","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Servicentro Nosara"}}
+{"i":"n1538869682","la":10.030205,"lo":-85.242871,"cc":"CR","t":{"addr:city":"San Pablo","addr:street":"Vía 21","name":"Servicentro Nandayure"}}
+{"i":"n1538869685","la":10.063322,"lo":-85.417912,"cc":"CR","t":{"addr:city":"Hojancha","addr:street":"Calle 2","brand":"Copepilangosta","name":"Servicentro Coopepilangosta","operator":"Copepilangosta"}}
+{"i":"n1538869704","la":9.938286,"lo":-84.970614,"cc":"CR","t":{"addr:city":"Paquera","addr:street":"Vía 21","name":"Estación de Servicio Playa Naranjo"}}
+{"i":"n1661675794","la":10.270649,"lo":-83.774247,"cc":"CR","t":{"addr:city":"Roxana","addr:street":"Vía 247","brand":"Uno","name":"Uno"}}
+{"i":"n1723403997","la":9.797117,"lo":-84.131657,"cc":"CR","t":{"name":"Gasolinera Jorco"}}
+{"i":"n2360965770","la":10.621003,"lo":-84.524638,"cc":"CR","t":{"addr:city":"Pocosol","addr:street":"Corredor Norte","brand":"Santa Rosa","name":"Servicentro Laroxi","operator":"Laroxi"}}
+{"i":"n2520605989","la":8.821181,"lo":-82.968772,"cc":"CR","t":{"building":"yes","compressed_air":"yes","name":"Gasolinera Coto Brus / Servicentro San Vito","opening_hours":"Mo-Sa 07:00-16:00"}}
+{"i":"n2521828227","la":8.798601,"lo":-83.253328,"cc":"CR","t":{"addr:postcode":"60505","internet_access":"wlan","name":"Estación de Servicio Chacarita"}}
+{"i":"n3915317285","la":10.399882,"lo":-85.794272,"cc":"CR","t":{}}
+{"i":"n4365270417","la":10.55293,"lo":-84.284304,"cc":"CR","t":{"addr:city":"Pital","addr:street":"Vía 250","name":"Estación de Servicio Sahíno"}}
+{"i":"n4410940209","la":9.882022,"lo":-83.644749,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Turrialba #2","operator":"JSM"}}
+{"i":"n4591595997","la":10.204694,"lo":-83.743104,"cc":"CR","t":{"addr:city":"Jiménez","addr:street":"Carretera Braulio Carrillo","name":"Gasolinera M&S"}}
+{"i":"n4844083423","la":9.598405,"lo":-82.744531,"cc":"CR","t":{"addr:city":"Sixaola","addr:street":"Corredor Caribe","name":"Estación de Servicio Margarita"}}
+{"i":"n5105462063","la":10.208269,"lo":-83.901455,"cc":"CR","t":{"addr:city":"Guápiles","addr:street":"Carretera Braulio Carrillo","name":"Servicentro SC Gas","opening_hours":"24/7"}}
+{"i":"n5189886217","la":10.719441,"lo":-84.396165,"cc":"CR","t":{"addr:city":"Cutris","addr:street":"Vía 227","name":"Servicentro Coopevega"}}
+{"i":"n5636158134","la":9.946726,"lo":-84.151327,"cc":"CR","t":{"addr:city":"San Rafael","addr:street":"Autopista Próspero Fernández","name":"Fill and Go"}}
+{"i":"n6058497328","la":9.778539,"lo":-84.074712,"cc":"CR","t":{"addr:city":"Corralillo","addr:street":"Vía 222","name":"Servicentro Río Conejo"}}
+{"i":"n6125749986","la":9.096141,"lo":-83.274911,"cc":"CR","t":{"name":"El brujo"}}
+{"i":"n6241142159","la":9.650323,"lo":-84.66625,"cc":"CR","t":{"name":"Fuel Dock Los Suenos"}}
+{"i":"n6550679885","la":10.091824,"lo":-84.285365,"cc":"CR","t":{"addr:street":"Santa Gertrudis Norte","name":"Santa Lucía"}}
+{"i":"n7644716736","la":9.990845,"lo":-84.168763,"cc":"CR","t":{"access":"private","fuel:diesel":"yes","name":"Corbel Diesel","operator":"Corbel"}}
+{"i":"n8550938235","la":9.688582,"lo":-84.116664,"cc":"CR","t":{"addr:city":"Llano Bonito","addr:street":"Vía 313","name":"Estación de Servicio San Francisco"}}
+{"i":"n8715162943","la":9.878906,"lo":-83.819263,"cc":"CR","t":{}}
+{"i":"n9039181513","la":10.739146,"lo":-85.045674,"cc":"CR","t":{"addr:city":"Bijagua","addr:street":"Vía 6","compressed_air":"yes","name":"Gasolinera Bijagua","self_service":"no"}}
+{"i":"n9210856982","la":9.965561,"lo":-84.027357,"cc":"CR","t":{"addr:city":"Ipís","addr:street":"Vía 218","compressed_air":"yes","name":"Bomba Trova"}}
+{"i":"n9592851845","la":8.650578,"lo":-83.464031,"cc":"CR","t":{"addr:city":"Puerto Jiménez","addr:street":"Vía 245","name":"Servicentro Las Palmas"}}
+{"i":"n9823788001","la":10.555144,"lo":-84.651469,"cc":"CR","t":{"addr:city":"Monterrey","addr:street":"Corredor Noratlántico","name":"Estación de Servicio Monterrey"}}
+{"i":"n9856478503","la":10.457021,"lo":-84.548434,"cc":"CR","t":{"addr:city":"La Fortuna","addr:street":"Vía 141","name":"Estación de Servicio Los Ángeles"}}
+{"i":"n10769279389","la":9.968527,"lo":-84.019428,"cc":"CR","t":{}}
+{"i":"n11067551147","la":9.992076,"lo":-84.72052,"cc":"CR","t":{"name":"Servicentro El Roble"}}
+{"i":"n11831369770","la":10.286997,"lo":-83.358153,"cc":"CR","t":{}}
+{"i":"n12162408585","la":9.891725,"lo":-84.080918,"cc":"CR","t":{"name":"Servicentro Anatot"}}
+{"i":"n12166885737","la":9.921569,"lo":-83.69516,"cc":"CR","t":{"addr:city":"Santa Rosa","addr:postcode":"30509","addr:street":"Vía 230","brand":"Uno","name":"Uno"}}
+{"i":"n12557231863","la":10.36864,"lo":-85.766933,"cc":"CR","t":{"name":"Bomba Huacas"}}
+{"i":"n13101211835","la":9.086894,"lo":-83.668858,"cc":"CR","t":{"name":"Gasolinera Ventanas"}}
+{"i":"n13655718701","la":10.088118,"lo":-84.34371,"cc":"CR","t":{}}
+{"i":"w62331628","la":9.911675,"lo":-84.061871,"cc":"CR","t":{"addr:city":"San Francisco de Dos Ríos","addr:street":"Vía 211","brand":"Delta","building":"yes","name":"Delta"}}
+{"i":"w64265292","la":9.987309,"lo":-83.095743,"cc":"CR","t":{"addr:city":"Limón","addr:street":"Carretera José Joaquín Trejos Fernández","brand":"Delta","building":"roof","name":"Delta"}}
+{"i":"w65049849","la":9.95012,"lo":-84.048216,"cc":"CR","t":{"addr:city":"Guadalupe","addr:street":"Calle 67","brand":"Delta","building":"roof","compressed_air":"yes","landuse":"commercial","name":"Delta Guadalupe"}}
+{"i":"w74193653","la":11.070885,"lo":-85.629764,"cc":"CR","t":{"addr:city":"La Cruz","addr:street":"Carretera Interamericana","brand":"Texaco","building":"no","name":"Servicentro La Cruz","operator":"Texaco"}}
+{"i":"w92364855","la":10.202834,"lo":-83.789996,"cc":"CR","t":{"addr:city":"Guápiles","addr:street":"Autopista Braulio Carrillo","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","operator":"Delta"}}
+{"i":"w93099699","la":10.029504,"lo":-84.012839,"cc":"CR","t":{"addr:city":"San José","addr:postcode":"40602","addr:street":"Carretera Braulio Carrillo","building":"yes","name":"Estación de Servicio El Zurquí"}}
+{"i":"w99640240","la":9.534046,"lo":-84.488574,"cc":"CR","t":{"addr:city":"Parrita","addr:street":"Carretera Pacífica Fernández Oreamuno","brand":"Mobil","name":"Estación de Servicio La Cruz del Sur","operator":"Mobil"}}
+{"i":"w99682733","la":10.098595,"lo":-84.468986,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Molina","operator":"Molina","self_service":"no"}}
+{"i":"w102769462","la":9.989117,"lo":-83.033434,"cc":"CR","t":{"addr:city":"Limón","addr:postcode":"70101","addr:street":"Avenida Ismael Pantoja y Ricardo Alvarado","brand":"Uno","building":"roof","name":"UNO","operator":"Uno"}}
+{"i":"w106705291","la":10.613969,"lo":-85.434925,"cc":"CR","t":{"addr:city":"Liberia","addr:street":"Entrada Avenida 20","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","operator":"Delta"}}
+{"i":"w106710908","la":10.614104,"lo":-85.434749,"cc":"CR","t":{"addr:city":"Liberia","addr:street":"Carretera Interamericana Norte"}}
+{"i":"w106896434","la":10.546229,"lo":-85.588908,"cc":"CR","t":{"addr:city":"Palmira","addr:street":"Vía 21","brand":"Total","building":"yes","name":"Total El Coco","operator":"Red Total"}}
+{"i":"w108850171","la":9.968881,"lo":-84.105964,"cc":"CR","t":{"addr:city":"Santa Rosa","addr:street":"Vía 103","name":"Estación de Servicio Ruta 20","opening_hours":"24/7","phone":"2458-3807"}}
+{"i":"w109654192","la":8.533939,"lo":-83.305609,"cc":"CR","t":{"addr:city":"Puerto Jiménez","name":"Estación de Servicio Puerto Jiménez"}}
+{"i":"w110645976","la":10.102568,"lo":-84.466495,"cc":"CR","t":{"name":"Servicentro Santamaría"}}
+{"i":"w116268224","la":9.868887,"lo":-83.93043,"cc":"CR","t":{"addr:city":"Cartago","addr:street":"Transversal 20","name":"Servicentro del Oeste"}}
+{"i":"w116293154","la":9.880214,"lo":-83.918766,"cc":"CR","t":{"compressed_air":"yes","name":"Servicentro Cartago","operator":"SCE"}}
+{"i":"w117240380","la":9.865865,"lo":-83.923788,"cc":"CR","t":{"building":"roof","fuel:diesel":"yes","name":"Gasolinera Raúl Molina"}}
+{"i":"w130853029","la":10.082577,"lo":-84.470034,"cc":"CR","t":{"addr:city":"San Ramón","addr:street":"Avenida 10","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Santamaría"}}
+{"i":"w159128402","la":10.626303,"lo":-85.44391,"cc":"CR","t":{"building":"roof","name":"Estación de Servicio EMESA"}}
+{"i":"w171662363","la":9.908508,"lo":-84.068947,"cc":"CR","t":{"addr:city":"San Sebastián","building":"yes","name":"Global Fuel Tiribi","operator":"Global Fuel Tiribi"}}
+{"i":"w172868280","la":10.014549,"lo":-84.218583,"cc":"CR","t":{"addr:city":"Alajuela","addr:street":"Calle 12 - Ismael Chaverri Quesada","building":"yes","name":"AlaGas","operator":"Red Total","self_service":"no"}}
+{"i":"w176350644","la":9.970927,"lo":-84.135263,"cc":"CR","t":{"addr:city":"Ulloa","addr:street":"Vía 106","branch":"Barreal","brand":"Uno","building":"yes","landuse":"commercial","name":"Uno","operator":"Uno"}}
+{"i":"w178401307","la":9.932222,"lo":-84.061361,"cc":"CR","t":{"addr:city":"San Pedro","addr:street":"Calle 37","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación La Favorita Los Yoses","operator":"La Favorita"}}
+{"i":"w220821857","la":10.326192,"lo":-84.430472,"cc":"CR","t":{"disused:amenity":"fuel"}}
+{"i":"w232173402","la":11.061479,"lo":-85.419314,"cc":"CR","t":{"addr:city":"Santa Cecilia","building":"yes","name":"Estación de Servicio Santa Cecilia"}}
+{"i":"w267837424","la":9.952548,"lo":-84.193687,"cc":"CR","t":{"addr:city":"Pozos","addr:street":"Radial San Antonio","brand":"Delta","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta Lindora","operator":"Delta"}}
+{"i":"w268832788","la":10.311396,"lo":-84.813208,"cc":"CR","t":{"addr:city":"Monte Verde","compressed_air":"yes","name":"Estación de Servicio Monteverde","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes","self_service":"no"}}
+{"i":"w295032079","la":8.751179,"lo":-82.94245,"cc":"CR","t":{"building":"yes","name":"Estación de Servicio"}}
+{"i":"w307098413","la":9.92214,"lo":-84.074867,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0029","addr:postcode":"10104","addr:street":"Calle 11","building":"yes","name":"Estación de Servicio Barrio La Cruz"}}
+{"i":"w337760306","la":9.979547,"lo":-84.006909,"cc":"CR","t":{"addr:city":"San José","addr:place":"Coronado","brand":"Enersol","building":"yes","name":"Combustibles Coronado S.A.","phone":"2229-0220"}}
+{"i":"w340474756","la":9.911726,"lo":-84.06001,"cc":"CR","t":{"addr:city":"San Francisco de Dos Ríos","brand":"Delta","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","operator":"Delta","wheelchair":"yes"}}
+{"i":"w340751747","la":9.939538,"lo":-84.140301,"cc":"CR","t":{"addr:city":"San Rafael","addr:street":"Autopista Próspero Fernández","brand":"Uno","building":"yes","name":"UNO"}}
+{"i":"w340806414","la":9.91222,"lo":-84.063686,"cc":"CR","t":{"addr:city":"San Francisco de Dos Ríos","brand":"Delta","building":"retail","name":"Delta","wheelchair":"yes"}}
+{"i":"w341068162","la":9.899253,"lo":-84.066846,"cc":"CR","t":{"addr:city":"Desamparados","building":"yes","name":"Gasolinera Morales"}}
+{"i":"w341857769","la":9.931977,"lo":-84.05198,"cc":"CR","t":{"addr:city":"San Pedro","addr:street":"Vía 2","building":"roof","fuel:diesel":"yes","fuel:plus_91":"yes","fuel:regular":"yes","name":"Estación de Servicio San Pedro"}}
+{"i":"w341860637","la":9.930975,"lo":-84.046806,"cc":"CR","t":{"addr:city":"San Pedro","addr:street":"Vía 2","building":"roof","compressed_air":"yes","name":"Servicentro El Higuerón"}}
+{"i":"w350240822","la":10.325978,"lo":-84.423,"cc":"CR","t":{"addr:city":"Ciudad Quesada","addr:street":"Avenida Central Dominga Herrera","brand":"Delta","building":"yes","building:levels":"1","name":"Delta","smoking":"no"}}
+{"i":"w350241144","la":10.316753,"lo":-84.428114,"cc":"CR","t":{"addr:city":"Quesada","addr:street":"Calle Neftalí Quesada","compressed_air":"yes","name":"Estación de Servicio Loyba"}}
+{"i":"w362500997","la":9.794543,"lo":-84.163371,"cc":"CR","t":{"addr:city":"San Ignacio","building":"yes","name":"Estación de Servicio Coopecaraigres","operator":"Coopecaraigres R.L.","self_service":"no"}}
+{"i":"w367393127","la":9.980554,"lo":-84.177985,"cc":"CR","t":{"building":"no","name":"Sheyza"}}
+{"i":"w369686588","la":9.911062,"lo":-84.06856,"cc":"CR","t":{"addr:city":"San Francisco de Dos Ríos","addr:street":"Calle 21","brand":"Delta","building":"yes","layer":"-2","location":"surface","name":"Delta","operator":"Delta"}}
+{"i":"w369689710","la":9.918015,"lo":-84.071052,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0004","addr:postcode":"10104","addr:street":"Vía 209","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","operator":"Delta","self_service":"no"}}
+{"i":"w369729092","la":9.934909,"lo":-84.090135,"cc":"CR","t":{"addr:city":"San José","addr:street":"Paseo Colón","building":"yes","name":"Delta","operator":"Servicio Red Total"}}
+{"i":"w370356710","la":9.981685,"lo":-84.378487,"cc":"CR","t":{"addr:city":"Atenas","addr:street":"Avenida 5","building":"roof","fuel:diesel":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","layer":"1","name":"Estación de Servicio CoopeAtenas","operator":"CoopeAtenas RL","payment:mastercard":"yes","payment:visa":"yes","self_service":"no"}}
+{"i":"w372616776","la":9.929995,"lo":-84.082977,"cc":"CR","t":{"addr:city":"San José","addr:street":"Avenida 10","building":"yes","name":"La Castellana"}}
+{"i":"w372618247","la":9.927193,"lo":-84.08862,"cc":"CR","t":{"addr:city":"San José","addr:street":"Calle 20","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Soles Barrio Cuba"}}
+{"i":"w378221146","la":9.934098,"lo":-84.084666,"cc":"CR","t":{"addr:city":"San José","addr:street":"Calle 14","brand":"Tike","name":"Servicentro Las Avenidas","operator":"Enersol","roof":"yes"}}
+{"i":"w378387550","la":9.44546,"lo":-84.137509,"cc":"CR","t":{"addr:city":"Quepos","addr:street":"Carretera Pacífica Fernández Oreamuno","atm":"yes","brand":"Delta","building":"yes","name":"Delta"}}
+{"i":"w378410034","la":9.920902,"lo":-84.035979,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servi Indoor","opening_hours":"24/7","wheelchair":"yes"}}
+{"i":"w378466120","la":9.943168,"lo":-84.059729,"cc":"CR","t":{"addr:city":"Guadalupe","addr:street":"Avenida Central","compressed_air":"yes","name":"Bomba Guadalupe","roof":"yes"}}
+{"i":"w378471939","la":9.943988,"lo":-84.059159,"cc":"CR","t":{"addr:city":"Guadalupe","addr:street":"Avenida Central","brand":"Uno","compressed_air":"yes","name":"Uno","operator":"Uno","roof":"yes"}}
+{"i":"w378479909","la":9.916115,"lo":-84.040701,"cc":"CR","t":{"building":"yes","compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación de Servicio El Ranchito","opening_hours":"24/7"}}
+{"i":"w378539570","la":9.918589,"lo":-84.063151,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0021","addr:street":"Paseo de la Segunda República","building":"roof","name":"Multiservicio La Pista"}}
+{"i":"w378575995","la":9.95111,"lo":-84.103791,"cc":"CR","t":{"addr:city":"San José","addr:street":"Avenida 39","brand":"Uno","building":"yes","name":"Uno","operator":"UNO"}}
+{"i":"w378576640","la":9.951337,"lo":-84.105754,"cc":"CR","t":{"addr:city":"San José","addr:street":"Avenida 39","brand":"Uno","building":"yes","name":"Uno","operator":"UNO"}}
+{"i":"w378683348","la":9.947707,"lo":-84.091108,"cc":"CR","t":{"addr:city":"San José","addr:street":"Transversal 16","brand":"Delta","building":"yes","name":"Delta"}}
+{"i":"w378697967","la":9.945193,"lo":-84.071583,"cc":"CR","t":{"addr:city":"Calle Blancos","addr:street":"Avenida 27","building":"yes","compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación de Servicio Calle Blancos"}}
+{"i":"w378708309","la":9.961273,"lo":-84.046859,"cc":"CR","t":{"addr:city":"Moravia","addr:street":"Calle 69","brand":"Delta","building":"yes","name":"Delta Moravia"}}
+{"i":"w378816234","la":10.522942,"lo":-85.650961,"cc":"CR","t":{"addr:city":"Sardinal","building":"yes","name":"Servicentro Sardinal"}}
+{"i":"w378923076","la":9.950482,"lo":-84.058843,"cc":"CR","t":{"addr:city":"Calle Blancos","building":"yes","fuel:diesel":"yes","fuel:octane_100":"yes","name":"Bomba Montelimar","operator":"Petrolera Delta"}}
+{"i":"w379386065","la":10.352903,"lo":-85.74442,"cc":"CR","t":{"building":"roof","name":"Estacion de servicio Tamarindo"}}
+{"i":"w379393823","la":10.326606,"lo":-85.799156,"cc":"CR","t":{"addr:city":"Tamarindo","building":"roof","compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Tamarindo","operator":"JSM"}}
+{"i":"w379451197","la":10.445555,"lo":-85.555807,"cc":"CR","t":{"addr:city":"Filadelfia","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Filadelfia","operator":"JSM"}}
+{"i":"w379651617","la":9.942666,"lo":-84.078768,"cc":"CR","t":{"addr:city":"Cinco Esquinas","addr:street":"Calle Central","building":"yes","compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Tournón","roof":"yes"}}
+{"i":"w379657568","la":9.953499,"lo":-84.078368,"cc":"CR","t":{"addr:city":"San Juan de Tibás","addr:street":"Calle Central","brand":"Coopetaxi","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estacion de Servicio Coopetaxi"}}
+{"i":"w379669351","la":9.46425,"lo":-84.185282,"cc":"CR","t":{"addr:city":"Quepos","addr:street":"Carretera Pacífica Fernández Oreamuno","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Gasolinera Paquita","operator":"Valvoline","self_service":"no"}}
+{"i":"w379670243","la":9.957807,"lo":-84.078601,"cc":"CR","t":{"addr:city":"San Juan de Tibás","addr:street":"Calle Central","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w379672284","la":9.95855,"lo":-84.078611,"cc":"CR","t":{"addr:city":"San Juan de Tibás","addr:street":"Calle Central","brand":"Mobil","building":"yes","name":"Mobil Super","operator":"Mobil"}}
+{"i":"w379810553","la":9.961929,"lo":-84.074115,"cc":"CR","t":{"addr:city":"San Juan de Tibás","addr:street":"Calle 9","brand":"CIC","building":"kiosk","name":"Servicentro CICSA","operator":"CICSA"}}
+{"i":"w379954443","la":9.962581,"lo":-84.060936,"cc":"CR","t":{"addr:city":"San Vicente","addr:street":"Avenida 65","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta Moravia","operator":"Delta"}}
+{"i":"w379968392","la":10.630401,"lo":-85.442666,"cc":"CR","t":{"addr:city":"Liberia","addr:street":"Avenida 7","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM","operator":"JSM"}}
+{"i":"w379988293","la":10.624982,"lo":-85.442193,"cc":"CR","t":{"addr:city":"Liberia","addr:street":"Carretera Interamericana Norte","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación de Servicio Ciudad Blanca","operator":"Mobil"}}
+{"i":"w379988295","la":10.624906,"lo":-85.441939,"cc":"CR","t":{"building":"yes"}}
+{"i":"w380110295","la":9.9322,"lo":-84.095024,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0004","addr:postcode":"10103","addr:street":"Avenida 10 San Martín","brand":"Delta","building":"yes","name":"Delta","operator":"Petrolera Delta"}}
+{"i":"w380117912","la":9.929014,"lo":-84.069749,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0030","addr:street":"Avenida 10 San Martín","brand":"Uno","building":"yes","compressed_air":"yes","name":"Uno"}}
+{"i":"w380148227","la":9.907508,"lo":-84.665864,"cc":"CR","t":{"addr:street":"Autopista José María Castro Madriz","brand":"Castrol","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","layer":"1","name":"Servicentro Ruta 27","self_service":"no"}}
+{"i":"w380149237","la":9.893775,"lo":-84.652822,"cc":"CR","t":{"addr:city":"La Ceiba","addr:postcode":"20905","addr:street":"Autopista José María Castro Madriz","building":"yes","name":"Gasolinera Full","self_service":"no"}}
+{"i":"w380149974","la":9.874303,"lo":-84.063727,"cc":"CR","t":{"addr:city":"San Miguel","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w380236069","la":9.978219,"lo":-84.82478,"cc":"CR","t":{"addr:city":"Puntarenas","addr:street":"Avenida Central","building":"roof","name":"Estación de Servicio Full"}}
+{"i":"w380240882","la":9.980916,"lo":-84.812849,"cc":"CR","t":{"addr:city":"Puntarenas","addr:street":"Avenida Alberto Echandi Montero","building":"yes","name":"Estación de Servicio Full"}}
+{"i":"w380630942","la":9.977918,"lo":-84.829388,"cc":"CR","t":{"addr:city":"Puntarenas","addr:street":"Avenida Central","brand":"Delta","building":"yes","name":"Delta","operator":"Delta","phone":"2242 8300"}}
+{"i":"w380631184","la":9.899319,"lo":-84.067117,"cc":"CR","t":{"addr:city":"Desamparados","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Estación de Servicio Morales"}}
+{"i":"w380642192","la":10.257724,"lo":-85.014682,"cc":"CR","t":{"addr:city":"Las Juntas","brand":"TotalEnergies","building":"yes","name":"TotalEnergies","operator":"Red Petrolera","self_service":"no"}}
+{"i":"w380646309","la":10.242062,"lo":-84.994768,"cc":"CR","t":{"building":"yes","name":"PetroTica","self_service":"no"}}
+{"i":"w380652262","la":10.110615,"lo":-84.889683,"cc":"CR","t":{"addr:city":"Chomes","addr:street":"Carretera Interamericana Norte","building":"yes","name":"Gasolinera San Gerardo","self_service":"no"}}
+{"i":"w380664894","la":9.520517,"lo":-84.327843,"cc":"CR","t":{"addr:city":"Parrita","addr:postcode":"60109","addr:street":"Carretera Pacífica Fernández Oreamuno","brand":"Mobil","building":"yes","compressed_air":"yes","layer":"1","name":"Servicentro Motmot","operator":"Mobil"}}
+{"i":"w380665289","la":9.916913,"lo":-84.070496,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0148","addr:postcode":"10104","addr:street":"Vía 209","building":"yes","name":"Estación de Servicio La I Griega"}}
+{"i":"w380665306","la":9.921787,"lo":-84.072426,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0004","addr:postcode":"10104","addr:street":"Avenida 24A","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Delta"}}
+{"i":"w380665694","la":10.094929,"lo":-84.820458,"cc":"CR","t":{"addr:city":"Acapulco","addr:street":"Vía 606","building":"yes","layer":"-1","name":"Estacion de Servicio Full","self_service":"no"}}
+{"i":"w380674644","la":10.035467,"lo":-84.743274,"cc":"CR","t":{"addr:street":"Carretera Interamericana Norte","branch":"Montes de Oro","brand":"Delta","building":"yes","fuel:HGV_diesel":"yes","fuel:octane_95":"yes","horary":"24 hours","name":"Delta","operator":"Delta","phone":"2242 8300","self_service":"no","shop":"kiosk"}}
+{"i":"w380677327","la":10.265036,"lo":-85.021014,"cc":"CR","t":{"addr:city":"Las Juntas","addr:street":"Carretera Interamericana Norte","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta Limonal","operator":"Delta","self_service":"no"}}
+{"i":"w380877061","la":9.920431,"lo":-85.525151,"cc":"CR","t":{"building":"yes","name":"La Bomba"}}
+{"i":"w380896646","la":10.147004,"lo":-85.452307,"cc":"CR","t":{"addr:city":"Nicoya","addr:street":"Avenida Cacique Nicoa","building":"yes","name":"Servicentro Nicoya"}}
+{"i":"w381099170","la":9.933742,"lo":-84.112048,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0004","addr:street":"Avenida 12","brand":"Delta","building":"roof","name":"Delta La Salle","operator":"Delta"}}
+{"i":"w381145360","la":9.938245,"lo":-84.115106,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0022","addr:street":"Vía 104","brand":"Delta","building":"roof","height":"6","name":"Delta","roof:colour":"#f5deb3"}}
+{"i":"w381246749","la":9.885537,"lo":-84.067305,"cc":"CR","t":{"addr:city":"Desamparados","building":"yes","fuel:lpg":"yes","name":"GasAuto","opening_hours":"24/7","operator":"Gas Z LP"}}
+{"i":"w381328595","la":9.920689,"lo":-84.094111,"cc":"CR","t":{"addr:city":"Hatillo","addr:street":"Vía 110","brand":"Delta","building":"yes","name":"Delta"}}
+{"i":"w381345067","la":9.912165,"lo":-84.098292,"cc":"CR","t":{"addr:city":"Hatillo","addr:street":"Vía 110","building":"yes","name":"Uno Hatillo","wheelchair":"yes"}}
+{"i":"w381367798","la":10.11221,"lo":-85.346542,"cc":"CR","t":{"addr:city":"Mansión","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Gasolinera Río Tempisque"}}
+{"i":"w381370476","la":10.187878,"lo":-85.294928,"cc":"CR","t":{"addr:city":"Quebrada Honda","addr:street":"Vía 907","building":"yes","name":"Estación de Servicio Full"}}
+{"i":"w381374212","la":9.914638,"lo":-84.084523,"cc":"CR","t":{"addr:city":"San Sebastián","addr:street":"Calle 12","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w381377824","la":9.918471,"lo":-84.084085,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0149","addr:postcode":"10103","addr:street":"Diagonal 26","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación de Servicio San Sebastián"}}
+{"i":"w381531747","la":9.899083,"lo":-84.089603,"cc":"CR","t":{"addr:street":"Vía 214","brand":"Delta","building":"yes","name":"Delta San Rafael Abajo","operator":"Delta"}}
+{"i":"w381546856","la":9.907632,"lo":-84.085921,"cc":"CR","t":{"addr:city":"San José","addr:street":"Vía 214","brand":"Uno","building":"yes","name":"Uno","operator":"Uno Gasolineras","wheelchair":"yes"}}
+{"i":"w388336853","la":9.930095,"lo":-84.082851,"cc":"CR","t":{"addr:street":"Avenida 10","name":"La Castellana"}}
+{"i":"w388505659","la":9.937345,"lo":-84.066875,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0041","addr:street":"Calle 23 Ismael Murillo","name":"Centro de Servicio Santa Teresita"}}
+{"i":"w388757644","la":9.971695,"lo":-84.089074,"cc":"CR","t":{"addr:city":"Santa Rosa","addr:street":"Calle Real","brand":"Delta","building":"yes","name":"Delta"}}
+{"i":"w388772577","la":9.960986,"lo":-84.197532,"cc":"CR","t":{"addr:city":"Pozos","addr:street":"Radial San Antonio","brand":"Uno","name":"Uno"}}
+{"i":"w389591559","la":9.943421,"lo":-84.083083,"cc":"CR","t":{"addr:city":"Merced","addr:street":"Avenida 19","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Barrio México","operator":"JSM"}}
+{"i":"w389613235","la":9.871695,"lo":-83.944718,"cc":"CR","t":{"addr:city":"Cartago","addr:street":"Autopista Florencio del Castillo","brand":"Delta","name":"Delta"}}
+{"i":"w389613236","la":9.871736,"lo":-83.944961,"cc":"CR","t":{"addr:city":"Cartago","addr:street":"Autopista Florencio del Castillo","name":"Delta"}}
+{"i":"w389623898","la":10.30485,"lo":-84.83233,"cc":"CR","t":{"addr:city":"Monte Verde","building":"yes","name":"JSM","self_service":"no"}}
+{"i":"w389623965","la":9.858916,"lo":-83.947532,"cc":"CR","t":{"addr:city":"Guadalupe","addr:street":"Carretera Interamericana Sur","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación Coopeinsermu R.L y GAS LP","operator":"Coopeinsermu RL","self_service":"no"}}
+{"i":"w389801570","la":9.948711,"lo":-84.192796,"cc":"CR","t":{"addr:city":"Pozos","addr:street":"Radial San Antonio","building":"roof","name":"Servicentro Pozos","opening_hours":"24/7","operator":"Servicentro Pozos S.R.L"}}
+{"i":"w389961962","la":9.914561,"lo":-84.113863,"cc":"CR","t":{"addr:city":"Alajuelita","addr:street":"Calle Herrera","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Alajuelita","operator":"JSM"}}
+{"i":"w390079248","la":10.451296,"lo":-85.554796,"cc":"CR","t":{"addr:city":"Filadelfia","addr:street":"Avenida 13","name":"Servicentro Filadelfia","opening_hours":"24/7"}}
+{"i":"w390105162","la":9.903806,"lo":-84.045978,"cc":"CR","t":{"addr:city":"San Francisco de Dos Ríos","addr:street":"Vía 211","building":"roof","compressed_air":"yes","name":"Estación de Servicio San Antonio"}}
+{"i":"w390105164","la":9.903224,"lo":-84.045365,"cc":"CR","t":{"addr:city":"San Francisco de Dos Ríos","addr:street":"Vía 210","building":"roof","compressed_air":"yes","name":"Servicentro El Muñeco"}}
+{"i":"w390142555","la":10.424857,"lo":-85.093597,"cc":"CR","t":{"name":"Servicentro Cañas","operator":"Servicentro"}}
+{"i":"w390263345","la":9.94343,"lo":-84.041402,"cc":"CR","t":{"addr:city":"Sabanilla","addr:street":"Via 202","building":"yes","compressed_air":"yes","name":"Estación de Servicio Sabanilla"}}
+{"i":"w390281115","la":10.514713,"lo":-85.238236,"cc":"CR","t":{"name":"Phillips 66"}}
+{"i":"w390294299","la":10.415348,"lo":-85.086552,"cc":"CR","t":{"addr:city":"Cañas","addr:street":"Carretera Interamericana Norte","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Cañas","operator":"JSM","self_service":"no"}}
+{"i":"w390294302","la":10.425199,"lo":-85.093009,"cc":"CR","t":{"addr:city":"Cañas","brand":"UNO","name":"Gasolinera UNO","operator":"UNO"}}
+{"i":"w390849129","la":9.958894,"lo":-84.038886,"cc":"CR","t":{"building":"roof","compressed_air":"yes","name":"Delta El Alto","operator":"Petroléos Delta"}}
+{"i":"w390922433","la":10.213219,"lo":-83.838872,"cc":"CR","t":{"addr:city":"Guápiles","addr:street":"Carretera Braulio Carrillo","building":"roof","name":"Servicentro Río Blanco"}}
+{"i":"w391033090","la":10.630512,"lo":-85.439758,"cc":"CR","t":{"addr:city":"Liberia","addr:street":"Avenida 3","brand":"Total","building":"yes","name":"Total Parts"}}
+{"i":"w391245428","la":9.930865,"lo":-84.180028,"cc":"CR","t":{"addr:city":"Santa Ana","addr:street":"Avenida 2","building":"roof","name":"Gasolinera Hnos. Montes","operator":"ENERSOL"}}
+{"i":"w391245593","la":9.997451,"lo":-84.121268,"cc":"CR","t":{"addr:city":"Heredia","addr:street":"Avenida 4","name":"Red Total","roof":"yes"}}
+{"i":"w391246783","la":9.934174,"lo":-84.188357,"cc":"CR","t":{"addr:city":"Santa Ana","building":"roof","name":"Anatot"}}
+{"i":"w391270236","la":9.891754,"lo":-84.080924,"cc":"CR","t":{"addr:city":"San Rafael Abajo","building":"roof","name":"Servicentro Anatot","operator":"AnatotC,S.A"}}
+{"i":"w391292227","la":10.018992,"lo":-84.197198,"cc":"CR","t":{"building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Cootaxa","self_service":"no"}}
+{"i":"w391424107","la":9.885862,"lo":-84.066265,"cc":"CR","t":{"addr:city":"San Miguel","building":"roof","name":"Union Tica"}}
+{"i":"w391474910","la":9.926945,"lo":-84.075425,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0004","addr:street":"Transversal 9","brand":"Uno","building":"roof","name":"Uno"}}
+{"i":"w391615406","la":9.930079,"lo":-84.133001,"cc":"CR","t":{"addr:city":"San Rafael","addr:street":"Vía 105","brand":"Delta","building":"yes","compressed_air":"yes","name":"Delta","operator":"Petrolera Delta"}}
+{"i":"w391618930","la":10.214201,"lo":-83.790431,"cc":"CR","t":{"addr:city":"Guápiles","addr:street":"Avenida Central","building":"yes","name":"Servicentro Guápiles"}}
+{"i":"w391663582","la":9.933142,"lo":-84.150535,"cc":"CR","t":{"addr:street":"Carretera John F. Kennedy","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación La Favorita Escazú","operator":"La Favorita"}}
+{"i":"w391669654","la":9.939758,"lo":-84.154176,"cc":"CR","t":{"building":"roof","name":"G 24"}}
+{"i":"w391673289","la":10.167404,"lo":-83.605676,"cc":"CR","t":{"addr:city":"Pocora","addr:street":"Carretera Braulio Carrillo","brand":"Uno","name":"Uno"}}
+{"i":"w391677301","la":10.203428,"lo":-83.782174,"cc":"CR","t":{"addr:city":"Guápiles","addr:street":"Carretera Braulio Carrillo","building":"roof","name":"Servicentro Santa Clara"}}
+{"i":"w391677305","la":10.207962,"lo":-83.687514,"cc":"CR","t":{"addr:city":"Guácimo","brand":"Delta","building":"roof","name":"Delta","opening_hours":"24/7"}}
+{"i":"w392151939","la":9.908313,"lo":-84.016347,"cc":"CR","t":{"name":"Servicentro Ayarco","wheelchair":"limited"}}
+{"i":"w392160096","la":9.867658,"lo":-83.942205,"cc":"CR","t":{"name":"Gasolinera La Lima"}}
+{"i":"w392171986","la":9.908841,"lo":-84.050519,"cc":"CR","t":{"building":"roof","compressed_air":"yes","name":"Gasolinera La Pacifica 3","opening_hours":"24/7","wheelchair":"yes"}}
+{"i":"w392173499","la":9.901857,"lo":-83.954705,"cc":"CR","t":{"addr:city":"San Nicolás","addr:postcode":"30304","addr:street":"Autopista Florencio del Castillo","building":"yes","compressed_air":"yes","name":"Servicentro Cristo Rey"}}
+{"i":"w392370516","la":9.378362,"lo":-83.703942,"cc":"CR","t":{"addr:city":"San Isidro de El General","addr:street":"Carretera Interamericana Sur","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Gasolinera Beto Solís"}}
+{"i":"w392486649","la":10.007046,"lo":-84.176149,"cc":"CR","t":{"addr:city":"Río Segundo","addr:street":"Vía 3","building":"roof","name":"Servicentro Pacific","self_service":"no"}}
+{"i":"w392508932","la":9.996352,"lo":-84.115992,"cc":"CR","t":{"addr:city":"Heredia","addr:street":"Avenida 6","building":"yes","name":"Bomba La Central","operator":"Enersol","phone":"2237 0144"}}
+{"i":"w392511759","la":9.995953,"lo":-84.114393,"cc":"CR","t":{"addr:city":"Heredia","addr:street":"Avenida 6","building":"yes","name":"Servicentro El Carmen"}}
+{"i":"w392599665","la":10.002092,"lo":-84.157022,"cc":"CR","t":{"addr:city":"San Joaquín","addr:street":"Calle La Bomba","building":"roof","name":"Servicentro San Joaquín","operator":"Enersol","self_service":"no"}}
+{"i":"w392679874","la":9.989097,"lo":-84.111281,"cc":"CR","t":{"brand":"Enersol","building":"yes","layer":"1","name":"Servicentro La Esperanza","phone":"2237-0976"}}
+{"i":"w392786151","la":9.950714,"lo":-84.111733,"cc":"CR","t":{"addr:city":"San José","addr:street":"Calle 70","brand":"Delta","building":"roof","name":"Delta"}}
+{"i":"w392829673","la":9.909185,"lo":-83.990029,"cc":"CR","t":{"addr:city":"Tres Ríos","addr:street":"Vía 251","brand":"Delta","name":"Delta","opening_hours":"24/7","operator":"Petrolera Total"}}
+{"i":"w392866647","la":9.914249,"lo":-84.029717,"cc":"CR","t":{"addr:city":"Curridabat","addr:street":"Vía 251","brand":"Mobil","building":"yes","name":"Servicentro La Galera","opening_hours":"24/7","operator":"Mobil"}}
+{"i":"w392874075","la":9.867104,"lo":-83.932528,"cc":"CR","t":{"addr:city":"Cartago","addr:street":"Avenida 1","name":"Servicentro La Tica","opening_hours":"24/7","wheelchair":"yes"}}
+{"i":"w393462755","la":10.098634,"lo":-83.505529,"cc":"CR","t":{"addr:city":"Siquirres","addr:street":"Avenida 3","building":"roof","name":"Servicentro Acon"}}
+{"i":"w393494768","la":9.845353,"lo":-83.890047,"cc":"CR","t":{"addr:city":"Paraíso","branch":"Paraíso","brand":"Delta","name":"Delta"}}
+{"i":"w393501668","la":9.904327,"lo":-83.685821,"cc":"CR","t":{"addr:city":"Turrialba","addr:street":"Calle 4","building":"roof","name":"Transportes Hermanos Orozco","phone":"556 0948"}}
+{"i":"w393504068","la":9.839398,"lo":-83.868405,"cc":"CR","t":{"addr:city":"Paraíso","addr:street":"Avenida 0","brand":"Serpasa","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Gasolinera Serpasa","operator":"Serpasa S.A."}}
+{"i":"w393518583","la":9.839964,"lo":-83.870606,"cc":"CR","t":{"addr:city":"Paraíso","addr:street":"Avenida 0","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Bomba Paraiso","operator":"independent"}}
+{"i":"w393885031","la":10.268587,"lo":-85.587908,"cc":"CR","t":{"addr:city":"Santa Cruz","brand":"Red Petrolera","building":"yes","name":"Servicio Red Total Santa Cruz","operator":"Red Petrolera"}}
+{"i":"w393894006","la":9.340744,"lo":-83.672618,"cc":"CR","t":{"addr:street":"Carretera Interamericana Sur","name":"Paso Real"}}
+{"i":"w393900372","la":9.33026,"lo":-83.669355,"cc":"CR","t":{"addr:street":"Carretera Interamericana Sur","name":"Gasolinera El Jorón"}}
+{"i":"w393909380","la":10.268914,"lo":-85.572754,"cc":"CR","t":{"addr:city":"Santa Cruz","addr:street":"Vía 21","brand":"Servicentro","building":"yes","name":"Servicentro Santa Cruz","operator":"Servicentro","roof":"yes"}}
+{"i":"w394120992","la":10.091526,"lo":-83.504454,"cc":"CR","t":{"addr:city":"Siquirres","addr:street":"Carretera José Joaquín Trejos Fernández","building":"roof","compressed_air":"yes","name":"Uno"}}
+{"i":"w394182238","la":10.162705,"lo":-85.450935,"cc":"CR","t":{"addr:city":"Nicoya","area":"yes","brand":"La Alianza","name":"Gasolineria La Alianza","operator":"La Alianza","phone":"+506-26866665"}}
+{"i":"w394182248","la":10.269376,"lo":-85.572152,"cc":"CR","t":{"addr:city":"Santa Cruz","addr:street":"Corredor Chorotega","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM Santa Cruz","operator":"JSM"}}
+{"i":"w394219615","la":9.866449,"lo":-83.92802,"cc":"CR","t":{"addr:city":"Cartago","area":"yes","brand":"Servicentro","building":"yes","name":"Servicentro El Molino","opening_hours":"24/7","operator":"Servicentro","wheelchair":"yes"}}
+{"i":"w394223590","la":9.85744,"lo":-83.904888,"cc":"CR","t":{"addr:city":"Cartago","brand":"Servicentro","building":"roof","name":"Servicentro Los Ángeles","operator":"Servicentro","payment:account_cards":"yes","payment:cash":"yes","phone":"4010 6250","toilets":"yes"}}
+{"i":"w394471403","la":9.976396,"lo":-84.012856,"cc":"CR","t":{"building":"yes","name":"Servicentro El Trapiche"}}
+{"i":"w394481755","la":9.375528,"lo":-83.702317,"cc":"CR","t":{"name":"Gasolinera Fersol","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes","self_service":"no"}}
+{"i":"w394481765","la":9.376166,"lo":-83.702701,"cc":"CR","t":{"addr:city":"San Isidro de El General","addr:street":"Carretera Interamericana Sur","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro CoopeAgri","operator":"Coopeagri","payment:cash":"yes","payment:credit_cards":"yes","payment:debit_cards":"yes"}}
+{"i":"w394489385","la":10.034671,"lo":-84.212003,"cc":"CR","t":{"addr:city":"San Isidro","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro La Ceiba","self_service":"no"}}
+{"i":"w394495717","la":10.016506,"lo":-84.243746,"cc":"CR","t":{"addr:city":"San José","addr:street":"Vía 118","area":"yes","building":"yes","fuel:diesel":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Chamú","self_service":"no"}}
+{"i":"w394501981","la":9.994806,"lo":-84.665781,"cc":"CR","t":{"building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","horary":"24 hours","name":"Gasolinera C.G.N.","phone":"2263-4554","self_service":"no"}}
+{"i":"w394515964","la":10.013297,"lo":-84.21025,"cc":"CR","t":{"addr:city":"Alajuela","addr:street":"Calle Arroyo","branch":"Arroyo de Alajuela","brand":"Delta","building":"roof","fuel:diesel":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","operator":"Delta","self_service":"no"}}
+{"i":"w394515967","la":10.012424,"lo":-84.209815,"cc":"CR","t":{"addr:city":"Alajuela","addr:street":"Avenida 10","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"JSM La Tropicana","operator":"JSM","self_service":"no"}}
+{"i":"w394517107","la":10.008841,"lo":-84.208423,"cc":"CR","t":{"addr:city":"Alajuela","addr:street":"Avenida 20 Tomás Guardia","branch":"Tomás Guardia de Alajuela","brand":"Delta","building":"roof","layer":"1","name":"Delta","self_service":"no"}}
+{"i":"w394613312","la":9.941429,"lo":-84.123244,"cc":"CR","t":{"addr:city":"San José","addr:housenumber":"0003","addr:street":"Vía 104","building":"roof","compressed_air":"yes","name":"Enersol"}}
+{"i":"w394668202","la":9.995882,"lo":-83.028748,"cc":"CR","t":{"addr:city":"Limón","addr:street":"Calle 3 - Agustín Gutiérrez Iglesias","building":"roof","name":"Grupo Hayling","operator":"Pennzoil"}}
+{"i":"w394671663","la":10.011259,"lo":-84.213991,"cc":"CR","t":{"addr:city":"Alajuela","addr:street":"Radial Francisco J. Orlich","brand":"Delta","building":"yes","compressed_air":"yes","fuel:diesel":"yes","fuel:octane_100":"no","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","opening_hours":"24/7","operator":"Petrolera Delta","self_service":"no"}}
+{"i":"w394680084","la":9.932248,"lo":-84.127362,"cc":"CR","t":{"addr:city":"San Rafael","addr:street":"Vía 167","brand":"Delta","building":"roof","name":"Delta Palermo","operator":"Petrolera Delta"}}
+{"i":"w394693320","la":9.985736,"lo":-83.049116,"cc":"CR","t":{"addr:city":"Limón","addr:street":"Avenida Ismael Pantoja y Ricardo Alvarado","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Costa Caribeños"}}
+{"i":"w394696789","la":9.990935,"lo":-83.03186,"cc":"CR","t":{"addr:city":"Limón","addr:street":"Avenida 2 - Ángel Miguel Velásquez","brand":"Delta","building":"roof","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta Limón","operator":"Delta"}}
+{"i":"w394716931","la":9.774899,"lo":-82.908512,"cc":"CR","t":{"addr:city":"Valle La Estrella","brand":"Servicentro","building":"yes","name":"Servicentro Sagobal","operator":"Servicentro"}}
+{"i":"w394731939","la":9.658505,"lo":-82.798365,"cc":"CR","t":{"addr:city":"Cahuita","addr:street":"Corredor Caribe","building":"roof","name":"Gasolinera Hone Creek"}}
+{"i":"w395351948","la":9.913677,"lo":-84.525528,"cc":"CR","t":{"addr:city":"Orotina","addr:street":"Avenida 3","building":"roof","name":"Servicentro Demer","self_service":"no","wheelchair":"yes"}}
+{"i":"w395353375","la":9.996667,"lo":-84.67321,"cc":"CR","t":{"addr:city":"Esparza","addr:street":"Carretera Interamericana Norte","brand":"Uno","building":"yes","fuel:diesel":"yes","fuel:regular":"yes","fuel:super":"yes","name":"Uno","operator":"Uno","roof":"yes","self_service":"no"}}
+{"i":"w395354579","la":9.909892,"lo":-84.51947,"cc":"CR","t":{"addr:city":"Orotina","building":"roof","name":"Gasolinera Los Reyes","self_service":"no","wheelchair":"yes"}}
+{"i":"w395894608","la":9.856712,"lo":-83.923884,"cc":"CR","t":{"building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Metrópoli"}}
+{"i":"w402231765","la":10.448962,"lo":-84.012399,"cc":"CR","t":{"addr:city":"Puerto Viejo","building":"yes","name":"Servicentro Puerto Viejo"}}
+{"i":"w420861496","la":9.682133,"lo":-84.038996,"cc":"CR","t":{"compressed_air":"yes"}}
+{"i":"w434048367","la":10.624733,"lo":-85.442947,"cc":"CR","t":{"addr:city":"Liberia","name":"Gasolinera Metrópoli II"}}
+{"i":"w443189230","la":9.905037,"lo":-83.988724,"cc":"CR","t":{"addr:city":"Tres Ríos","addr:street":"Avenida 8","name":"Servi Indoor Tres Ríos","opening_hours":"24/7","wheelchair":"yes"}}
+{"i":"w450942319","la":9.865568,"lo":-84.089637,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Gasotica"}}
+{"i":"w462001018","la":9.962321,"lo":-84.316744,"cc":"CR","t":{"addr:city":"Turrúcares","building":"yes","layer":"-1","name":"Gasolinera Turrúcares","self_service":"no"}}
+{"i":"w475672791","la":9.960708,"lo":-84.359676,"cc":"CR","t":{"addr:city":"Concepción","addr:street":"Radial Atenas","building":"roof","layer":"1","name":"Gasolinera Río Grande","self_service":"no"}}
+{"i":"w499538493","la":10.472732,"lo":-84.967016,"cc":"CR","t":{"addr:city":"Tilarán","addr:street":"Avenida 5","name":"Servicentro Tilarán","self_service":"no"}}
+{"i":"w506746157","la":9.655366,"lo":-84.020749,"cc":"CR","t":{"compressed_air":"yes","name":"Estación de servicio Coopetarrazú"}}
+{"i":"w513755624","la":9.718028,"lo":-83.949781,"cc":"CR","t":{"addr:city":"San Cristóbal","addr:street":"Carretera Interamericana Sur","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Gasolinera El Empalme"}}
+{"i":"w523843828","la":9.265558,"lo":-83.634027,"cc":"CR","t":{"addr:city":"Daniel Flores","addr:street":"Carretera Interamericana Sur","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Estación de Servicio Trova","operator":"Trova"}}
+{"i":"w572926646","la":9.941971,"lo":-84.064526,"cc":"CR","t":{"building":"retail","name":"JSM"}}
+{"i":"w609773886","la":10.029041,"lo":-84.290563,"cc":"CR","t":{"building":"yes","name":"Gasolinera Quesada Maroto","self_service":"no"}}
+{"i":"w662184621","la":8.819743,"lo":-82.973307,"cc":"CR","t":{"name":"Gasolinera Río Java"}}
+{"i":"w685153102","la":10.246837,"lo":-83.603516,"cc":"CR","t":{"name":"Servicentro Río Jiménez"}}
+{"i":"w702832561","la":10.341999,"lo":-84.215106,"cc":"CR","t":{"addr:city":"Río Cuarto","addr:street":"Avenida Central","building":"yes","name":"Estación de Servicio Río Cuarto","opening_hours":"24/7","self_service":"no"}}
+{"i":"w709301770","la":9.638214,"lo":-84.627668,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Jacó"}}
+{"i":"w710371525","la":10.452287,"lo":-84.013775,"cc":"CR","t":{"addr:city":"Puerto Viejo","addr:street":"Corredor Noratlántico","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Gasolinera JSM","operator":"JSM","self_service":"no"}}
+{"i":"w724674221","la":9.926039,"lo":-84.056232,"cc":"CR","t":{"building:levels":"1","compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Estación de servicio y Gas LP Trova","smoking":"no","utility":"gas"}}
+{"i":"w725248877","la":9.674146,"lo":-84.034537,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Estación de servicio El Cruce","self_service":"no"}}
+{"i":"w725276889","la":10.613322,"lo":-85.490937,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Bomba Liberia"}}
+{"i":"w755603831","la":9.445986,"lo":-84.165718,"cc":"CR","t":{"addr:city":"Quepos","addr:street":"Ruta Nacional 235","building:levels":"1","name":"gasolinera Petrotica"}}
+{"i":"w778922431","la":9.173026,"lo":-83.742559,"cc":"CR","t":{"building":"yes","name":"Servicentro Bahía Ballena"}}
+{"i":"w805462916","la":9.73605,"lo":-84.631519,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Eusse","operator":"Eusse","self_service":"no"}}
+{"i":"w817935119","la":9.993519,"lo":-84.129871,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Gasolinera La Nasa","wheelchair":"yes"}}
+{"i":"w817948519","la":9.867672,"lo":-84.086134,"cc":"CR","t":{"compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Trova Aserrí","operator":"Trova"}}
+{"i":"w817949781","la":10.357299,"lo":-84.516079,"cc":"CR","t":{"addr:city":"Florencia","addr:street":"Calle Santa Clara","compressed_air":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Santa Clara"}}
+{"i":"w817950161","la":10.488195,"lo":-84.56117,"cc":"CR","t":{"addr:city":"La Fortuna","addr:street":"Corredor Noratlántico","brand":"Delta","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta San Jorge","operator":"Delta"}}
+{"i":"w885321235","la":9.993198,"lo":-84.105195,"cc":"CR","t":{"name":"Servicentro San Pablo"}}
+{"i":"w913678928","la":10.073234,"lo":-84.215677,"cc":"CR","t":{"fuel:diesel":"yes","fuel:gasoline":"yes","name":"Servicentro Chamo","self_service":"no"}}
+{"i":"w914536156","la":9.940333,"lo":-84.010771,"cc":"CR","t":{"name":"Servicentro San Rafael"}}
+{"i":"w915128057","la":9.846525,"lo":-84.312546,"cc":"CR","t":{"addr:city":"Santiago","addr:postcode":"10401","addr:street":"Avenida Central","fuel:HGV_diesel":"yes","fuel:diesel":"yes","fuel:octane_80":"yes","fuel:octane_95":"yes","name":"Estación de Servicio San Juan","self_service":"no"}}
+{"i":"w915141281","la":10.075637,"lo":-84.244554,"cc":"CR","t":{"name":"Estación de Servicio La Trinidad"}}
+{"i":"w915149900","la":10.074097,"lo":-84.244236,"cc":"CR","t":{"branch":"Poás","building":"yes","name":"Enersol","self_service":"no"}}
+{"i":"w915210706","la":9.653485,"lo":-83.969019,"cc":"CR","t":{"name":"Gasolinera Santa María"}}
+{"i":"w915289889","la":10.162827,"lo":-84.200855,"cc":"CR","t":{"building":"yes","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Gasolinera Volcán Poás","self_service":"no"}}
+{"i":"w915289897","la":10.158412,"lo":-84.155641,"cc":"CR","t":{"name":"Gasolinera Vara Blanca","self_service":"no"}}
+{"i":"w922283119","la":9.918521,"lo":-84.241453,"cc":"CR","t":{"addr:city":"Ciudad Colón","name":"Gasolinera Los Ángeles"}}
+{"i":"w934870651","la":9.847942,"lo":-84.310316,"cc":"CR","t":{"branch":"Puriscal","brand":"Delta","name":"Delta"}}
+{"i":"w938088325","la":10.056759,"lo":-84.434365,"cc":"CR","t":{"name":"Servicentro AV"}}
+{"i":"w938615829","la":10.059959,"lo":-84.433023,"cc":"CR","t":{"name":"Gasolinera Tres Puentes"}}
+{"i":"w939145897","la":10.08196,"lo":-84.469252,"cc":"CR","t":{"fuel:diesel":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Chury","self_service":"no"}}
+{"i":"w941624602","la":10.095579,"lo":-84.377054,"cc":"CR","t":{"name":"Mi Servicentro Naranjo"}}
+{"i":"w941624607","la":10.098755,"lo":-84.381607,"cc":"CR","t":{"name":"Enersol Naranjo"}}
+{"i":"w942412386","la":10.072388,"lo":-84.308651,"cc":"CR","t":{"addr:city":"Grecia","addr:street":"Calle 5","name":"Estación de Servicio Alvarado y Molina"}}
+{"i":"w942412406","la":10.076182,"lo":-84.31217,"cc":"CR","t":{"name":"Gasolinera Sánchez Víquez","self_service":"no"}}
+{"i":"w942769391","la":10.093062,"lo":-84.295374,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"CoopeVictoria","self_service":"no"}}
+{"i":"w943426794","la":9.893511,"lo":-84.625717,"cc":"CR","t":{"addr:city":"La Ceiba","addr:street":"Autopista José María Castro Madriz","branch":"La Ceiba","brand":"Delta","building":"yes","name":"Delta","self_service":"no"}}
+{"i":"w944104482","la":8.677192,"lo":-83.066779,"cc":"CR","t":{"addr:city":"Guaycará","addr:street":"Carretera Interamericana Sur","building":"yes","name":"Servicentro Río Claro","self_service":"no"}}
+{"i":"w944104518","la":8.627335,"lo":-83.15637,"cc":"CR","t":{"name":"La Palma"}}
+{"i":"w944897885","la":10.069978,"lo":-84.323971,"cc":"CR","t":{"brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta Grecia","self_service":"no"}}
+{"i":"w947860087","la":10.203988,"lo":-83.774242,"cc":"CR","t":{"addr:city":"Jiménez","addr:street":"Autopista Braulio Carrillo","brand":"Eusse","building":"roof","name":"Gasolinera Eusse"}}
+{"i":"w954050108","la":10.465637,"lo":-84.45994,"cc":"CR","t":{"addr:city":"Florencia","addr:street":"Corredor Norte","compressed_air":"yes","name":"Estación de Servicio Muelle"}}
+{"i":"w964664280","la":9.987542,"lo":-84.070159,"cc":"CR","t":{"addr:city":"San Vicente","addr:street":"Vía 116","building":"yes","name":"Estación de Servicio La Favorita"}}
+{"i":"w966004691","la":9.967873,"lo":-84.279891,"cc":"CR","t":{"name":"Gasolinera G24","self_service":"no"}}
+{"i":"w972148331","la":10.37535,"lo":-84.344958,"cc":"CR","t":{"branch":"Aguas Zarcas","brand":"Delta","building":"yes","name":"Delta","self_service":"no"}}
+{"i":"w972418478","la":10.191729,"lo":-84.392834,"cc":"CR","t":{"name":"Gasolinera Santa Inés"}}
+{"i":"w972431332","la":10.015491,"lo":-84.221518,"cc":"CR","t":{"addr:city":"Alajuela","addr:street":"Calle 18","building":"yes","name":"Estación de Servicio Cristo Rey","self_service":"no"}}
+{"i":"w974854297","la":10.375746,"lo":-84.347656,"cc":"CR","t":{"addr:city":"Aguas Zarcas","branch":"Aguas Zarcas","brand":"Uno","building":"yes","name":"Uno","self_service":"no"}}
+{"i":"w978885214","la":10.077538,"lo":-84.413897,"cc":"CR","t":{"name":"EUSSE"}}
+{"i":"w983445784","la":10.271156,"lo":-84.183068,"cc":"CR","t":{"addr:city":"Sarapiquí","addr:street":"Vía 126","building":"yes","name":"Estación de Servicio Full","phone":"+506 2476 0828","self_service":"no"}}
+{"i":"w989003581","la":10.471677,"lo":-84.643807,"cc":"CR","t":{"addr:city":"La Fortuna","addr:street":"Vía 142","building":"roof","name":"Gasolinera La Fortuna","self_service":"no"}}
+{"i":"w990613632","la":9.913153,"lo":-84.449709,"cc":"CR","t":{"addr:city":"San Pablo","addr:street":"Vía 707","name":"Gasolinera MiGas"}}
+{"i":"w990642105","la":9.916404,"lo":-84.240842,"cc":"CR","t":{"brand":"Delta","name":"Delta"}}
+{"i":"w997021154","la":10.070846,"lo":-84.216665,"cc":"CR","t":{}}
+{"i":"w1005413589","la":9.97713,"lo":-84.74181,"cc":"CR","t":{"addr:city":"El Roble","addr:street":"Vía 23","name":"Servicentro La China"}}
+{"i":"w1008166266","la":9.997238,"lo":-84.124032,"cc":"CR","t":{"name":"Estación de Servicio Casaque"}}
+{"i":"w1008201512","la":9.995362,"lo":-84.112635,"cc":"CR","t":{"brand":"Delta","name":"Delta"}}
+{"i":"w1009019898","la":10.006545,"lo":-84.117424,"cc":"CR","t":{"addr:city":"Mercedes","addr:postcode":"40102","addr:street":"Avenida 17","building":"yes","name":"Servicentro Ecológico Santa Lucía"}}
+{"i":"w1009405445","la":9.877181,"lo":-84.575206,"cc":"CR","t":{"addr:city":"Coyolar","branch":"Santa Rita","brand":"Delta","name":"Delta","self_service":"no","wheelchair":"yes"}}
+{"i":"w1010061336","la":10.313281,"lo":-84.182879,"cc":"CR","t":{"addr:city":"Sarapiquí","addr:street":"Vía 126","building":"yes","name":"JSM","self_service":"no"}}
+{"i":"w1010091099","la":8.96306,"lo":-83.459208,"cc":"CR","t":{"name":"Enersol Palmar"}}
+{"i":"w1010130068","la":8.965369,"lo":-83.464954,"cc":"CR","t":{"name":"Servicentro La Costanera Sur","opening_hours":"24/7","phone":"2458 3807"}}
+{"i":"w1011154240","la":10.085909,"lo":-84.730667,"cc":"CR","t":{"building":"yes","name":"Gasolinera Servimovil","self_service":"no"}}
+{"i":"w1012948576","la":10.035547,"lo":-84.161463,"cc":"CR","t":{"building":"yes","name":"Estación de Servicio Santa Bárbara","self_service":"no"}}
+{"i":"w1015351823","la":9.792009,"lo":-83.853081,"cc":"CR","t":{"name":"Servicentro Orosi"}}
+{"i":"w1015369553","la":9.91237,"lo":-83.886941,"cc":"CR","t":{"building":"yes","name":"Gasolinera El Surco"}}
+{"i":"w1017476252","la":9.97028,"lo":-84.222219,"cc":"CR","t":{"name":"Estación de Servicio San Rafael"}}
+{"i":"w1024040904","la":10.003146,"lo":-84.299421,"cc":"CR","t":{"addr:city":"Garita","addr:street":"Calle Real","building":"yes","name":"Estación de Servicio La Garita","self_service":"no"}}
+{"i":"w1024046874","la":9.993803,"lo":-84.269594,"cc":"CR","t":{"name":"Gasolinera El Coyol"}}
+{"i":"w1024046879","la":9.989862,"lo":-84.269346,"cc":"CR","t":{"building":"yes","name":"MiGas"}}
+{"i":"w1025706880","la":9.98656,"lo":-84.737366,"cc":"CR","t":{"name":"Gasolinera JSM El Roble"}}
+{"i":"w1026902550","la":10.023286,"lo":-84.206935,"cc":"CR","t":{"building":"yes","name":"Servicentro Los Higuerones","self_service":"no"}}
+{"i":"w1030590030","la":10.544944,"lo":-84.892627,"cc":"CR","t":{"building":"roof","name":"Servicentro Arenal","self_service":"no"}}
+{"i":"w1030590068","la":10.403428,"lo":-84.594751,"cc":"CR","t":{"name":"Estación de Servicio Chachagua","self_service":"no"}}
+{"i":"w1039164299","la":8.820158,"lo":-82.914511,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Trova Sabalito","operator":"Trova","self_service":"no"}}
+{"i":"w1039165598","la":9.155147,"lo":-83.72826,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"GS La Colonia","operator":"Enersol","self_service":"no"}}
+{"i":"w1039184883","la":10.241655,"lo":-85.073824,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Reina Del Campo","self_service":"no"}}
+{"i":"w1039220598","la":10.087164,"lo":-84.162206,"cc":"CR","t":{"fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Servicentro Carrizal","self_service":"no"}}
+{"i":"w1040756505","la":10.320879,"lo":-83.887106,"cc":"CR","t":{"name":"Estación de Servicio Río Frío"}}
+{"i":"w1040961699","la":9.904287,"lo":-83.684325,"cc":"CR","t":{"name":"JSM Turrialba 1"}}
+{"i":"w1041289290","la":9.978154,"lo":-84.20144,"cc":"CR","t":{"name":"Servicentro San Rafael"}}
+{"i":"w1042491261","la":10.555404,"lo":-85.592382,"cc":"CR","t":{"building":"yes","name":"Servicentro Anatot"}}
+{"i":"w1043609543","la":9.999529,"lo":-84.220386,"cc":"CR","t":{"addr:city":"San Antonio","addr:street":"Calle Marginal Norte","name":"Gasolinera Santa Eduviges"}}
+{"i":"w1044529021","la":8.931919,"lo":-83.444721,"cc":"CR","t":{"addr:city":"Palmar","addr:street":"Carretera Interamericana Sur","building":"yes","name":"Servicentro La Palma"}}
+{"i":"w1046397294","la":10.01649,"lo":-84.34121,"cc":"CR","t":{"name":"Estación de Servicio Dynamo","self_service":"no"}}
+{"i":"w1046630695","la":9.9777,"lo":-84.727304,"cc":"CR","t":{"branch":"Puntarenas","name":"Servicentro Trova"}}
+{"i":"w1046630720","la":8.44508,"lo":-82.913167,"cc":"CR","t":{"addr:city":"Laurel","building":"yes","name":"Servicentro Romero"}}
+{"i":"w1050173974","la":9.275721,"lo":-83.58294,"cc":"CR","t":{"addr:city":"Cajón","addr:street":"Carretera Interamericana Sur","building":"yes","name":"Servicentro Las Mercedes","opening_hours":"24/7"}}
+{"i":"w1052196723","la":9.949936,"lo":-84.031898,"cc":"CR","t":{"name":"Servicentro El Carmen"}}
+{"i":"w1052516404","la":8.633696,"lo":-82.938709,"cc":"CR","t":{"addr:city":"Corredor","addr:postcode":"61001","addr:street":"Carretera Interamericana Sur","brand":"Uno","building":"yes","name":"Uno"}}
+{"i":"w1052540150","la":9.888302,"lo":-84.568109,"cc":"CR","t":{"branch":"Coyolar","brand":"Delta","building":"yes","name":"Delta","opening_hours":"24/7","self_service":"no","wheelchair":"yes"}}
+{"i":"w1053463794","la":9.860294,"lo":-84.575148,"cc":"CR","t":{"name":"Gasolinera La Puesta de Sol","opening_hours":"24/7"}}
+{"i":"w1053507471","la":10.007459,"lo":-84.064782,"cc":"CR","t":{"addr:city":"San Francisco","addr:street":"Vía 112","building":"yes","name":"Servicentro El Labrador"}}
+{"i":"w1053792385","la":9.964711,"lo":-84.24849,"cc":"CR","t":{"name":"Gasolinera Guácima","self_service":"no"}}
+{"i":"w1054567393","la":10.017049,"lo":-84.12328,"cc":"CR","t":{"brand":"Delta","name":"Delta","self_service":"no"}}
+{"i":"w1056508883","la":9.145548,"lo":-83.331738,"cc":"CR","t":{"building":"yes","name":"Estación de Servicio Brunca"}}
+{"i":"w1057493856","la":9.978971,"lo":-84.089625,"cc":"CR","t":{"name":"Gasolinera Santo Domingo"}}
+{"i":"w1063752108","la":10.025916,"lo":-84.155738,"cc":"CR","t":{"addr:city":"San Juan","addr:street":"Vía 123","building":"yes","name":"Servicentro San Juan"}}
+{"i":"w1068068283","la":9.92876,"lo":-84.010746,"cc":"CR","t":{"brand":"Delta","compressed_air":"yes","name":"Delta Granadilla"}}
+{"i":"w1075254163","la":9.350741,"lo":-83.726092,"cc":"CR","t":{"name":"Estación de Servicio Tanok"}}
+{"i":"w1075655029","la":10.154116,"lo":-85.450151,"cc":"CR","t":{"addr:city":"Nicoya","addr:street":"Calle República de México","building":"yes","name":"JSM Nicoya"}}
+{"i":"w1078293000","la":10.59263,"lo":-85.536529,"cc":"CR","t":{"addr:city":"Liberia","addr:street":"Calle 10","building":"yes","name":"Gasolinera Full"}}
+{"i":"w1078297366","la":11.019627,"lo":-84.703177,"cc":"CR","t":{"addr:city":"Los Chiles","addr:postcode":"21401","addr:street":"Corredor Norte","name":"Servicentro Los Chiles"}}
+{"i":"w1079646246","la":10.353707,"lo":-84.271952,"cc":"CR","t":{"addr:city":"Venecia","addr:street":"Vía 140","branch":"Venecia","brand":"Delta","building":"yes","name":"Delta","self_service":"no"}}
+{"i":"w1081655876","la":9.385141,"lo":-83.707195,"cc":"CR","t":{"name":"Gasotica"}}
+{"i":"w1082207005","la":10.012698,"lo":-84.103069,"cc":"CR","t":{"name":"Servicentro San Rafael"}}
+{"i":"w1082437018","la":10.223448,"lo":-83.780488,"cc":"CR","t":{"building":"yes","name":"Servicentro JSM ServiExpo"}}
+{"i":"w1082604577","la":10.340829,"lo":-84.432523,"cc":"CR","t":{"name":"Gasolinera Meco"}}
+{"i":"w1084292600","la":9.599862,"lo":-84.616951,"cc":"CR","t":{"addr:city":"Jacó","addr:postcode":"61101","addr:street":"Carretera Pacífica Fernández Oreamuno","branch":"Jacó","brand":"Delta","name":"Delta","self_service":"no"}}
+{"i":"w1084310402","la":10.89541,"lo":-85.030234,"cc":"CR","t":{"addr:city":"Upala","addr:postcode":"21301","addr:street":"Corredor Noratlántico","building":"yes","name":"Estación de Servicio Armo"}}
+{"i":"w1084310408","la":10.6698,"lo":-84.821827,"cc":"CR","t":{"addr:city":"San Rafael","addr:street":"Calle 2","building":"yes","name":"Servicentro San Rafael"}}
+{"i":"w1112182883","la":9.948608,"lo":-84.072359,"cc":"CR","t":{"addr:city":"Calle Blancos","building":"yes","name":"Servicentro Tour"}}
+{"i":"w1116320935","la":9.870379,"lo":-83.904627,"cc":"CR","t":{"name":"Bomba Molina Robles","opening_hours":"24/7","phone":"+50625930322"}}
+{"i":"w1117898243","la":9.930523,"lo":-84.176761,"cc":"CR","t":{"compressed_air":"yes","name":"Servicentro JSM"}}
+{"i":"w1121118435","la":9.903669,"lo":-84.528524,"cc":"CR","t":{"name":"Bomba Orotina"}}
+{"i":"w1125100758","la":9.158124,"lo":-83.573181,"cc":"CR","t":{"name":"Estación de Servicio Montezuma"}}
+{"i":"w1126806889","la":9.983101,"lo":-84.157566,"cc":"CR","t":{"branch":"La Aurora","brand":"Uno","name":"Uno"}}
+{"i":"w1126829753","la":9.660338,"lo":-84.636014,"cc":"CR","t":{"branch":"Garabito","brand":"Delta","name":"Delta"}}
+{"i":"w1130736055","la":9.847591,"lo":-83.712941,"cc":"CR","t":{"name":"Estación de Servicio Tucurrique","phone":"+50625351818","self_service":"no"}}
+{"i":"w1138185156","la":10.443015,"lo":-84.149008,"cc":"CR","t":{"addr:city":"La Virgen","addr:street":"Corredor Noratlántico","building":"yes","name":"Servicentro El Bosque","self_service":"no"}}
+{"i":"w1138187201","la":10.496734,"lo":-83.980552,"cc":"CR","t":{"name":"Estación de Servicio Las Marías"}}
+{"i":"w1149784154","la":9.520881,"lo":-84.332847,"cc":"CR","t":{"addr:city":"Parrita","addr:postcode":"60901","building":"yes","name":"Gasolinera Parrita"}}
+{"i":"w1154079054","la":9.281582,"lo":-83.591302,"cc":"CR","t":{"addr:city":"Cajón","addr:street":"Carretera Interamericana Sur","building":"yes","name":"Estación de Servicio Trova"}}
+{"i":"w1179650620","la":10.364791,"lo":-83.731803,"cc":"CR","t":{"name":"Estación de Servicio JSM"}}
+{"i":"w1188807064","la":10.732277,"lo":-84.897716,"cc":"CR","t":{"addr:city":"Katira","addr:street":"Corredor Noratlántico","building":"yes","name":"Gasolinera Katira S.A."}}
+{"i":"w1190512344","la":9.893346,"lo":-83.753989,"cc":"CR","t":{"name":"Estación de Servicio Juan Viñas"}}
+{"i":"w1198058801","la":10.026806,"lo":-84.181279,"cc":"CR","t":{"building":"roof","name":"Gasolinera JSM","self_service":"no"}}
+{"i":"w1199532796","la":9.694063,"lo":-85.095513,"cc":"CR","t":{"building":"roof","name":"Estación de Servicio Cóbano"}}
+{"i":"w1199536956","la":9.693026,"lo":-85.099508,"cc":"CR","t":{"building":"roof","name":"Gasolinera Jimal"}}
+{"i":"w1200933512","la":10.456414,"lo":-84.273609,"cc":"CR","t":{"addr:city":"Pital","addr:street":"Calle 0","building":"yes","name":"Gasolinera Pital","self_service":"no"}}
+{"i":"w1236685854","la":10.448172,"lo":-84.276512,"cc":"CR","t":{"addr:city":"Pital","addr:street":"Vía 250","brand":"Uno","building":"yes","name":"Uno","self_service":"no"}}
+{"i":"w1269092573","la":10.213739,"lo":-83.875702,"cc":"CR","t":{"addr:city":"Guápiles","addr:postcode":"70201","addr:street":"Autopista Braulio Carrillo","brand":"Uno","building":"yes","name":"Uno","self_service":"no"}}
+{"i":"w1269165160","la":10.042497,"lo":-83.27469,"cc":"CR","t":{"addr:street":"Autopista José Joaquín Trejos Fernández","brand":"Delta","building":"yes","name":"Delta"}}
+{"i":"w1272632450","la":10.347366,"lo":-84.522698,"cc":"CR","t":{"name":"Gasolinera H2M"}}
+{"i":"w1295001418","la":9.96887,"lo":-84.033957,"cc":"CR","t":{"name":"Serviplaza Don Pancho"}}
+{"i":"w1295001419","la":9.968808,"lo":-84.033841,"cc":"CR","t":{"building":"yes"}}
+{"i":"w1299140815","la":10.011766,"lo":-84.245374,"cc":"CR","t":{"name":"Gasolinera Barrio San José","self_service":"no"}}
+{"i":"w1307526026","la":9.145241,"lo":-83.330634,"cc":"CR","t":{"building":"yes","name":"Estación de Servicio Hnos. Fonseca"}}
+{"i":"w1314545429","la":10.367142,"lo":-84.584876,"cc":"CR","t":{"name":"Estación de Servicio La Lucha","self_service":"no"}}
+{"i":"w1347805985","la":9.936689,"lo":-84.222292,"cc":"CR","t":{"access":"private","building":"yes","operator":"CILT"}}
+{"i":"w1360726198","la":10.090525,"lo":-84.348557,"cc":"CR","t":{"addr:city":"Sarchí Norte","addr:street":"Avenida Central","building":"yes","name":"Estación de Servicio Sarchí"}}
+{"i":"w1363267119","la":9.843706,"lo":-83.949886,"cc":"CR","t":{"name":"Gasolinera Trova"}}
+{"i":"w1371239075","la":9.900379,"lo":-84.060437,"cc":"CR","t":{"name":"Servicentro Vitta"}}
+{"i":"w1376920517","la":10.361711,"lo":-84.476762,"cc":"CR","t":{"name":"Gasolinera GSC","opening_hours":"24/7"}}
+{"i":"w1409951300","la":10.575624,"lo":-84.501006,"cc":"CR","t":{"name":"Estación de Servicio Buenos Aires"}}
+{"i":"w1409951303","la":10.473512,"lo":-84.966424,"cc":"CR","t":{"building":"yes","name":"Gasolinera JSM","self_service":"no"}}
+{"i":"w1447078546","la":9.992106,"lo":-84.720543,"cc":"CR","t":{}}
+{"i":"w1447557019","la":8.644949,"lo":-82.944713,"cc":"CR","t":{"addr:city":"Corredor","addr:postcode":"61001","addr:street":"Avenida 8","building":"yes","name":"Gasolinera Neily"}}
+{"i":"w1451660579","la":9.983247,"lo":-83.073485,"cc":"CR","t":{"name":"Servicentro Moín"}}
+{"i":"w1466156495","la":10.067175,"lo":-84.49961,"cc":"CR","t":{"name":"Gasolinera Sky"}}
+{"i":"w1474029691","la":9.939844,"lo":-84.082228,"cc":"CR","t":{"name":"Gasolinera Paso de la Vaca"}}
+{"i":"w1474498845","la":10.007641,"lo":-84.241294,"cc":"CR","t":{"name":"Estación de Servicio El Cordero"}}
+{"i":"w1477377843","la":10.033748,"lo":-84.353519,"cc":"CR","t":{"building":"yes","name":"Gasolinera La Argentina","self_service":"no"}}
+{"i":"w1489845343","la":10.087859,"lo":-84.343571,"cc":"CR","t":{"name":"Estación de Servicio"}}
+{"i":"w1544035387","la":10.262048,"lo":-85.710533,"cc":"CR","t":{"name":"Gasolinera ServiMovil 27 de Abril"}}
+{"i":"w1544078037","la":10.270247,"lo":-85.661932,"cc":"CR","t":{"name":"Gasolinera San Pedro"}}
+{"i":"w1563706607","la":10.494647,"lo":-84.953192,"cc":"CR","t":{"building":"yes","name":"Gasolinera ECH","self_service":"no"}}
+{"i":"w1563706611","la":10.377851,"lo":-84.375213,"cc":"CR","t":{"building":"yes","name":"Servicentro La Marina","self_service":"no"}}
+{"i":"w1563706612","la":10.443415,"lo":-84.36661,"cc":"CR","t":{"building":"yes","name":"Servicentro Cerro Cortés","self_service":"no"}}
+{"i":"w1564787065","la":9.960426,"lo":-85.115157,"cc":"CR","t":{"name":"Servicentro Jicaral"}}
+{"i":"w1568832719","la":10.835277,"lo":-84.617941,"cc":"CR","t":{"name":"Gasolinera Pavón","self_service":"no"}}
+{"i":"w1576276066","la":10.051523,"lo":-84.432234,"cc":"CR","t":{"name":"Servicentro Metrópoli"}}
+{"i":"w1583559422","la":10.368351,"lo":-85.775228,"cc":"CR","t":{"branch":"Tempate de Santa Cruz","name":"Gasolinera JSM","self_service":"no"}}
+{"i":"r13777379","la":10.469889,"lo":-84.631754,"cc":"CR","t":{"building":"yes","name":"Estación de Servicio La Cristalina","self_service":"no","type":"multipolygon"}}
+{"i":"r14068347","la":10.050735,"lo":-84.362013,"cc":"CR","t":{"name":"Estación de Servicio CJB","type":"multipolygon"}}
+{"i":"r14375175","la":9.843097,"lo":-83.950761,"cc":"CR","t":{"name":"Servicentro El Guarco","type":"multipolygon"}}
+{"i":"r14401855","la":9.926736,"lo":-84.026664,"cc":"CR","t":{"name":"Servicentro Guayabos","type":"multipolygon"}}
+{"i":"r14576482","la":9.272069,"lo":-83.880871,"cc":"CR","t":{"name":"El Ceibo","type":"multipolygon"}}
+{"i":"r14956443","la":10.895334,"lo":-85.026527,"cc":"CR","t":{"building":"yes","name":"JSM","type":"multipolygon"}}
+{"i":"r16629328","la":9.993532,"lo":-84.230309,"cc":"CR","t":{"addr:city":"San Antonio","addr:street":"Vía 124","building":"yes","compressed_air":"yes","name":"Gasolinera San Antonio","opening_hours":"24/7","type":"multipolygon"}}
+{"i":"r16812650","la":10.359769,"lo":-84.472857,"cc":"CR","t":{"name":"Estación de Servicio Florencia","type":"multipolygon"}}
+{"i":"r18806814","la":10.407884,"lo":-84.130515,"cc":"CR","t":{"name":"Estación de Servicio Alfa y Alfa","self_service":"no","type":"multipolygon"}}
+{"i":"r21912111","la":9.997423,"lo":-84.168365,"cc":"CR","t":{"addr:city":"La Ribera","addr:street":"Calle Echeverría","branch":"La Ribera de Belén","brand":"Delta","building":"yes","fuel:diesel":"yes","fuel:lpg":"yes","fuel:octane_91":"yes","fuel:octane_95":"yes","name":"Delta","opening_hours":"24/7","operator":"Delta","phone":"22226883","type":"multipolygon"}}

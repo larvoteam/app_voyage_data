@@ -1,0 +1,364 @@
+{"i":"n340234746","la":6.824186,"lo":-58.210425,"cc":"GY","t":{"name":"Shell","operator":"Shell"}}
+{"i":"n340234748","la":6.851857,"lo":-58.249131,"cc":"GY","t":{"created_by":"Potlatch 0.10f","name":"Gas"}}
+{"i":"n340326918","la":6.807235,"lo":-58.182108,"cc":"GY","t":{"name":"Two Brothers Service Station","operator":"2 Brothers"}}
+{"i":"n340326920","la":6.807255,"lo":-58.179852,"cc":"GY","t":{"brand":"Shell","name":"Shell"}}
+{"i":"n345051477","la":6.752435,"lo":-58.182723,"cc":"GY","t":{"name":"Texaco Gas Station"}}
+{"i":"n347425584","la":6.775994,"lo":-58.17172,"cc":"GY","t":{"name":"Four Brothers"}}
+{"i":"n347425684","la":6.804525,"lo":-58.167021,"cc":"GY","t":{"name":"Texaco"}}
+{"i":"n359663534","la":6.807775,"lo":-58.164545,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n364868235","la":6.276484,"lo":-57.54005,"cc":"GY","t":{"name":"Sherife Service Station"}}
+{"i":"n365201924","la":5.896382,"lo":-57.136919,"cc":"GY","t":{"building:use":"service","colour":"White & Red","description":"The gas station provides fuel only for customers. The space has no available mini-mart","name":"Sukraj & Daughters Service Station","opening_hours":"Mo-Sa 07:00-18:00"}}
+{"i":"n365201950","la":5.892283,"lo":-57.137141,"cc":"GY","t":{"building:use":"service","description":"Provides gasoline, diesel and kerosene for motor vehicles","name":"HD Petroleum Gas Station","opening_hours":"Mo-Su 08:00-22:00","operator":"Sasha Trotman"}}
+{"i":"n372952075","la":6.656326,"lo":-58.18968,"cc":"GY","t":{"name":"Guyoil","operator":"Guyoil"}}
+{"i":"n372952136","la":6.624098,"lo":-58.206164,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n372952555","la":6.750121,"lo":-58.183405,"cc":"GY","t":{"diesel":"yes","fuel:lpg":"yes","name":"Shell Gall Station"}}
+{"i":"n373016085","la":6.566771,"lo":-57.793569,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n373016095","la":6.556422,"lo":-57.77602,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n373016158","la":6.405315,"lo":-57.610135,"cc":"GY","t":{}}
+{"i":"n595782960","la":6.750953,"lo":-58.20234,"cc":"GY","t":{"name":"Jr Gas"}}
+{"i":"n595782961","la":6.747466,"lo":-58.203304,"cc":"GY","t":{"name":"On the Go Gas"}}
+{"i":"n595782962","la":6.76315,"lo":-58.201088,"cc":"GY","t":{"name":"2 Bros Gas"}}
+{"i":"n631280746","la":6.295277,"lo":-57.549734,"cc":"GY","t":{"name":"Gas"}}
+{"i":"n631280760","la":6.320805,"lo":-57.562309,"cc":"GY","t":{"name":"Feroz Gas"}}
+{"i":"n631280765","la":6.276057,"lo":-57.388929,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n631280767","la":6.343364,"lo":-57.575243,"cc":"GY","t":{"name":"Supreme Service Station"}}
+{"i":"n648206244","la":6.599164,"lo":-58.205504,"cc":"GY","t":{"name":"2 Bros Gas"}}
+{"i":"n679558321","la":6.246359,"lo":-57.520745,"cc":"GY","t":{"fuel:octane_95":"yes","name":"GuyOil"}}
+{"i":"n679558338","la":6.23556,"lo":-57.32952,"cc":"GY","t":{"operator":"Guyoil"}}
+{"i":"n679558340","la":6.250509,"lo":-57.350028,"cc":"GY","t":{"name":"Shell Gas","operator":"Shell"}}
+{"i":"n679558350","la":6.263581,"lo":-57.36744,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n679558353","la":6.012468,"lo":-57.1657,"cc":"GY","t":{"fuel:diesel":"yes","operator":"Texaco"}}
+{"i":"n679558360","la":6.063163,"lo":-57.184012,"cc":"GY","t":{"operator":"Guyoil"}}
+{"i":"n679558382","la":6.197554,"lo":-57.260801,"cc":"GY","t":{}}
+{"i":"n679558383","la":6.213971,"lo":-57.281874,"cc":"GY","t":{}}
+{"i":"n679558384","la":6.213538,"lo":-57.281234,"cc":"GY","t":{}}
+{"i":"n681971458","la":8.07074,"lo":-59.789291,"cc":"GY","t":{"name":"Gas"}}
+{"i":"n689685767","la":6.576159,"lo":-58.219813,"cc":"GY","t":{"name":"Gas Station","operator":"Kaylee's Gas"}}
+{"i":"n689685829","la":6.757937,"lo":-58.181148,"cc":"GY","t":{"name":"Guyoil Gas Station","operator":"Guyoil"}}
+{"i":"n696844350","la":6.415906,"lo":-57.619279,"cc":"GY","t":{}}
+{"i":"n702236204","la":6.879947,"lo":-58.320836,"cc":"GY","t":{}}
+{"i":"n702316823","la":6.861192,"lo":-58.423132,"cc":"GY","t":{"fuel:Kerosene":"yes","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Two Brothers Gas Station","operator":"2 Brothers"}}
+{"i":"n703733145","la":6.010719,"lo":-58.285217,"cc":"GY","t":{"name":"Guygo Gas Station","operator":"Guyoil"}}
+{"i":"n703733146","la":6.835543,"lo":-58.221644,"cc":"GY","t":{"operator":"Guyoil"}}
+{"i":"n703733175","la":6.008865,"lo":-58.304598,"cc":"GY","t":{"operator":"Shell"}}
+{"i":"n831796572","la":6.548299,"lo":-58.23361,"cc":"GY","t":{"operator":"Texaco"}}
+{"i":"n916054294","la":6.7907,"lo":-58.025329,"cc":"GY","t":{}}
+{"i":"n968358536","la":6.119396,"lo":-57.203708,"cc":"GY","t":{"brand":"Texaco"}}
+{"i":"n968358634","la":5.979562,"lo":-57.150162,"cc":"GY","t":{"brand":"SolGas"}}
+{"i":"n969529766","la":5.97661,"lo":-57.15017,"cc":"GY","t":{"addr:housenumber":"104"}}
+{"i":"n969529797","la":5.893996,"lo":-57.136327,"cc":"GY","t":{"brand":"Shell","name":"Sukhpaul's Service Station"}}
+{"i":"n969529848","la":5.992474,"lo":-57.153051,"cc":"GY","t":{"wheelchair":"no"}}
+{"i":"n974275501","la":6.441664,"lo":-57.643149,"cc":"GY","t":{}}
+{"i":"n982912460","la":7.092062,"lo":-58.480017,"cc":"GY","t":{"name":"Shurland Gas Station"}}
+{"i":"n982912496","la":6.9861,"lo":-58.498536,"cc":"GY","t":{}}
+{"i":"n982912502","la":7.261192,"lo":-58.480693,"cc":"GY","t":{}}
+{"i":"n982912515","la":6.971142,"lo":-58.516966,"cc":"GY","t":{"name":"Guy Oil Service Station"}}
+{"i":"n982912566","la":7.286651,"lo":-58.478726,"cc":"GY","t":{}}
+{"i":"n982912571","la":6.860155,"lo":-58.419652,"cc":"GY","t":{"fuel:diesel":"yes","fuel:gasoline":"yes","fuel:kerosene":"yes","fuel:oil":"yes","name":"Toto Gas Station"}}
+{"i":"n982912591","la":7.367384,"lo":-58.504764,"cc":"GY","t":{}}
+{"i":"n982912604","la":6.870682,"lo":-58.381204,"cc":"GY","t":{"brand":"Guyoil"}}
+{"i":"n982912623","la":6.874471,"lo":-58.355942,"cc":"GY","t":{}}
+{"i":"n982912651","la":7.233888,"lo":-58.485208,"cc":"GY","t":{"brand":"Guyoil"}}
+{"i":"n982912670","la":7.371125,"lo":-58.507625,"cc":"GY","t":{}}
+{"i":"n982912693","la":6.865012,"lo":-58.27292,"cc":"GY","t":{"brand":"Guyoil"}}
+{"i":"n984560520","la":6.232402,"lo":-57.523147,"cc":"GY","t":{"brand":"Mars Gas"}}
+{"i":"n984560544","la":6.248571,"lo":-57.520371,"cc":"GY","t":{"brand":"Shell","name":"Sukhpaul Gas Station"}}
+{"i":"n1046905033","la":6.510965,"lo":-57.708599,"cc":"GY","t":{"brand":"Guyoil"}}
+{"i":"n1053298188","la":6.285501,"lo":-57.493355,"cc":"GY","t":{"brand":"Guyoil","fuel:octane_95":"yes","name":"GuyOil","self_service":"no"}}
+{"i":"n1053298218","la":6.154209,"lo":-57.222503,"cc":"GY","t":{}}
+{"i":"n1053298389","la":5.940546,"lo":-57.150514,"cc":"GY","t":{"name":"Max & Son Gas"}}
+{"i":"n1064722980","la":5.862025,"lo":-57.146685,"cc":"GY","t":{"brand":"Guyoil"}}
+{"i":"n1126926266","la":6.11019,"lo":-57.291788,"cc":"GY","t":{"shop":"convenience"}}
+{"i":"n1126926277","la":6.073762,"lo":-57.268105,"cc":"GY","t":{}}
+{"i":"n1242668216","la":5.830407,"lo":-57.159129,"cc":"GY","t":{"name":"Chinatown International","shop":"convenience"}}
+{"i":"n1242668386","la":6.172745,"lo":-57.234356,"cc":"GY","t":{}}
+{"i":"n1242668427","la":6.248196,"lo":-57.518469,"cc":"GY","t":{"brand":"Mahabir & Sons","fuel:octane_95":"yes","name":"Brandon Gas Station"}}
+{"i":"n1242668439","la":5.828483,"lo":-57.160413,"cc":"GY","t":{"name":"Babas Filling Station"}}
+{"i":"n1324123935","la":6.248875,"lo":-57.517852,"cc":"GY","t":{"brand":"Guyoil","fuel:octane_95":"yes","name":"Guyoil"}}
+{"i":"n1354113703","la":7.563859,"lo":-60.286676,"cc":"GY","t":{"name":"Fuel Stop"}}
+{"i":"n1408491595","la":6.04451,"lo":-57.260844,"cc":"GY","t":{}}
+{"i":"n1729270478","la":6.792463,"lo":-58.143348,"cc":"GY","t":{}}
+{"i":"n2048758022","la":5.282332,"lo":-59.150114,"cc":"GY","t":{"name":"GuiOil"}}
+{"i":"n4504072424","la":5.387818,"lo":-58.580368,"cc":"GY","t":{"name":"Guy Oil"}}
+{"i":"n4504072426","la":3.963468,"lo":-59.171097,"cc":"GY","t":{"name":"Fuel from drums"}}
+{"i":"n4504072765","la":6.004452,"lo":-58.327358,"cc":"GY","t":{"name":"Hinds Service Station"}}
+{"i":"n4504073609","la":3.962132,"lo":-59.175517,"cc":"GY","t":{"name":"S&S Kissoon Service Station"}}
+{"i":"n5153437221","la":5.376944,"lo":-58.601681,"cc":"GY","t":{"addr:street":"Linden-Lathem Highway","name":"58 Miles"}}
+{"i":"n5179272521","la":6.809489,"lo":-58.147221,"cc":"GY","t":{"name":"Low’s Service Station"}}
+{"i":"n5186369922","la":6.777992,"lo":-58.172043,"cc":"GY","t":{"name":"S.O.L head office"}}
+{"i":"n5186431121","la":6.778969,"lo":-58.173143,"cc":"GY","t":{"name":"S.O.L Head Office"}}
+{"i":"n5231148893","la":3.378405,"lo":-59.7918,"cc":"GY","t":{"addr:street":"Barrack Street","fuel:diesel":"yes","fuel:gasoline":"yes","name":"Guyoil Gas Station","operator":"Lammy"}}
+{"i":"n5861282086","la":6.401711,"lo":-58.619202,"cc":"GY","t":{"name":"Atlantic"}}
+{"i":"n6419958987","la":6.612702,"lo":-58.207841,"cc":"GY","t":{"name":"FALLS"}}
+{"i":"n7638683798","la":7.39551,"lo":-58.589474,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"n7644477664","la":6.402497,"lo":-58.620141,"cc":"GY","t":{"addr:city":"Bartica","name":"Doubble Platinum Service Station"}}
+{"i":"n8443561729","la":6.80976,"lo":-58.147185,"cc":"GY","t":{"name":"Portal Home"}}
+{"i":"n9015582217","la":6.77159,"lo":-58.174467,"cc":"GY","t":{"addr:street":"East Bank Road","name":"Atlantic Petroleum"}}
+{"i":"n12957879004","la":3.377467,"lo":-59.79181,"cc":"GY","t":{"name":"Auto Posto Macedo's"}}
+{"i":"n12957879044","la":3.369545,"lo":-59.797924,"cc":"GY","t":{"name":"Takutu Gas Station"}}
+{"i":"n13443735357","la":6.768801,"lo":-57.992836,"cc":"GY","t":{"addr:city":"Foulis","addr:street":"Rupert Craig Highway","brand":"Mobil","name":"Mobil Gas Station"}}
+{"i":"n14341943919","la":6.7951,"lo":-58.142179,"cc":"GY","t":{"addr:city":"Georgetown","addr:street":"Mandela Avenue","brand":"Mobil","name":"Mobile gas station"}}
+{"i":"w176133988","la":6.817076,"lo":-58.158575,"cc":"GY","t":{"addr:street":"New Market Street","building":"roof","name":"Shell Gas Station"}}
+{"i":"w263734726","la":6.820356,"lo":-58.134695,"cc":"GY","t":{"addr:city":"Georgetown","addr:street":"Sheriff Street","building":"roof","name":"Guyoil"}}
+{"i":"w295668108","la":6.545812,"lo":-58.234718,"cc":"GY","t":{"operator":"Shawne's Gas"}}
+{"i":"w402568956","la":6.810832,"lo":-58.16383,"cc":"GY","t":{"building":"roof","name":"Shell"}}
+{"i":"w403162049","la":6.822361,"lo":-58.100318,"cc":"GY","t":{"addr:street":"Rupert Craig Highway","building":"roof","name":"Shell"}}
+{"i":"w403166951","la":6.814984,"lo":-58.071374,"cc":"GY","t":{"building":"roof","name":"Rubis"}}
+{"i":"w404441238","la":6.82591,"lo":-58.125262,"cc":"GY","t":{"building":"roof","name":"Rubis"}}
+{"i":"w404451117","la":6.792753,"lo":-58.14315,"cc":"GY","t":{"building":"roof","name":"Texaco","operator":"Rubis"}}
+{"i":"w405582404","la":6.82451,"lo":-58.140297,"cc":"GY","t":{"addr:street":"Kitty Public Road;Public Road","building":"yes","name":"Guyoil"}}
+{"i":"w407034306","la":6.809471,"lo":-58.147217,"cc":"GY","t":{"addr:street":"Vlissegen Road","building":"roof","name":"Shell"}}
+{"i":"w407034318","la":6.810492,"lo":-58.146968,"cc":"GY","t":{"addr:street":"Vlissegen Road","building":"roof","name":"Rubis"}}
+{"i":"w408067940","la":6.810321,"lo":-58.203868,"cc":"GY","t":{"building":"yes","name":"Sri Dat Service Station"}}
+{"i":"w443269067","la":6.812266,"lo":-58.063063,"cc":"GY","t":{"building":"roof","name":"Choke Rubis"}}
+{"i":"w443388520","la":6.810382,"lo":-58.162165,"cc":"GY","t":{"building":"roof","name":"Guyoil"}}
+{"i":"w443432843","la":6.785081,"lo":-58.012619,"cc":"GY","t":{"building":"roof","name":"CHICO RAMAS & SONS SERVICE CENTRE"}}
+{"i":"w443454626","la":6.776106,"lo":-58.001332,"cc":"GY","t":{"building":"roof","name":"Smile Gas Station"}}
+{"i":"w443454628","la":6.768808,"lo":-57.992887,"cc":"GY","t":{"addr:street":"Road Georgetown To Rossignol","building":"roof","name":"Guyoil"}}
+{"i":"w443632125","la":6.79751,"lo":-58.168396,"cc":"GY","t":{"building":"roof","name":"Ross'"}}
+{"i":"w443674840","la":6.679025,"lo":-57.924327,"cc":"GY","t":{"building":"roof","name":"Guyoil","operator":"Castrol"}}
+{"i":"w443675342","la":6.749248,"lo":-57.967574,"cc":"GY","t":{"addr:city":"Victoria","fuel:diesel":"yes","fuel:kerosene":"yes","name":"Guyoil"}}
+{"i":"w443680654","la":6.714212,"lo":-57.933709,"cc":"GY","t":{"addr:street":"New Public Road","name":"KK Service Center"}}
+{"i":"w443802395","la":6.803081,"lo":-58.0504,"cc":"GY","t":{"building":"roof","name":"Guyoil"}}
+{"i":"w516485045","la":6.714353,"lo":-58.190396,"cc":"GY","t":{"addr:city":"Diamond, East Bank Demerara","addr:postcode":"412221","addr:street":"Public Road","building":"yes","fuel:diesel":"yes","fuel:octane_98":"yes","name":"Guyoil","opening_hours":"24/7","operator":"Guyana Oil Company","self_service":"no"}}
+{"i":"w540806693","la":6.782326,"lo":-58.169597,"cc":"GY","t":{"brand":"Shell","building":"industrial","name":"Shell Gas Station"}}
+{"i":"w544171678","la":7.092047,"lo":-58.479973,"cc":"GY","t":{"name":"Shurland Gas Station"}}
+{"i":"w544343838","la":7.122203,"lo":-58.4774,"cc":"GY","t":{"name":"H&J Gas Station"}}
+{"i":"w568739538","la":7.266068,"lo":-58.478679,"cc":"GY","t":{"name":"Rif's Gas Station"}}
+{"i":"w580229149","la":6.291746,"lo":-57.546435,"cc":"GY","t":{"name":"Dhanans Gas"}}
+{"i":"w585256583","la":6.295271,"lo":-57.549605,"cc":"GY","t":{}}
+{"i":"w585538563","la":6.320716,"lo":-57.562575,"cc":"GY","t":{"addr:city":"No.6","addr:street":"Road Georgetown To Rossignol","name":"Feroz Gas Station"}}
+{"i":"w591133512","la":6.283719,"lo":-57.542706,"cc":"GY","t":{"name":"Cottontree gas station"}}
+{"i":"w675689528","la":3.377467,"lo":-59.79181,"cc":"GY","t":{"building":"yes","name":"Auto Posto Macedo's"}}
+{"i":"w675690460","la":3.369544,"lo":-59.797918,"cc":"GY","t":{"building":"yes","name":"Takutu Gas Station"}}
+{"i":"w759355000","la":6.495167,"lo":-57.691252,"cc":"GY","t":{"brand":"Texaco","name":"Texaco"}}
+{"i":"w791914699","la":6.00425,"lo":-58.327529,"cc":"GY","t":{"building":"yes"}}
+{"i":"w856900515","la":6.790961,"lo":-58.0241,"cc":"GY","t":{"building":"yes","name":"Guyoil Gas Station"}}
+{"i":"w1410214800","la":3.378403,"lo":-59.791794,"cc":"GY","t":{"name":"Guyoil"}}
+{"i":"w1457580588","la":6.762402,"lo":-57.987552,"cc":"GY","t":{"brand":"Mobil","building":"house","name":"Mobil"}}
+{"i":"r13270741","la":6.670981,"lo":-57.923653,"cc":"GY","t":{"addr:street":"Bypass Market","building":"roof","name":"Rubis","type":"multipolygon"}}
+{"i":"r20065034","la":6.787227,"lo":-58.016561,"cc":"GY","t":{"brand":"Rubis","building":"yes","name":"RUBIS","type":"multipolygon"}}
+{"i":"n1557789692","la":15.304799,"lo":-61.386387,"cc":"DM","t":{"brand":"West Indies"}}
+{"i":"n1588210512","la":15.308591,"lo":-61.388648,"cc":"DM","t":{"brand":"Texaco"}}
+{"i":"n3509204588","la":15.576785,"lo":-61.457826,"cc":"DM","t":{"name":"St. John's Fisherfolk Cooperative Fuel Station"}}
+{"i":"n9253787917","la":15.336201,"lo":-61.390004,"cc":"DM","t":{"name":"gas supplies & equipment"}}
+{"i":"n11429905369","la":15.332327,"lo":-61.393131,"cc":"DM","t":{"name":"Sukies propane"}}
+{"i":"w174867829","la":15.300485,"lo":-61.389619,"cc":"DM","t":{"brand":"Texaco"}}
+{"i":"w198385811","la":15.5696,"lo":-61.455991,"cc":"DM","t":{"brand":"Texaco","building":"yes","name":"Rubis"}}
+{"i":"w199890178","la":15.573409,"lo":-61.455477,"cc":"DM","t":{"building":"yes","compressed_air":"yes"}}
+{"i":"w361752751","la":15.284638,"lo":-61.374485,"cc":"DM","t":{"addr:street":"Victoria Street","building":"commercial","fuel:diesel":"yes","fuel:octane_98":"yes","name":"Rubi's","self_service":"no"}}
+{"i":"w369112525","la":15.29342,"lo":-61.382028,"cc":"DM","t":{"addr:street":"Victoria Street","name":"NP"}}
+{"i":"w369358304","la":15.593684,"lo":-61.385237,"cc":"DM","t":{"building":"roof","hurricane:damage":"partially collapsed","name":"NP Corner Savings Service Station"}}
+{"i":"w370101106","la":15.329124,"lo":-61.392519,"cc":"DM","t":{"building":"roof","name":"Rubi's"}}
+{"i":"w371256262","la":15.374699,"lo":-61.405774,"cc":"DM","t":{"building":"roof","name":"Rubis"}}
+{"i":"w371377050","la":15.293719,"lo":-61.382681,"cc":"DM","t":{"addr:city":"Roseau","addr:street":"Victoria Street"}}
+{"i":"w372288494","la":15.295017,"lo":-61.384313,"cc":"DM","t":{"addr:city":"Roseau","addr:street":"High Street","brand":"Rubis","fuel:diesel":"yes","fuel:octane_98":"yes","name":"RUBiS","self_service":"no"}}
+{"i":"w374474699","la":15.297026,"lo":-61.386405,"cc":"DM","t":{"brand":"West Indies","building":"yes","name":"West Indies"}}
+{"i":"w396293976","la":15.541056,"lo":-61.286797,"cc":"DM","t":{"hurricane:damage":"collapsed_building","name":"Rubi's Marigot"}}
+{"i":"w396313456","la":15.328848,"lo":-61.393427,"cc":"DM","t":{"building":"roof","name":"np"}}
+{"i":"w396806525","la":15.293692,"lo":-61.383055,"cc":"DM","t":{"addr:city":"Roseau","addr:street":"Victoria Street","name":"Sukie's Gas Station"}}
+{"i":"w397154023","la":15.284989,"lo":-61.37451,"cc":"DM","t":{"addr:street":"Victoria Street","name":"West Indies"}}
+{"i":"r5964236","la":15.327809,"lo":-61.394867,"cc":"DM","t":{"brand":"West Indies","building":"yes","building_1":"roof=permanent","name":"West Indies Oil Gas Station","type":"multipolygon"}}
+{"i":"n1149383792","la":14.478121,"lo":-60.903331,"cc":"MQ","t":{"brand":"Total","name":"Total","operator":"Total"}}
+{"i":"n1149384977","la":14.494305,"lo":-60.90494,"cc":"MQ","t":{"brand":"Total","hgv:lanes":"yes","name":"Total"}}
+{"i":"n1151464962","la":14.4687,"lo":-60.935202,"cc":"MQ","t":{"brand":"Total","name":"Total","operator":"Total"}}
+{"i":"n1151464985","la":14.468301,"lo":-60.935216,"cc":"MQ","t":{"brand":"Total","name":"Total","operator":"Total"}}
+{"i":"n1157755997","la":14.868454,"lo":-61.121819,"cc":"MQ","t":{"addr:housenumber":"32","addr:postcode":"97218","addr:street":"Rue du Docteur Morestin","brand":"Texaco","name":"Vito","opening_hours":"Mo-Sa 06:00-18:00; Su 07:00-12:00"}}
+{"i":"n1684840299","la":14.672344,"lo":-61.040778,"cc":"MQ","t":{"brand":"Vito","name":"Vito"}}
+{"i":"n2937245411","la":14.757661,"lo":-60.922033,"cc":"MQ","t":{"brand":"Vito","name":"Vito"}}
+{"i":"n3052601442","la":14.436049,"lo":-60.830298,"cc":"MQ","t":{"brand":"Vito","name":"Station du Cap","operator":"Vito"}}
+{"i":"n3510520073","la":14.635303,"lo":-61.008065,"cc":"MQ","t":{"name":"Station Service Total Long Pré"}}
+{"i":"n6043017585","la":14.669132,"lo":-61.020891,"cc":"MQ","t":{"brand":"CAP","name":"CAP"}}
+{"i":"n6114728886","la":14.713128,"lo":-61.02053,"cc":"MQ","t":{}}
+{"i":"n11244293271","la":14.693255,"lo":-60.975708,"cc":"MQ","t":{"brand":"TotalEnergies","name":"Total"}}
+{"i":"n12869719792","la":14.6154,"lo":-60.907364,"cc":"MQ","t":{}}
+{"i":"n13105456044","la":14.62819,"lo":-61.056555,"cc":"MQ","t":{"hgv:lanes":"yes"}}
+{"i":"w84848824","la":14.438322,"lo":-60.87609,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito"}}
+{"i":"w94851878","la":14.610009,"lo":-61.047617,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total","operator":"Total","wall":"no"}}
+{"i":"w94852231","la":14.617712,"lo":-61.046216,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito"}}
+{"i":"w94868261","la":14.612111,"lo":-61.053097,"cc":"MQ","t":{"brand":"Esso","building":"yes","name":"Esso"}}
+{"i":"w94873458","la":14.613015,"lo":-61.080683,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total"}}
+{"i":"w94908888","la":14.605132,"lo":-61.085986,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito"}}
+{"i":"w94909528","la":14.611756,"lo":-61.053381,"cc":"MQ","t":{"brand":"Vito","building":"yes","compressed_air":"yes","name":"Vito"}}
+{"i":"w94925338","la":14.612578,"lo":-61.079543,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito","wall":"no"}}
+{"i":"w94935261","la":14.628179,"lo":-61.056521,"cc":"MQ","t":{"brand":"Texaco","building":"yes","fuel:diesel":"yes","fuel:octane_95":"yes","shop":"yes","wall":"no"}}
+{"i":"w94936236","la":14.61311,"lo":-61.052962,"cc":"MQ","t":{"addr:city":"Fort-de-France","addr:postcode":"97200","addr:street":"Avenue Maurice Bishop","brand":"Total","building":"yes","fuel:diesel":"yes","fuel:super":"yes","name":"Total Sainte Thérèse","operator":"Total Caraïbe","self_service":"no"}}
+{"i":"w94936277","la":14.616274,"lo":-61.049211,"cc":"MQ","t":{"brand":"TotalEnergies","building":"yes","name":"Total"}}
+{"i":"w94940147","la":14.616665,"lo":-61.056503,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total"}}
+{"i":"w94942632","la":14.632874,"lo":-61.054205,"cc":"MQ","t":{"addr:street":"Rue de la Retraite","brand":"Total","building":"roof","hgv:lanes":"yes","name":"Total","wall":"no"}}
+{"i":"w95007946","la":14.633575,"lo":-61.059494,"cc":"MQ","t":{"addr:city":"Fort-de-France","addr:street":"Route de Ravine Vilaine","brand":"Vito","building":"roof","name":"Vito","wall":"no"}}
+{"i":"w96446712","la":14.596878,"lo":-60.995229,"cc":"MQ","t":{"brand":"Vito","building":"roof","name":"Vito"}}
+{"i":"w96447734","la":14.623617,"lo":-61.018914,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total"}}
+{"i":"w96449878","la":14.596449,"lo":-60.995365,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito"}}
+{"i":"w119896223","la":14.737099,"lo":-61.17658,"cc":"MQ","t":{"brand":"Esso","building":"yes","name":"Esso","wall":"no"}}
+{"i":"w125385195","la":14.484698,"lo":-60.994353,"cc":"MQ","t":{"brand":"WIP","building":"yes","name":"WIP","shop":"yes","wall":"no"}}
+{"i":"w137760804","la":14.60848,"lo":-61.094483,"cc":"MQ","t":{"brand":"Esso","building":"roof","name":"Esso"}}
+{"i":"w137768028","la":14.608438,"lo":-61.095242,"cc":"MQ","t":{"brand":"Total","building":"roof","compressed_air":"yes","hgv:lanes":"yes","name":"Total"}}
+{"i":"w156198039","la":14.620494,"lo":-61.02154,"cc":"MQ","t":{"building":"yes","name":"Station Vito Galléria"}}
+{"i":"w160145333","la":14.527948,"lo":-60.98082,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"ViTO"}}
+{"i":"w160537312","la":14.523986,"lo":-60.981173,"cc":"MQ","t":{"brand":"Total","building":"roof","name":"Total"}}
+{"i":"w177543528","la":14.636145,"lo":-61.135207,"cc":"MQ","t":{"brand":"Esso","hgv:lanes":"yes","name":"Esso","wall":"no"}}
+{"i":"w177734249","la":14.614265,"lo":-60.905639,"cc":"MQ","t":{"building":"roof","operator":"Total","wall":"no"}}
+{"i":"w177739310","la":14.614056,"lo":-60.913475,"cc":"MQ","t":{"brand":"Esso","building":"roof","hgv:lanes":"yes","name":"Esso","operator":"Esso","wall":"no"}}
+{"i":"w177873838","la":14.675439,"lo":-60.946397,"cc":"MQ","t":{"brand":"Vito","name":"Vito","wall":"no"}}
+{"i":"w177878543","la":14.687706,"lo":-60.938976,"cc":"MQ","t":{"brand":"Vito","building":"roof","layer":"1","name":"Vito"}}
+{"i":"w177880196","la":14.673881,"lo":-60.944288,"cc":"MQ","t":{"brand":"Esso","building":"yes","hgv:lanes":"yes","name":"Esso","operator":"Esso"}}
+{"i":"w178381140","la":14.652214,"lo":-61.04037,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total"}}
+{"i":"w178382828","la":14.673598,"lo":-61.02924,"cc":"MQ","t":{"brand":"Total","building":"yes","hgv:lanes":"yes","name":"Total","wall":"no"}}
+{"i":"w179326184","la":14.772374,"lo":-61.133169,"cc":"MQ","t":{"brand":"Vito","name":"Vito","wall":"no"}}
+{"i":"w179326879","la":14.783823,"lo":-61.136358,"cc":"MQ","t":{"addr:city":"Le Morne-Rouge","addr:street":"Rue Jean Jaurès","brand":"Esso","name":"Esso"}}
+{"i":"w181135980","la":14.832358,"lo":-61.048086,"cc":"MQ","t":{"brand":"Esso","building":"yes","name":"Esso","wall":"no"}}
+{"i":"w181136827","la":14.833305,"lo":-61.062499,"cc":"MQ","t":{"addr:city":"Le Lorrain","brand":"Vito","name":"Vito","wall":"no"}}
+{"i":"w181143938","la":14.830922,"lo":-61.044851,"cc":"MQ","t":{"brand":"TotalEnergies","name":"Total"}}
+{"i":"w181290652","la":14.567296,"lo":-60.947846,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total","wall":"no"}}
+{"i":"w181297317","la":14.56014,"lo":-60.939706,"cc":"MQ","t":{"brand":"Vito","building":"yes","fuel:diesel":"yes","fuel:octane_95":"yes","name":"Vito","wall":"no"}}
+{"i":"w263447429","la":14.745649,"lo":-60.964024,"cc":"MQ","t":{"brand":"Vito","name":"Vito"}}
+{"i":"w286618315","la":14.53627,"lo":-61.031154,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito"}}
+{"i":"w286642779","la":14.539409,"lo":-61.066212,"cc":"MQ","t":{"brand":"Vito","building":"roof","compressed_air":"yes","name":"Vito"}}
+{"i":"w287184345","la":14.545562,"lo":-60.971069,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito","wall":"no"}}
+{"i":"w287247779","la":14.774512,"lo":-60.986959,"cc":"MQ","t":{"addr:street":"Boulevard Antonin Jérome Mercan","brand":"Vito","hgv:lanes":"yes","name":"Vito","wall":"no"}}
+{"i":"w287249459","la":14.784295,"lo":-60.995225,"cc":"MQ","t":{"brand":"Esso","building":"yes","name":"Esso","wall":"no"}}
+{"i":"w287481405","la":14.731853,"lo":-60.95176,"cc":"MQ","t":{"brand":"Esso","building":"roof","fuel:diesel":"yes","fuel:octane_95":"yes","fuel:octane_98":"yes","name":"Esso","wall":"no"}}
+{"i":"w287482400","la":14.730401,"lo":-60.950032,"cc":"MQ","t":{"brand":"Total","name":"Total","wall":"no"}}
+{"i":"w287483174","la":14.747567,"lo":-60.964792,"cc":"MQ","t":{"addr:city":"La Trinité","addr:street":"Rue Joseph Lagrosillère","brand":"Total","name":"Total","wall":"no"}}
+{"i":"w287779804","la":14.472085,"lo":-60.879146,"cc":"MQ","t":{"brand":"Esso","building":"roof","name":"Esso"}}
+{"i":"w397175277","la":14.589711,"lo":-60.982536,"cc":"MQ","t":{"brand":"Total","building":"yes","hgv:lanes":"yes","name":"Total"}}
+{"i":"w397175535","la":14.578826,"lo":-60.977036,"cc":"MQ","t":{"addr:city":"Ducos","addr:street":"Avenue Jean Jaurès","brand":"Total","building":"yes","name":"Total"}}
+{"i":"w397186387","la":14.595892,"lo":-60.989839,"cc":"MQ","t":{"brand":"Total","building":"roof","name":"Total"}}
+{"i":"w398387121","la":14.606658,"lo":-61.04243,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito"}}
+{"i":"w398406875","la":14.607842,"lo":-61.069872,"cc":"MQ","t":{"brand":"Esso","building":"yes","name":"Esso"}}
+{"i":"w398540181","la":14.622177,"lo":-60.990138,"cc":"MQ","t":{"brand":"Esso","building":"yes","hgv:lanes":"yes","name":"Esso"}}
+{"i":"w398540183","la":14.621246,"lo":-60.991011,"cc":"MQ","t":{"brand":"Vito","building":"yes","name":"Vito","opening_hours":"Mo-Th 05:30-19:30; Fr 05:30-20:00; Sa 06:00-20:00; PH,Su 06:00-19:30","wheelchair":"yes"}}
+{"i":"w398549720","la":14.62207,"lo":-60.991043,"cc":"MQ","t":{"brand":"Total","building":"yes","name":"Total"}}
+{"i":"w398591210","la":14.630724,"lo":-60.977767,"cc":"MQ","t":{"brand":"Total","name":"Total"}}
+{"i":"w398618957","la":14.631033,"lo":-60.978418,"cc":"MQ","t":{"brand":"TotalEnergies","name":"Total","shop":"convenience"}}
+{"i":"w398748872","la":14.617465,"lo":-61.071094,"cc":"MQ","t":{"brand":"Texaco","building":"roof","fuel:biodiesel":"no","fuel:diesel":"yes","fuel:octane_95":"yes","hgv:lanes":"yes","name":"Texaco Pont de Chaines"}}
+{"i":"w398749720","la":14.729625,"lo":-60.950028,"cc":"MQ","t":{"brand":"Vito","hgv:lanes":"yes","name":"Vito"}}
+{"i":"w398750270","la":14.617803,"lo":-61.07138,"cc":"MQ","t":{"addr:city":"Fort-de-France","addr:street":"Route de Balata","brand":"Total","building":"roof","name":"Total"}}
+{"i":"w398754692","la":14.628407,"lo":-61.072299,"cc":"MQ","t":{"addr:city":"Fort-de-France","addr:street":"Route de Balata","brand":"Vito","building":"roof","hgv:lanes":"yes","name":"Vito"}}
+{"i":"w398806862","la":14.827838,"lo":-61.033475,"cc":"MQ","t":{"brand":"Vito","name":"Vito"}}
+{"i":"w399508030","la":14.666828,"lo":-61.157058,"cc":"MQ","t":{"brand":"Vito","hgv:lanes":"yes","name":"Vito"}}
+{"i":"w399508049","la":14.635716,"lo":-61.135422,"cc":"MQ","t":{"brand":"Esso","hgv:lanes":"yes","name":"Esso"}}
+{"i":"w399512528","la":14.710663,"lo":-61.182897,"cc":"MQ","t":{"brand":"CAP","building":"yes","fuel:diesel":"yes","fuel:super":"yes","name":"CAP","self_service":"yes"}}
+{"i":"w668562533","la":14.469264,"lo":-60.857094,"cc":"MQ","t":{"building":"roof","name":"CAP"}}
+{"i":"w673987692","la":14.608852,"lo":-60.997346,"cc":"MQ","t":{"brand":"Total","building":"roof","name":"Total"}}
+{"i":"w1104741066","la":14.546139,"lo":-60.843427,"cc":"MQ","t":{"brand":"Esso","building":"roof","name":"Esso"}}
+{"i":"w1110509854","la":14.711878,"lo":-61.003697,"cc":"MQ","t":{"brand":"Total","building":"roof","hgv:lanes":"yes","name":"Total"}}
+{"i":"r12556223","la":14.74753,"lo":-61.177978,"cc":"MQ","t":{"brand":"Total","building":"roof","hgv:lanes":"yes","name":"Total","operator":"Total","type":"multipolygon","wall":"no"}}
+{"i":"n258042913","la":-18.128267,"lo":178.429615,"cc":"FJ","t":{"brand":"Mobil","name":"Mobil Service Station"}}
+{"i":"n258214962","la":-18.119873,"lo":178.432155,"cc":"FJ","t":{"addr:street":"Reservoir Road","brand":"BP","name":"BP","operator":"BP"}}
+{"i":"n259572738","la":-18.148349,"lo":178.451129,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n264167173","la":-18.121376,"lo":178.465136,"cc":"FJ","t":{"brand":"Mobil","name":"Mobil"}}
+{"i":"n264190303","la":-18.114317,"lo":178.449735,"cc":"FJ","t":{"created_by":"Potlatch 0.9a"}}
+{"i":"n264190334","la":-18.117735,"lo":178.461313,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n264392791","la":-18.114286,"lo":178.438379,"cc":"FJ","t":{"name":"Kundan Singh"}}
+{"i":"n264447325","la":-18.144549,"lo":178.435313,"cc":"FJ","t":{"created_by":"Potlatch 0.9a"}}
+{"i":"n264447401","la":-18.143079,"lo":178.423559,"cc":"FJ","t":{"name":"Hibiscus Autoport"}}
+{"i":"n264447423","la":-18.144161,"lo":178.423469,"cc":"FJ","t":{}}
+{"i":"n264447538","la":-18.12565,"lo":178.431099,"cc":"FJ","t":{}}
+{"i":"n895433926","la":-18.113394,"lo":178.407556,"cc":"FJ","t":{"name":"Total Service Station"}}
+{"i":"n895452117","la":-18.144808,"lo":178.436469,"cc":"FJ","t":{"addr:city":"Suva","addr:street":"Laucala Bay Road","brand":"Total","fuel:diesel":"yes","fuel:unleaded":"yes","name":"Total","opening_hours":"24/7"}}
+{"i":"n1092680120","la":-17.607724,"lo":177.457556,"cc":"FJ","t":{"brand":"Pacific Energy","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Lale's Gas Station","operator":"Lale's Group"}}
+{"i":"n1526057345","la":-18.12596,"lo":178.440989,"cc":"FJ","t":{"name":"Samabula Service Station"}}
+{"i":"n1871101413","la":-16.428343,"lo":179.377107,"cc":"FJ","t":{}}
+{"i":"n1930122418","la":-17.605797,"lo":177.456393,"cc":"FJ","t":{"brand":"Mobil","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Mobil Mart Lautoka","operator":"Carpenters"}}
+{"i":"n1930123529","la":-17.60704,"lo":177.464992,"cc":"FJ","t":{"brand":"Blue Gas","fuel:lpg":"yes","name":"Blue Gas LPG Lautoka","operator":"Palas Auto"}}
+{"i":"n1930124126","la":-17.613768,"lo":177.438444,"cc":"FJ","t":{"brand":"Fiji Gas","fuel:lpg":"yes","name":"Fiji Gas Lautoka","operator":"Fiji Gas"}}
+{"i":"n1931547863","la":-17.762489,"lo":177.448153,"cc":"FJ","t":{"brand":"Total","name":"Total Service Station Namaka"}}
+{"i":"n2115105258","la":-18.126464,"lo":178.441208,"cc":"FJ","t":{}}
+{"i":"n2778342463","la":-18.1203,"lo":178.459116,"cc":"FJ","t":{"brand":"Mobil","name":"Mobil Nabua"}}
+{"i":"n2778342467","la":-18.113456,"lo":178.476698,"cc":"FJ","t":{"addr:city":"Suva","addr:street":"Ratu Dovi Road","brand":"TotalEnergies","fuel:diesel":"yes","fuel:unleaded":"yes","name":"Total","self_service":"no"}}
+{"i":"n2778342470","la":-18.110489,"lo":178.478003,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n3263377588","la":-18.144291,"lo":177.504724,"cc":"FJ","t":{"brand":"Mobil","name":"Mobil"}}
+{"i":"n3263693049","la":-17.771081,"lo":177.437522,"cc":"FJ","t":{"name":"PASIFIC SERVICE STATION","operator":"ASCO"}}
+{"i":"n3263693305","la":-17.807027,"lo":177.418152,"cc":"FJ","t":{"brand":"Mobil","name":"Mobil"}}
+{"i":"n3276702811","la":-18.249759,"lo":178.077212,"cc":"FJ","t":{"brand":"Mobil"}}
+{"i":"n3426288506","la":-18.081432,"lo":178.499511,"cc":"FJ","t":{"name":"Kami's Gas Station"}}
+{"i":"n4234615418","la":-17.776723,"lo":177.432322,"cc":"FJ","t":{"name":"PACIFIC SERVICE STATION"}}
+{"i":"n4234617926","la":-17.721386,"lo":177.452505,"cc":"FJ","t":{"operator":"Pacific"}}
+{"i":"n4353306427","la":-17.744964,"lo":177.447651,"cc":"FJ","t":{"name":"Fuel Tank"}}
+{"i":"n4358264592","la":-18.211462,"lo":177.725851,"cc":"FJ","t":{"name":"Pacific"}}
+{"i":"n4378264362","la":-18.127695,"lo":178.43026,"cc":"FJ","t":{"brand":"Total","fuel:diesel":"yes","fuel:unleaded":"yes","name":"Total Service Station"}}
+{"i":"n4558018579","la":-17.373549,"lo":178.144457,"cc":"FJ","t":{}}
+{"i":"n4558018593","la":-17.351217,"lo":178.167837,"cc":"FJ","t":{}}
+{"i":"n4558140110","la":-17.441899,"lo":177.86466,"cc":"FJ","t":{}}
+{"i":"n4558157444","la":-17.532598,"lo":177.677006,"cc":"FJ","t":{"brand":"Bridgestone","name":"Bridgetown Service Station"}}
+{"i":"n4558157445","la":-17.532163,"lo":177.691279,"cc":"FJ","t":{}}
+{"i":"n4558177232","la":-17.660218,"lo":177.404956,"cc":"FJ","t":{"brand":"Pacific"}}
+{"i":"n4558177233","la":-17.627668,"lo":177.432898,"cc":"FJ","t":{}}
+{"i":"n4558177268","la":-17.498837,"lo":177.601308,"cc":"FJ","t":{}}
+{"i":"n4558177276","la":-17.497221,"lo":177.643552,"cc":"FJ","t":{}}
+{"i":"n5069261543","la":-18.121859,"lo":178.458235,"cc":"FJ","t":{"brand":"Total","name":"Total Service Station Nabua"}}
+{"i":"n6669065385","la":-17.794062,"lo":177.422069,"cc":"FJ","t":{"brand":"Total","name":"Total"}}
+{"i":"n6694023385","la":-18.253311,"lo":178.067044,"cc":"FJ","t":{"name":"Auckland Enterprises Fiji"}}
+{"i":"n6699771785","la":-16.688969,"lo":-179.877879,"cc":"FJ","t":{}}
+{"i":"n6699771787","la":-16.689771,"lo":-179.87307,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n6705153285","la":-16.790989,"lo":-179.996953,"cc":"FJ","t":{"name":"Total"}}
+{"i":"n6801113799","la":-17.653224,"lo":177.407017,"cc":"FJ","t":{"name":"Total Petrol Station"}}
+{"i":"n6816231740","la":-17.807092,"lo":177.418652,"cc":"FJ","t":{"name":"Pacific Energy Service Station"}}
+{"i":"n6818558686","la":-18.054012,"lo":177.354333,"cc":"FJ","t":{"name":"Raymonds"}}
+{"i":"n6897172312","la":-17.734717,"lo":178.773959,"cc":"FJ","t":{}}
+{"i":"n7673886305","la":-18.565464,"lo":179.95121,"cc":"FJ","t":{}}
+{"i":"n9520387782","la":-16.43812,"lo":179.310373,"cc":"FJ","t":{"addr:city":"Labasa","addr:street":"Nabouwalu Road","fuel:diesel":"yes","payment:cash":"yes"}}
+{"i":"n9523003204","la":-16.518586,"lo":179.139751,"cc":"FJ","t":{"addr:city":"Labasa","addr:street":"Naviadamu Road","fuel:diesel":"yes","name":"Natua Gas Station"}}
+{"i":"n9523922660","la":-18.061485,"lo":178.5168,"cc":"FJ","t":{"addr:city":"Nakasi","addr:street":"King's Highway","branch":"Nakasi","brand":"Mobil","fuel:diesel":"yes","name":"Mobil Service Station","self_service":"yes"}}
+{"i":"n9525830080","la":-18.131655,"lo":178.451463,"cc":"FJ","t":{"brand":"Total","fuel:diesel":"yes","fuel:gasoline":"yes","fuel:propane":"yes","name":"Total Service Station","not:brand:wikidata":"Q154037","operator":"Total Energies Fiji"}}
+{"i":"n9526309192","la":-17.441875,"lo":177.862608,"cc":"FJ","t":{"addr:city":"Tavua Town","addr:street":"King's Highway","branch":"Tavua","brand":"Mobil","fuel:diesel":"yes","name":"Mobil","self_service":"yes"}}
+{"i":"n9526309197","la":-17.807761,"lo":178.538738,"cc":"FJ","t":{"addr:city":"Korovou","addr:street":"King's Highway","fuel:diesel":"yes","self_service":"no"}}
+{"i":"n9529685608","la":-16.432026,"lo":179.390332,"cc":"FJ","t":{"addr:city":"Labasa","fuel:diesel":"yes","name":"Ram Jattan Gas Station"}}
+{"i":"n9531146542","la":-18.223886,"lo":178.165486,"cc":"FJ","t":{"addr:city":"Navua","branch":"Navua","fuel:diesel":"yes","name":"Pacific Energy Fuel Station"}}
+{"i":"n9642192554","la":-18.141115,"lo":177.507749,"cc":"FJ","t":{"name":"Total Service Station"}}
+{"i":"n9642192560","la":-18.141196,"lo":177.507008,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n11108742353","la":-18.093672,"lo":178.481791,"cc":"FJ","t":{}}
+{"i":"n13352293111","la":-17.604604,"lo":177.448088,"cc":"FJ","t":{"brand":"TotalEnergies","fuel:diesel":"yes","fuel:octane_91":"yes","name":"Total"}}
+{"i":"n13354681028","la":-17.678541,"lo":178.834433,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n13702872201","la":-16.779258,"lo":179.33099,"cc":"FJ","t":{"name":"Pacific Energy"}}
+{"i":"n13715577495","la":-18.235993,"lo":178.113096,"cc":"FJ","t":{"name":"Mobil"}}
+{"i":"n13897699080","la":-16.433735,"lo":179.351227,"cc":"FJ","t":{"brand":"Mobil"}}
+{"i":"n13898046220","la":-16.431253,"lo":179.369962,"cc":"FJ","t":{"brand":"Mobil"}}
+{"i":"n13916593878","la":-16.779009,"lo":179.337978,"cc":"FJ","t":{}}
+{"i":"n13924317495","la":-16.775364,"lo":179.345037,"cc":"FJ","t":{"name":"TotalEnergies"}}
+{"i":"n13932229849","la":-17.76821,"lo":177.474403,"cc":"FJ","t":{"brand":"TotalEnergies"}}
+{"i":"n13932516644","la":-17.76837,"lo":177.476331,"cc":"FJ","t":{"brand":"Mobil"}}
+{"i":"n13933014484","la":-18.118049,"lo":178.466991,"cc":"FJ","t":{"name":"Total"}}
+{"i":"n13939282601","la":-17.78171,"lo":177.450822,"cc":"FJ","t":{"name":"Total"}}
+{"i":"n14138192506","la":-18.028088,"lo":178.528367,"cc":"FJ","t":{"brand":"TotalEnergies","name":"Total Service Station"}}
+{"i":"w223935547","la":-16.778905,"lo":179.332134,"cc":"FJ","t":{"addr:city":"Savusavu","addr:street":"Main Street","brand":"Mobil","building":"yes","name":"Mobil","operator":"Morris-Hedstrom"}}
+{"i":"w402802651","la":-16.435025,"lo":179.362,"cc":"FJ","t":{"addr:city":"Labasa","addr:street":"Nasekula Road","brand":"Mobil","building":"yes","fuel:diesel":"yes","fuel:petrol":"yes","name":"Mobil Gas Station"}}
+{"i":"w402802653","la":-16.43479,"lo":179.362703,"cc":"FJ","t":{"addr:city":"Labasa","addr:street":"Nasekula Road","brand":"Total","building":"yes","fuel:diesel":"yes","fuel:petrol":"yes","name":"Total Service Station","operator":"Total"}}
+{"i":"w437390243","la":-17.800413,"lo":177.416857,"cc":"FJ","t":{"brand":"Mobil","name":"Mobile Service Station"}}
+{"i":"w437525512","la":-17.760622,"lo":177.458493,"cc":"FJ","t":{"brand":"Mobil","building":"gas_station","name":"Mobil On The Go","operator":"Mobil"}}
+{"i":"w438927641","la":-17.775669,"lo":177.433819,"cc":"FJ","t":{"name":"MARTINTAR FIJI GAS"}}
+{"i":"w639347125","la":-17.885971,"lo":177.323171,"cc":"FJ","t":{"addr:city":"Nadi","addr:street":"Queens Road","building":"retail","name":"B R Chetty- Fuel Station"}}
+{"i":"w721536645","la":-18.028222,"lo":178.528479,"cc":"FJ","t":{"brand":"TotalEnergies","building":"yes"}}
+{"i":"w723933918","la":-18.125821,"lo":178.441159,"cc":"FJ","t":{"name":"Mobil"}}
+{"i":"w727336438","la":-17.807054,"lo":177.418637,"cc":"FJ","t":{"name":"Pacific Energy Service Station"}}
+{"i":"w729490637","la":-18.021881,"lo":178.52458,"cc":"FJ","t":{"operator":"Mobil"}}
+{"i":"w736395495","la":-18.132255,"lo":178.428112,"cc":"FJ","t":{"building":"yes","layer":"1","name":"Pacific Energy","operator":"BP"}}
+{"i":"w775670297","la":-18.202496,"lo":177.675553,"cc":"FJ","t":{"name":"Maui Bay","operator":"Pacific Energy"}}
+{"i":"w881416306","la":-17.779679,"lo":177.452789,"cc":"FJ","t":{"name":"Mobil Service Station"}}
+{"i":"w949384749","la":-18.030582,"lo":178.529582,"cc":"FJ","t":{"brand":"Mobil","building":"yes","name":"Mobil Service Station"}}
+{"i":"w1012766374","la":-16.994921,"lo":178.688468,"cc":"FJ","t":{"addr:city":"Nabouwalu","addr:street":"Cross Island Road","fuel:diesel":"yes","fuel:petrol":"yes","name":"Nabouwalu Fuel Station","payment:cash":"yes","self_service":"yes"}}
+{"i":"w1052890764","la":-18.031055,"lo":178.53393,"cc":"FJ","t":{"building":"yes","name":"Pacific Energy Nausori","self_service":"no"}}
+{"i":"w1160963758","la":-18.076067,"lo":178.500678,"cc":"FJ","t":{"name":"Makoi Total Station"}}
+{"i":"w1184122322","la":-17.724103,"lo":177.45316,"cc":"FJ","t":{"brand":"Mobil","name":"MOBIL on the go Sabeto"}}
+{"i":"w1197236329","la":-18.093656,"lo":178.48178,"cc":"FJ","t":{}}
+{"i":"w1303200930","la":-18.114577,"lo":178.365262,"cc":"FJ","t":{"brand":"Mobil","building":"roof"}}
+{"i":"w1311699039","la":-17.748153,"lo":177.435452,"cc":"FJ","t":{"depth":"2.0m - 3.2m","fuel:petrol":"yes","name":"Fuel Dock","self_service":"no"}}
+{"i":"w1551952774","la":-17.602274,"lo":177.483438,"cc":"FJ","t":{"brand":"Mobil","name":"Mobil"}}
+{"i":"w1554034512","la":-18.064886,"lo":178.514027,"cc":"FJ","t":{"brand":"TotalEnergies","name":"Total Service Station Nakasi"}}
+{"i":"n877790472","la":-21.922159,"lo":-157.95601,"cc":"CK","t":{"name":"Te Vai Anga","operator":"Indipend."}}
+{"i":"n1817060159","la":-21.26389,"lo":-159.790368,"cc":"CK","t":{"name":"Wigmore's Service Centre"}}
+{"i":"n2070269598","la":-21.203965,"lo":-159.817761,"cc":"CK","t":{"name":"The Corner Store","shop":"variety_store"}}
+{"i":"n2075036440","la":-21.210848,"lo":-159.824617,"cc":"CK","t":{"name":"Blackrock Convenience","shop":"convenience"}}
+{"i":"n2103670393","la":-21.207529,"lo":-159.74841,"cc":"CK","t":{"opening_hours":"24/7"}}
+{"i":"n2117185300","la":-21.204652,"lo":-159.807023,"cc":"CK","t":{"name":"Turamatuitui","shop":"convenience"}}
+{"i":"n2936554343","la":-18.852671,"lo":-159.792941,"cc":"CK","t":{"compressed_air":"yes","name":"Aquila"}}
+{"i":"n2936558514","la":-18.864447,"lo":-159.798705,"cc":"CK","t":{"name":"T.N.M. Ltd."}}
+{"i":"n11383031076","la":-21.231983,"lo":-159.730923,"cc":"CK","t":{"name":"KAPS"}}
+{"i":"w596905669","la":-21.205846,"lo":-159.770977,"cc":"CK","t":{"building":"yes","name":"TOA Petrol","operator":"TOA"}}
+{"i":"w777119306","la":-21.199825,"lo":-159.793898,"cc":"CK","t":{"name":"Panama Petrol"}}
+{"i":"w777128435","la":-21.205641,"lo":-159.785406,"cc":"CK","t":{"name":"Pandanus"}}
+{"i":"w777199737","la":-21.205958,"lo":-159.777507,"cc":"CK","t":{}}
+{"i":"w778613661","la":-21.210275,"lo":-159.745276,"cc":"CK","t":{"name":"Triad"}}
+{"i":"w801058382","la":-18.828709,"lo":-159.774492,"cc":"CK","t":{"building":"yes","name":"Spider Energy Fuel Center"}}

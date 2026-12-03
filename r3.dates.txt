@@ -1,0 +1,33 @@
+GY : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+GY : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+GY : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+GY 2026-12-03T17:52:51Z : 140 stations (https://overpass-api.de/api/interpreter)
+DM : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+DM : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+DM : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+DM : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+DM : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+DM : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+DM : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+DM : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+DM : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+DM 2026-12-03T18:06:04Z : 21 stations (https://overpass-api.de/api/interpreter)
+VC : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+VC : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+VC : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+VC : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+VC : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+VC : échec (Expecting value: line 1 column 1 (char 0))
+MQ 2026-12-03T18:26:28Z : 86 stations (https://overpass-api.de/api/interpreter)
+FJ : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+FJ : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+FJ : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+FJ 2026-12-03T18:29:33Z : 102 stations (https://overpass-api.de/api/interpreter)
+CK 2026-12-03T18:30:33Z : 15 stations (https://overpass-api.de/api/interpreter)

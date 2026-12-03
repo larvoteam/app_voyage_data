@@ -1,0 +1,577 @@
+{"i":"n2503200889","la":6.285542,"lo":-10.76782,"cc":"LR","t":{"brand":"SP GAS STATION","compressed_air":"yes","fuel:diesel":"yes","name":"SP GAS STATION"}}
+{"i":"n4098687431","la":8.421569,"lo":-9.752766,"cc":"LR","t":{"brand":"Total","name":"Total Gas"}}
+{"i":"n4098689295","la":7.777238,"lo":-9.429549,"cc":"LR","t":{"brand":"Total","name":"Total Gas"}}
+{"i":"n4100642433","la":7.23364,"lo":-8.984508,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta Main Street","name":"Joy Business Services"}}
+{"i":"n4100642434","la":7.356706,"lo":-8.719499,"cc":"LR","t":{"addr:city":"Sanniquellie","addr:state":"Nimba","addr:street":"Ganta-Sanniquellie Highway","name":"Jungle Water"}}
+{"i":"n4100642458","la":7.233256,"lo":-8.986155,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta Main Street","name":"NP"}}
+{"i":"n4514671077","la":7.774317,"lo":-9.428699,"cc":"LR","t":{"addr:city":"Zorzor","addr:street":"Monrovia Highway","name":"Zorzor Filling Station","opening_hours":"24/7"}}
+{"i":"n4514671080","la":7.776123,"lo":-9.428527,"cc":"LR","t":{"addr:city":"Zorzor","addr:street":"Monrovia Road","name":"United Brother Filling Station","opening_hours":"8:00-6:00"}}
+{"i":"n4514682798","la":7.573703,"lo":-8.54615,"cc":"LR","t":{"addr:city":"Yekepa","addr:street":"Yekepa Main Street","name":"Peter Gas Station"}}
+{"i":"n4514682800","la":7.573924,"lo":-8.54612,"cc":"LR","t":{"addr:city":"Yekepa","addr:street":"Yekepa Main Street","name":"Prince Daysee Gas Station"}}
+{"i":"n4514682817","la":7.565987,"lo":-8.55213,"cc":"LR","t":{"addr:city":"Yekepa","addr:street":"Area Q And S Junction","name":"Ma Bee White Flower Gas Station","opening_hours":"sunrise-sunset"}}
+{"i":"n4514682818","la":7.573517,"lo":-8.54618,"cc":"LR","t":{"addr:city":"Yekepa","addr:street":"Area P","name":"Gas Station","opening_hours":"Mo-Fr 08:00-17:00"}}
+{"i":"n4517312144","la":7.229248,"lo":-9.001467,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Peace Community","name":"Part It Better Gas Station"}}
+{"i":"n4517312147","la":7.233945,"lo":-8.983524,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta M Street","name":"Franklin K. Korquor"}}
+{"i":"n4517339650","la":7.360275,"lo":-8.707244,"cc":"LR","t":{"addr:city":"Sanniquellie","opening_hours":"sunrise-sunset"}}
+{"i":"n4517339653","la":7.360171,"lo":-8.707472,"cc":"LR","t":{"addr:city":"Sanniquellie","opening_hours":"Mo-Fr 08:00-17:00"}}
+{"i":"n4517339657","la":7.371769,"lo":-8.706853,"cc":"LR","t":{"addr:city":"Sanniquellie","addr:street":"New Barry Main Street","name":"Try & See Gas Station"}}
+{"i":"n4517339678","la":7.37214,"lo":-8.706369,"cc":"LR","t":{"addr:city":"Sanniquellie","addr:street":"New Barry Main Street","name":"St. Portin Gas Station","opening_hours":"sunrise-sunset"}}
+{"i":"n4517339685","la":7.360455,"lo":-8.707369,"cc":"LR","t":{"addr:city":"Sanniquellie","name":"Small Brother Filling Station","opening_hours":"Mo-Fr 08:00-17:00"}}
+{"i":"n4820213075","la":6.286626,"lo":-10.765687,"cc":"LR","t":{"addr:city":"Monrovia","addr:street":"Airfield Boulevard","brand":"Total","name":"Total","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n4837079779","la":6.062038,"lo":-8.139162,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Sinoe Road","name":"Filling Station","phone":"0886138796"}}
+{"i":"n4840421459","la":6.06462,"lo":-8.137654,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Moses P. Harris Street","name":"National Petroleum","opening_hours":"24/7"}}
+{"i":"n4840421487","la":6.066766,"lo":-8.136187,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Moses P. Harris Street","name":"Filling Station"}}
+{"i":"n4840421490","la":6.067982,"lo":-8.135279,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Moses P. Harris Street","brand":"Total","name":"Total Gas Station","opening_hours":"Mo-Su 09:00-21:00","operator":"Total Zwedru Branch","phone":"0886211867"}}
+{"i":"n4841756304","la":6.075428,"lo":-8.131725,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Washington Garley Street","name":"Gas Express Business Center","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886828926"}}
+{"i":"n4841757425","la":6.075715,"lo":-8.131149,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Washington Garley Street","name":"Last Mile Health Guest House Fuel Station","opening_hours":"24/7","operator":"Last Mile Health","phone":"0886519942"}}
+{"i":"n4843553327","la":6.067494,"lo":-8.140392,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Albert T. White Street"}}
+{"i":"n4844628103","la":6.063648,"lo":-8.141738,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Kangba Street","name":"Filling Station","opening_hours":"24/7","operator":"Bob","phone":"0886919590"}}
+{"i":"n4845931142","la":6.069168,"lo":-8.133911,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Doe Street","name":"Gbayan Group Of Company","opening_hours":"Mo-Sa 08:00-18:00","operator":"Gbayan Group Of Company","phone":"0777266522"}}
+{"i":"n4845931143","la":6.06971,"lo":-8.13374,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Moses P. Harris Street","description":"Gasoline Station","name":"M. J. Filling Station","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n4849888065","la":6.059948,"lo":-8.139814,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Sinoe Road","man_made":"yes","name":"Satta Filling Station","opening_hours":"24/7","operator":"Satta Filling Station","phone":"0886526155"}}
+{"i":"n4858066703","la":6.065836,"lo":-8.131843,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Albert T. White Street","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4868524330","la":6.078998,"lo":-8.133295,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Moses P. Harris Street","man_made":"yes","name":"Sis. Marie Filling Service","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4874506493","la":7.226533,"lo":-9.003006,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Tubman Boulevard","name":"Young Philip Gas Station","opening_hours":"24/7","operator":"Mr. Philip","phone":"0886456025"}}
+{"i":"n4876449086","la":6.077915,"lo":-8.132701,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Tapita-Monrovia Highway","description":"Warehouse for fuel","man_made":"yes"}}
+{"i":"n4876449099","la":6.076822,"lo":-8.132444,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Tapita-Monrovia Highway","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4878676905","la":7.224266,"lo":-8.980345,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"24/7"}}
+{"i":"n4888195667","la":7.231971,"lo":-8.990949,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","name":"God Willing Filling Station","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n4888195675","la":7.232079,"lo":-8.990565,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4888555157","la":7.231687,"lo":-8.99192,"cc":"LR","t":{"addr:city":"Ganta","name":"God Willing Inc Filling Station","opening_hours":"24/7"}}
+{"i":"n4890152455","la":7.23101,"lo":-8.995537,"cc":"LR","t":{"addr:city":"Ganta","name":"Supreme Square Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4892181074","la":7.214293,"lo":-8.992321,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"LPMC back Pass","description":"Not in service"}}
+{"i":"n4893342049","la":7.218408,"lo":-8.97643,"cc":"LR","t":{"addr:city":"Ganta","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4893342342","la":7.219931,"lo":-8.97716,"cc":"LR","t":{"addr:city":"Ganta","name":"Fear God Filling Station","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886226238"}}
+{"i":"n4893342381","la":7.220876,"lo":-8.977691,"cc":"LR","t":{"addr:city":"Ganta","name":"Powerful God Filling Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4902352873","la":6.0799,"lo":-8.140873,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Kudah Bypass","name":"Human Gas Station","phone":"0888291184"}}
+{"i":"n4902352928","la":6.083722,"lo":-8.142294,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Tapita-Monrovia Highway","name":"J. K. Boy Filling Station","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n4902352940","la":6.083034,"lo":-8.139362,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Tapita-Monrovia Highway","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00","phone":"0880635964"}}
+{"i":"n4903841871","la":7.230415,"lo":-8.892468,"cc":"LR","t":{"addr:city":"Ganta","name":"Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4903842281","la":7.230298,"lo":-8.892404,"cc":"LR","t":{"addr:city":"Ganta","building":"shed","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4903842294","la":7.242745,"lo":-8.872505,"cc":"LR","t":{"addr:city":"Ganta","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4905954411","la":7.201964,"lo":-8.915551,"cc":"LR","t":{"addr:city":"Ganta","name":"Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n4906611244","la":7.203375,"lo":-8.974577,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta-Tappita Highway","name":"Truth Prayer Filling Station","opening_hours":"Mo-Sa 08:00-18:00","phone":"0888076747"}}
+{"i":"n4907050373","la":7.226554,"lo":-8.933411,"cc":"LR","t":{"addr:city":"Ganta","name":"Filling Station","opening_hours":"24/7"}}
+{"i":"n4911078259","la":7.12299,"lo":-8.949098,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"24/7"}}
+{"i":"n4911078261","la":7.122796,"lo":-8.949008,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"24/7"}}
+{"i":"n4911078275","la":7.12333,"lo":-8.9492,"cc":"LR","t":{"addr:city":"Ganta","description":"Not operating"}}
+{"i":"n4912653687","la":6.065684,"lo":-8.134107,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Doe Street","opening_hours":"Mo-Sa 08:00-18:00","operator":"C. T. N"}}
+{"i":"n4912797573","la":7.201888,"lo":-9.017265,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta-Monrovia Highway","name":"Esther W Krua Company Gas Station","operational_status":"out_of_order","operator":"Esther W krua"}}
+{"i":"n4912797610","la":7.213847,"lo":-9.010814,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta-Monrovia Highway","man_made":"yes","name":"Savinah Filling Station","operational_status":"out_of_order"}}
+{"i":"n4912797738","la":7.215073,"lo":-8.98669,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"LPMC Bypass","name":"George Gas Station","opening_hours":"24/7","operator":"Judge H. Paye","phone":"0777670187"}}
+{"i":"n4912797798","la":7.21403,"lo":-8.988169,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"LPMC Bypass","man_made":"yes","name":"Patrick Filling Station","opening_hours":"24/7"}}
+{"i":"n4918550494","la":7.210215,"lo":-8.973852,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta-Tappita Highway","name":"Family Tree Filling Station","operator":"Steward Bahin","phone":"0777269712"}}
+{"i":"n4983477776","la":6.067,"lo":-8.137113,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Towah Street","opening_hours":"24/7"}}
+{"i":"n5006063743","la":6.076107,"lo":-8.140951,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Kudah Bypass","man_made":"yes","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n5007909722","la":6.069879,"lo":-8.135376,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Towah Street","man_made":"yes","name":"Two Brothers Filling Station","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886437590"}}
+{"i":"n5011610972","la":7.233173,"lo":-8.987715,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5011612063","la":7.235358,"lo":-8.98887,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes"}}
+{"i":"n5024727352","la":6.068541,"lo":-8.134788,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Mayor Avenue","name":"AAA Filling Station"}}
+{"i":"n5024739536","la":7.207813,"lo":-8.973802,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5024739546","la":7.209116,"lo":-8.973494,"cc":"LR","t":{"addr:city":"Ganta","description":"Not operating","man_made":"yes","name":"Super Gas Station"}}
+{"i":"n5024739548","la":7.209008,"lo":-8.973599,"cc":"LR","t":{"addr:city":"Ganta","description":"Gas Station not operating","man_made":"yes"}}
+{"i":"n5024739560","la":7.21042,"lo":-8.973576,"cc":"LR","t":{"addr:city":"Ganta","description":"not operating","man_made":"yes"}}
+{"i":"n5024739565","la":7.211885,"lo":-8.974018,"cc":"LR","t":{"addr:city":"Ganta","description":"Gas Station","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5024739569","la":7.212554,"lo":-8.974453,"cc":"LR","t":{"addr:city":"Ganta","description":"Gas Station","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5024739574","la":7.213289,"lo":-8.974986,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5024739575","la":7.21337,"lo":-8.975043,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"24/7"}}
+{"i":"n5024739591","la":7.215154,"lo":-8.975386,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes"}}
+{"i":"n5024739596","la":7.215671,"lo":-8.976031,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","name":"Same God Filling Station","opening_hours":"Mo-Sa 08:00-18:00","phone":"0775211269/0888709282"}}
+{"i":"n5024767346","la":7.194842,"lo":-8.970535,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes"}}
+{"i":"n5024767380","la":7.201544,"lo":-8.973725,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5024769151","la":7.203911,"lo":-8.974042,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5025065234","la":7.233702,"lo":-8.983471,"cc":"LR","t":{"addr:city":"Ganta","name":"Oshel Filling Station"}}
+{"i":"n5025065336","la":7.234021,"lo":-8.983524,"cc":"LR","t":{"addr:city":"Ganta","name":"Good Sister Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5025065362","la":7.234161,"lo":-8.980958,"cc":"LR","t":{"addr:city":"Ganta","name":"Rivet Inn Gas Station","opening_hours":"24/7"}}
+{"i":"n5025229336","la":7.233588,"lo":-8.984447,"cc":"LR","t":{"addr:city":"Ganta","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5025229399","la":7.231997,"lo":-8.984488,"cc":"LR","t":{"addr:city":"Ganta","name":"Mark Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5027113945","la":7.216319,"lo":-8.976106,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","name":"Mother Blessing Filling Station","opening_hours":"24/7","operator":"Peter Zouh","phone":"0886499692"}}
+{"i":"n5028564477","la":7.236665,"lo":-8.969523,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta Sanniquellie Highway","man_made":"yes","name":"River Inn Gas Station","opening_hours":"Mo-Sa 09:00-17:00","operator":"Minawon Daysee","phone":"0886818726"}}
+{"i":"n5028565876","la":7.236222,"lo":-8.962205,"cc":"LR","t":{"addr:city":"Ganta"}}
+{"i":"n5029045556","la":7.231538,"lo":-9.000345,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Gboyee Community Road","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00","operator":"Melvin Haward","phone":"0886321833"}}
+{"i":"n5029569120","la":6.997868,"lo":-9.467321,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Far East","opening_hours":"Mo-Sa 09:00-17:00","operator":"Hausa Kromah","phone":"0775993317"}}
+{"i":"n5031472532","la":7.007501,"lo":-9.479817,"cc":"LR","t":{"addr:city":"Gbarnga"}}
+{"i":"n5031473273","la":7.01,"lo":-9.47913,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Lofa Road","name":"Johnson Dehmine Filling Station","opening_hours":"Mo-Su 09:00-21:00","operator":"Johnson Dehmie","phone":"0886711730"}}
+{"i":"n5031473293","la":7.011379,"lo":-9.48369,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Sa 09:00-17:00","phone":"0886435181"}}
+{"i":"n5031473921","la":7.008379,"lo":-9.479517,"cc":"LR","t":{"addr:city":"Gbarnga","name":"Fuel Storage House","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su 08:00-15:00"}}
+{"i":"n5031473968","la":7.009118,"lo":-9.479352,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Lofa Road","man_made":"yes","name":"A. S. Moye","operator":"Sam Moye","phone":"0886413271"}}
+{"i":"n5033313653","la":6.996146,"lo":-9.466449,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Baltimore Bolivar","opening_hours":"Mo-Sa 08:00-18:00","operator":"Joseph Dawolo","phone":"0770643944"}}
+{"i":"n5033313669","la":6.994026,"lo":-9.462888,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Ganta Hightway","building":"warehouse","building:levels":"1","building:material":"brick","name":"One +One filling station # 1","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n5033313672","la":6.994191,"lo":-9.462953,"cc":"LR","t":{"addr:city":"Gbarnga","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n5033313778","la":6.994465,"lo":-9.463635,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5034312150","la":7.003637,"lo":-9.463321,"cc":"LR","t":{"addr:city":"Gbarnga","description":"Gas Station","man_made":"yes","opening_hours":"Mo-Su 09:00-21:00","operator":"Moses Darkerlay","phone":"0886406764"}}
+{"i":"n5034344780","la":6.992886,"lo":-9.458615,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Ganta Highway","description":"Gas Station","man_made":"yes","opening_hours":"Mo-Su 09:00-21:00","phone":"0880675075"}}
+{"i":"n5034344805","la":6.993326,"lo":-9.459971,"cc":"LR","t":{"addr:city":"Gbarnga","description":"Not Operating Now","man_made":"yes"}}
+{"i":"n5034344874","la":6.993269,"lo":-9.460051,"cc":"LR","t":{"addr:city":"Gbarnga","name":"Gasoline Station"}}
+{"i":"n5034386131","la":6.998161,"lo":-9.469485,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Gbarnga-Ganta Highway","description":"Gas Station","man_made":"yes","name":"Cool J Filling Station","opening_hours":"Mo-Su 09:00-21:00","phone":"0776006488"}}
+{"i":"n5034386243","la":6.996798,"lo":-9.467976,"cc":"LR","t":{"addr:city":"Gbarnga","description":"Gas Station","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5034386320","la":7.000778,"lo":-9.474193,"cc":"LR","t":{"addr:city":"Gbarnga"}}
+{"i":"n5034406042","la":6.979025,"lo":-9.459342,"cc":"LR","t":{"addr:city":"Gbarnga","description":"Fuel Station","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886626417"}}
+{"i":"n5034472538","la":7.002325,"lo":-9.564906,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","name":"CARI Fuel Station"}}
+{"i":"n5034475269","la":7.034708,"lo":-9.552114,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes"}}
+{"i":"n5034475286","la":7.028586,"lo":-9.553717,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","name":"Phebe Fueling Station"}}
+{"i":"n5034528836","la":7.113373,"lo":-9.459127,"cc":"LR","t":{"addr:city":"Gbarnga","description":"Selling gasoline and Fuel","man_made":"yes"}}
+{"i":"n5034531457","la":6.991928,"lo":-9.456844,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886499876"}}
+{"i":"n5034532069","la":6.983201,"lo":-9.460863,"cc":"LR","t":{"addr:city":"Gbarnga","name":"Make It Simple Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5034680447","la":7.236012,"lo":-8.989163,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Glenyiluu Community Road","man_made":"yes","opening_hours":"24/7","operator":"Maton Wehyee","phone":"0886477810"}}
+{"i":"n5034741517","la":7.231779,"lo":-8.99026,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Palala - Ganta","name":"S. P. Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5034897151","la":7.23189,"lo":-8.986419,"cc":"LR","t":{"addr:city":"Ganta","name":"Gas Warehouse","operator":"Darius Johnson","phone":"0770134710"}}
+{"i":"n5034897327","la":7.229852,"lo":-8.984766,"cc":"LR","t":{"addr:city":"Ganta","name":"Blessed Child Filling Station","opening_hours":"24/7"}}
+{"i":"n5035679829","la":6.987046,"lo":-9.480944,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Fr 09:00-17:00"}}
+{"i":"n5035704276","la":7.000409,"lo":-9.474411,"cc":"LR","t":{"addr:city":"Gbarnga","opening_hours":"Mo-Sa 08:00-18:00","operator":"Donar Forma Filling Station","phone":"0888433992"}}
+{"i":"n5035704854","la":6.993216,"lo":-9.47241,"cc":"LR","t":{"addr:city":"Gbarnga"}}
+{"i":"n5035800220","la":6.974843,"lo":-9.456971,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Fr 09:00-17:00"}}
+{"i":"n5035800325","la":6.975863,"lo":-9.457328,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Fr 09:00-17:00"}}
+{"i":"n5035800332","la":6.988917,"lo":-9.47403,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes"}}
+{"i":"n5035942763","la":7.012268,"lo":-9.463513,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Jugbemu","name":"Jugbemu Wain Station","opening_hours":"24/7","operator":"Rachael Tokpah","phone":"0881382246"}}
+{"i":"n5036705373","la":6.982081,"lo":-9.475921,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Gbarbea Street","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5037013659","la":6.992563,"lo":-9.45713,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Ganta high way","opening_hours":"Mo-Sa 08:00-18:00","phone":"0880288951"}}
+{"i":"n5037080888","la":7.004169,"lo":-9.477639,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Gbarnga Monrovia road","name":"I.B. Enterprise Filling station","opening_hours":"Mo-Sa 08:00-18:00","operator":"Issac Brown","phone":"0886691376"}}
+{"i":"n5037243612","la":7.009466,"lo":-9.351174,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Palala - Ganta"}}
+{"i":"n5037243841","la":7.009142,"lo":-9.350303,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Su 09:00-21:00","operator":"Prince Suah","phone":"0886445280"}}
+{"i":"n5037494529","la":6.085182,"lo":-8.131951,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Naio Road","man_made":"yes","name":"No Food For Lazyman","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5037823367","la":7.229132,"lo":-8.984477,"cc":"LR","t":{"addr:city":"Ganta","name":"Puff Filling Station","opening_hours":"Mo-Sa 08:00-18:00","phone":"0888804668"}}
+{"i":"n5038013262","la":7.007246,"lo":-9.46691,"cc":"LR","t":{"addr:city":"Gbarnga","name":"Gas Booth","opening_hours":"24/7","operator":"Johnson Bono"}}
+{"i":"n5038066347","la":6.949736,"lo":-9.446248,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","name":"Fueling station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5038102763","la":6.921817,"lo":-9.425916,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes"}}
+{"i":"n5039182007","la":6.990808,"lo":-9.577806,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Gbranga Monrovia Highway","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5039439750","la":7.22288,"lo":-8.979275,"cc":"LR","t":{"addr:city":"Ganta","name":"Ma-Queen Adm Inc.","opening_hours":"Mo-Sa 08:00-18:00","operator":"Ma-Queen Adm Inc.","phone":"0886428152"}}
+{"i":"n5039439759","la":7.222096,"lo":-8.978513,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","name":"Wuo M. Dolo's Filling Station","opening_hours":"24/7","operator":"Wuo M. Dolo"}}
+{"i":"n5039874571","la":7.209732,"lo":-9.01299,"cc":"LR","t":{"addr:city":"Ganta","opening_hours":"Mo-Sa 08:00-18:00","operator":"J. Boy Gas station"}}
+{"i":"n5039934626","la":7.245005,"lo":-8.982459,"cc":"LR","t":{"addr:city":"Ganta","name":"Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5041949354","la":6.995079,"lo":-9.469321,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","name":"God's Might Blessing Gas Station","phone":"0886458896"}}
+{"i":"n5041949358","la":6.995022,"lo":-9.469236,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes"}}
+{"i":"n5041949362","la":6.99765,"lo":-9.472325,"cc":"LR","t":{"addr:city":"Gbarnga","brand":"Total","name":"Total","operator":"Total"}}
+{"i":"n5041949534","la":6.995569,"lo":-9.469368,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5052336959","la":7.007489,"lo":-9.466814,"cc":"LR","t":{"addr:city":"Gbarnga","name":"China Union","opening_hours":"Mo-Sa 08:00-18:00","operator":"China Union"}}
+{"i":"n5052336961","la":7.010925,"lo":-9.463051,"cc":"LR","t":{"addr:city":"Gbarnga","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5052336970","la":7.009941,"lo":-9.465054,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"24/7","operator":"Emmanuel kpoto","phone":"0886809374"}}
+{"i":"n5052337026","la":7.00753,"lo":-9.466792,"cc":"LR","t":{"addr:city":"Gbarnga","name":"Jeff Fueling Station","operator":"Jeff yarmor","phone":"07770797011"}}
+{"i":"n5052337042","la":7.006339,"lo":-9.461686,"cc":"LR","t":{"addr:city":"Gbarnga","name":"Good Power Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5054040054","la":6.994456,"lo":-9.46903,"cc":"LR","t":{"addr:city":"Gbarnga","description":"filling station","man_made":"yes","name":"Liberty Filling Station"}}
+{"i":"n5054040083","la":6.994383,"lo":-9.464531,"cc":"LR","t":{"addr:street":"Gbarnga","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5054041625","la":6.988871,"lo":-9.466177,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Kpkoya Road","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5054041651","la":6.990991,"lo":-9.469537,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Kokoyah Road","phone":"0888281538"}}
+{"i":"n5054041688","la":6.993712,"lo":-9.462925,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"One+One Junction","man_made":"yes","name":"Ire Gate Feeling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5055007430","la":6.995368,"lo":-9.448494,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","name":"Gas Station","phone":"0886353106"}}
+{"i":"n5055007495","la":6.99268,"lo":-9.454446,"cc":"LR","t":{"addr:city":"Gbarnga","description":"Fuel Station","name":"Emergency Gas Station","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su 08:00-15:00","operator":"Emergency Gas Station","phone":"0886438383"}}
+{"i":"n5056605981","la":6.997149,"lo":-9.441167,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"ganta highway","name":"Mulbah Filling Station","opening_hours":"24/7","operator":"J Onnis Mulbah","phone":"0886910004"}}
+{"i":"n5056606152","la":6.996093,"lo":-9.445913,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","name":"Fuel Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5056789618","la":6.995866,"lo":-9.449208,"cc":"LR","t":{"addr:city":"Gbarnga","name":"One + One Filling Station","opening_hours":"Mo-Su 09:00-21:00;Mo-Sa 08:00-18:00"}}
+{"i":"n5056985044","la":7.048085,"lo":-9.557619,"cc":"LR","t":{"addr:city":"Gbarnga","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5065190671","la":6.995175,"lo":-9.470821,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Broad Street","name":"Old Ganta Parking Fueling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5065190935","la":6.990623,"lo":-9.473648,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Progressive Street","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5067507097","la":6.991025,"lo":-9.470073,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Kokoyah Road","name":"Senior Moye Filling Station","operator":"Prince Moye"}}
+{"i":"n5067508517","la":6.991758,"lo":-9.470853,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Kokoyah Road","description":"Gas Station","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886691376"}}
+{"i":"n5069073328","la":7.009728,"lo":-9.478905,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"lofa road","description":"Filling Station","man_made":"yes","name":"Koukalli Filling Station","opening_hours":"24/7"}}
+{"i":"n5069073340","la":7.008612,"lo":-9.479105,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Lofa Road","man_made":"yes","name":"IB Filling Station","opening_hours":"Mo-Fr 08:00-18:00","phone":"0886613617"}}
+{"i":"n5071611690","la":7.014091,"lo":-9.486772,"cc":"LR","t":{"addr:city":"Gbarnga","description":"fuel pump gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n5071611728","la":7.01419,"lo":-9.48688,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Gnarnga-Phebee Road","description":"Gas Station","man_made":"yes","name":"Don-Kan Gbarnga","operator":"Sheick Sherif","phone":"08864.4842"}}
+{"i":"n5071611815","la":7.015943,"lo":-9.488753,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Gbarnga feebe high way","man_made":"yes","name":"Lawson S. Paltor G Business Center","opening_hours":"Mo-Su 09:00-21:00","operator":"Lawson","phone":"0880114576"}}
+{"i":"n5084329431","la":6.065547,"lo":-8.13411,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Doe Street","opening_hours":"Mo-Sa 08:00-18:00","operator":"Teta Garley","phone":"0886727425/0777656700"}}
+{"i":"n5093175038","la":7.227978,"lo":-8.977431,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Hope Village Road","name":"Young H R Filling Station","opening_hours":"24/7","operator":"Franklin saye Dweh","phone":"0886461522"}}
+{"i":"n5106248176","la":7.011806,"lo":-9.484741,"cc":"LR","t":{"addr:city":"Gbarnga","addr:street":"Garnga Monrovia Hightway"}}
+{"i":"n5319846822","la":6.293893,"lo":-10.785519,"cc":"LR","t":{"name":"SP"}}
+{"i":"n5319849321","la":6.293323,"lo":-10.782751,"cc":"LR","t":{"compressed_air":"yes"}}
+{"i":"n5322393323","la":6.305218,"lo":-10.796208,"cc":"LR","t":{"brand":"Total","name":"Total"}}
+{"i":"n5322423021","la":6.29423,"lo":-10.788699,"cc":"LR","t":{"brand":"Conex","name":"Conex"}}
+{"i":"n5696727207","la":6.321958,"lo":-10.809203,"cc":"LR","t":{"addr:street":"United Nations Drive","brand":"Total","name":"CONNEX"}}
+{"i":"n6790901628","la":7.232685,"lo":-8.988338,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Palala - Ganta","man_made":"yes","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n6790918067","la":7.23257,"lo":-8.989416,"cc":"LR","t":{"addr:city":"Ganta","name":"Joy Service Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n6790918080","la":7.233052,"lo":-8.989511,"cc":"LR","t":{"addr:city":"Ganta","opening_hours":"Mo-Sa 08:00-18:00","phone":"0886406491"}}
+{"i":"n6790918117","la":7.232812,"lo":-8.988596,"cc":"LR","t":{"addr:city":"Ganta","man_made":"yes","name":"Fuel Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n6791033124","la":7.22816,"lo":-8.983742,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta-Tapita Road","name":"Aminata Gas Station","opening_hours":"Mo-Su 09:00-21:00","operator":"Charles F. Sele","phone":"0886529283"}}
+{"i":"n6791033446","la":7.227821,"lo":-8.983605,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta-Tapita Road","name":"Morning Star Filling Station","opening_hours":"Mo-Su 09:00-21:00","phone":"0886427262"}}
+{"i":"n6791033469","la":7.226962,"lo":-8.983423,"cc":"LR","t":{"addr:city":"Ganta","building:material":"brick","name":"Lord Brother Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n6791033487","la":7.226556,"lo":-8.983319,"cc":"LR","t":{"addr:city":"Ganta","name":"In God We Trust Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n6791033509","la":7.227262,"lo":-8.983465,"cc":"LR","t":{"addr:city":"Ganta","name":"Filling Station","opening_hours":"Mo-Su 09:00-21:00"}}
+{"i":"n6792411543","la":7.226309,"lo":-8.986811,"cc":"LR","t":{"addr:city":"Ganta","name":"Edwin The Boss Filling Station","phone":"0880331326"}}
+{"i":"n6850986245","la":5.014018,"lo":-9.039136,"cc":"LR","t":{"name":"Total Gas Station"}}
+{"i":"n6949733770","la":6.687502,"lo":-10.875649,"cc":"LR","t":{}}
+{"i":"n6981717150","la":6.437009,"lo":-10.796224,"cc":"LR","t":{"brand":"Total","name":"Total"}}
+{"i":"n7205801654","la":6.366151,"lo":-10.78763,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","comment":"Gas Station","name":"V. Sherruef Gas Station","opening_hours":"Mo-Su 09:00-21:00","operator":"Vamuyan Sherrief"}}
+{"i":"n7205801664","la":6.366689,"lo":-10.787793,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","comment":"lubricants","name":"M. Konneh Lubricant Reseller","opening_hours":"Mo-Sa 08:00-18:00","operator":"Maseeta Konneh"}}
+{"i":"n7205801691","la":6.368384,"lo":-10.78614,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","building:condition":"good","comment":"fueling station","name":"Mumumoka Service","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su 08:00-15:00"}}
+{"i":"n7205801875","la":6.371844,"lo":-10.787846,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","name":"Sackie Filling Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n7205802010","la":6.376082,"lo":-10.78506,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"Duala","name":"Rhobet Business Center","opening_hours":"24/7"}}
+{"i":"n7205802034","la":6.376134,"lo":-10.785073,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","compressed_air":"no","opening_hours":"24/7"}}
+{"i":"n7205802085","la":6.374839,"lo":-10.786163,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n7205802115","la":6.376048,"lo":-10.785161,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","comment":"mini gasoline supply station","opening_hours":"24/7"}}
+{"i":"n7205802204","la":6.374791,"lo":-10.786348,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","comment":"a mini gas supply station","opening_hours":"Mo-Sa 08:00-18:00","operator":"Musa"}}
+{"i":"n7212534433","la":6.37747,"lo":-10.784404,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","compressed_air":"yes","name":"Sky one Gas Station","opening_hours":"24/7","operator":"Mohammed"}}
+{"i":"n7212534503","la":6.376569,"lo":-10.786126,"cc":"LR","t":{"addr:city":"Monrovia","addr:community":"Duala","addr:street":"UN Drive","comment":"Mini Gasoline supply station","opening_hours":"Mo-Sa 08:00-18:00","operator":"Fallah"}}
+{"i":"n8860978323","la":6.355362,"lo":-10.731817,"cc":"LR","t":{"name":"NP Gas station"}}
+{"i":"n9248914279","la":5.896636,"lo":-10.022407,"cc":"LR","t":{"name":"NP"}}
+{"i":"n9248914280","la":5.895815,"lo":-10.020097,"cc":"LR","t":{}}
+{"i":"n9248914281","la":5.895555,"lo":-10.016931,"cc":"LR","t":{}}
+{"i":"n9248914339","la":5.879222,"lo":-10.044335,"cc":"LR","t":{"name":"JC Filling Station"}}
+{"i":"n11232470365","la":7.02062,"lo":-9.494035,"cc":"LR","t":{"brand":"ELF","name":"Station ELF","self_service":"no"}}
+{"i":"n11232492970","la":6.225998,"lo":-10.627461,"cc":"LR","t":{"self_service":"no"}}
+{"i":"n11232500267","la":6.271715,"lo":-10.342753,"cc":"LR","t":{"brand":"Total","name":"Station Total","self_service":"no"}}
+{"i":"n11232500361","la":6.208274,"lo":-10.552164,"cc":"LR","t":{"self_service":"no"}}
+{"i":"n11232501548","la":6.338217,"lo":-10.773089,"cc":"LR","t":{"self_service":"no"}}
+{"i":"n11232504231","la":6.298931,"lo":-10.702925,"cc":"LR","t":{"self_service":"no"}}
+{"i":"n11530321536","la":6.309717,"lo":-10.669913,"cc":"LR","t":{}}
+{"i":"n11534715725","la":6.264686,"lo":-10.712726,"cc":"LR","t":{"name":"Conex SKF Junction"}}
+{"i":"n11534769008","la":6.309192,"lo":-10.805372,"cc":"LR","t":{"name":"NP"}}
+{"i":"w143040552","la":6.306558,"lo":-10.800747,"cc":"LR","t":{"brand":"Total","building":"yes","name":"Total"}}
+{"i":"w297001132","la":6.256018,"lo":-10.7045,"cc":"LR","t":{"building":"yes","self_service":"no"}}
+{"i":"w297518756","la":6.248865,"lo":-10.370895,"cc":"LR","t":{"addr:street":"Robert's Field highway","brand":"Conex","building":"yes","name":"Station Conex","self_service":"no"}}
+{"i":"w298578459","la":6.250073,"lo":-10.371754,"cc":"LR","t":{"building":"yes","self_service":"no"}}
+{"i":"w300948560","la":7.232922,"lo":-8.987154,"cc":"LR","t":{"addr:city":"Ganta","addr:state":"Nimba","addr:street":"Ganta-Palala","brand":"Total","building":"roof","building:levels":"1","building:material":"cement_block","name":"Total Filing Station","opening_hours":"Mo-Sa 08:00-18:00","operator":"Total Petroleum Company","phone":"0770879086;0770425542"}}
+{"i":"w302836142","la":7.225028,"lo":-9.003173,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta Main Street","building":"roof","building:levels":"1","building:material":"metal","name":"SP Gas Station","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"w303500901","la":6.303503,"lo":-10.70997,"cc":"LR","t":{"building":"yes","self_service":"no"}}
+{"i":"w303974378","la":6.23861,"lo":-10.683369,"cc":"LR","t":{"building":"roof","self_service":"no"}}
+{"i":"w314799305","la":6.072414,"lo":-8.133945,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Towah Street","building":"commercial","building:levels":"1","building:material":"wood","description":"not operational"}}
+{"i":"w437948223","la":6.967609,"lo":-11.312944,"cc":"LR","t":{"building":"yes","fuel:diesel":"yes"}}
+{"i":"w464380178","la":8.421607,"lo":-9.75279,"cc":"LR","t":{"brand":"Total","building":"yes","name":"Total Gas"}}
+{"i":"w485098272","la":7.233883,"lo":-8.981109,"cc":"LR","t":{"addr:city":"Ganta","addr:street":"Ganta Main Street","building":"roof","building:levels":"1","building:material":"metal","opening_hours":"Mo-Sa 09:00-18:00"}}
+{"i":"w491959340","la":6.067934,"lo":-8.135327,"cc":"LR","t":{"addr:city":"Zwedru","building":"commercial","building:levels":"1","building:material":"concrete"}}
+{"i":"w508832663","la":6.068648,"lo":-8.136249,"cc":"LR","t":{"addr:city":"Zwedru","addr:street":"Towah Street","landuse":"construction","name":"SP Gas Station"}}
+{"i":"w715202403","la":6.351786,"lo":-10.732438,"cc":"LR","t":{"building":"yes","fuel:GTL_diesel":"no","fuel:diesel":"no"}}
+{"i":"w764148010","la":5.891201,"lo":-10.033739,"cc":"LR","t":{"brand":"Total","name":"TOTAL"}}
+{"i":"w1023941063","la":6.276667,"lo":-10.756168,"cc":"LR","t":{"compressed_air":"yes","name":"NP gas station"}}
+{"i":"n1150669025","la":11.10761,"lo":42.35519,"cc":"DJ","t":{"name":"Container Fuel","wheelchair":"no"}}
+{"i":"n5313410596","la":11.560154,"lo":43.09883,"cc":"DJ","t":{}}
+{"i":"n5313885986","la":11.601271,"lo":43.146983,"cc":"DJ","t":{}}
+{"i":"n5323768587","la":11.608556,"lo":43.146187,"cc":"DJ","t":{"addr:city":"Djibouti","addr:city:ar":"جيبوتي","addr:city:fr":"Djibouti","compressed_air":"no","name":"NOC"}}
+{"i":"n5335173419","la":11.571235,"lo":43.151806,"cc":"DJ","t":{"fuel:diesel":"yes","fuel:super_petrol":"yes","name":"NOC","operator":"NOC"}}
+{"i":"n5719405432","la":11.788876,"lo":42.877791,"cc":"DJ","t":{"addr:city":"تاجورة","brand":"E.Leclerc","fuel:diesel":"yes","name":"Station-service روبي"}}
+{"i":"n6533749747","la":11.57224,"lo":43.134114,"cc":"DJ","t":{}}
+{"i":"n6533749752","la":11.575867,"lo":43.136059,"cc":"DJ","t":{}}
+{"i":"n9176894952","la":11.56005,"lo":43.135888,"cc":"DJ","t":{}}
+{"i":"n12609337254","la":11.107408,"lo":42.350482,"cc":"DJ","t":{"fuel:diesel":"yes","fuel:octane_95":"yes"}}
+{"i":"w359826683","la":11.596944,"lo":43.148199,"cc":"DJ","t":{"addr:city":"جيبوتي","building":"yes"}}
+{"i":"w375569081","la":11.555434,"lo":43.123943,"cc":"DJ","t":{"addr:city":"جيبوتي","addr:street":"طريق وطني ١","building":"roof","name":"NOC Balbala اللجنة الأولمبية الوطنية بالبالا"}}
+{"i":"w550448352","la":11.559743,"lo":43.152271,"cc":"DJ","t":{"brand":"Rubis","building":"roof","name":"Rubis - Quartier Aviation","operator":"Rubis Energie","wall":"no"}}
+{"i":"w552910267","la":11.596557,"lo":43.147942,"cc":"DJ","t":{"brand":"Rubis","fuel:diesel":"yes","fuel:octane_95":"yes","name":"Rubis روبي","operator":"Rubis Énergie"}}
+{"i":"w656769943","la":11.557493,"lo":43.068992,"cc":"DJ","t":{"brand":"Rubis","building":"roof","layer":"1","name":"Rubis"}}
+{"i":"w656769944","la":11.557706,"lo":43.069029,"cc":"DJ","t":{"brand":"Rubis","name":"Rubis"}}
+{"i":"w695807643","la":11.572234,"lo":43.134135,"cc":"DJ","t":{}}
+{"i":"w696784788","la":11.598822,"lo":43.149392,"cc":"DJ","t":{"brand":"Rubis","name":"Rubis روبي","operator":"Rubis Énergie"}}
+{"i":"w757463574","la":11.717396,"lo":41.836502,"cc":"DJ","t":{"addr:city":"غالافي","addr:city:fr":"Galafi","brand":"Total","name":"Station-Service Total Galafi المحطة الوقود توتال غالافي","opening_hours":"07:00-21:00"}}
+{"i":"n330335224","la":-5.261154,"lo":14.859014,"cc":"CD","t":{"name":"Station COBIL"}}
+{"i":"n330335227","la":-5.262335,"lo":14.857897,"cc":"CD","t":{}}
+{"i":"n435556791","la":-4.481172,"lo":15.221119,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n435862076","la":-4.352783,"lo":15.2503,"cc":"CD","t":{"compressed_air":"yes","name":"Engen"}}
+{"i":"n439734821","la":-4.379859,"lo":15.259202,"cc":"CD","t":{"addr:city":"Kinshasa","addr:country":"CD","addr:street":"Route Matadi","compressed_air":"yes","fuel:1_50":"no","fuel:diesel":"yes","name":"Station Total","operator":"Elf","payment:coins":"yes","payment:mastercard":"yes","payment:notes":"yes","payment:visa":"yes","shop":"yes"}}
+{"i":"n439734825","la":-4.372473,"lo":15.25437,"cc":"CD","t":{"compressed_air":"yes","name":"Meteo","operator":"Engen"}}
+{"i":"n439734837","la":-4.333637,"lo":15.258373,"cc":"CD","t":{"brand":"TotalEnergies","name":"TotalEnergies","operator":"Total"}}
+{"i":"n439734844","la":-4.325389,"lo":15.268826,"cc":"CD","t":{"operator":"Engen"}}
+{"i":"n439734847","la":-4.320503,"lo":15.274273,"cc":"CD","t":{"operator":"Engen"}}
+{"i":"n439734851","la":-4.305802,"lo":15.294338,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue de la Justice","brand":"Fina"}}
+{"i":"n439734854","la":-4.302832,"lo":15.305093,"cc":"CD","t":{"operator":"Engen"}}
+{"i":"n440012260","la":-4.401197,"lo":15.403751,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n440012914","la":-4.360749,"lo":15.339703,"cc":"CD","t":{"name":"Sonap"}}
+{"i":"n440013892","la":-4.328242,"lo":15.296608,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue de la Libération","compressed_air":"yes","name":"Elf"}}
+{"i":"n440013896","la":-4.3362,"lo":15.326316,"cc":"CD","t":{"brand":"Sonahydroc","name":"Station Sonahydroc","operator":"Sonahydroc"}}
+{"i":"n440014359","la":-4.310154,"lo":15.328776,"cc":"CD","t":{"name":"Fina"}}
+{"i":"n440014364","la":-4.306693,"lo":15.323807,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"n440111699","la":-4.305509,"lo":15.314111,"cc":"CD","t":{}}
+{"i":"n440115092","la":-4.304815,"lo":15.311271,"cc":"CD","t":{}}
+{"i":"n440134933","la":-4.311798,"lo":15.288923,"cc":"CD","t":{"brand":"Total","name":"Total"}}
+{"i":"n440136381","la":-4.333261,"lo":15.258458,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"n440142391","la":-4.307912,"lo":15.307716,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"n440142392","la":-4.305712,"lo":15.308824,"cc":"CD","t":{"brand":"Engen","name":"Engen"}}
+{"i":"n440144475","la":-4.318637,"lo":15.29313,"cc":"CD","t":{"brand":"Engen","fuel:GTL_diesel":"yes","fuel:diesel":"yes","name":"Engen","operator":"ENGEN RDC"}}
+{"i":"n440145105","la":-4.347842,"lo":15.292321,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"n440145106","la":-4.348114,"lo":15.291345,"cc":"CD","t":{"brand":"Total","name":"Station Total","operator":"Total","shop":"yes","wheelchair":"yes"}}
+{"i":"n440145107","la":-4.348417,"lo":15.291894,"cc":"CD","t":{"brand":"Mobil","fuel:biodiesel":"no","name":"Station Cobil","operator":"Cobil","shop":"yes","wheelchair":"yes"}}
+{"i":"n440146449","la":-4.346341,"lo":15.264104,"cc":"CD","t":{"brand":"Total","name":"Total"}}
+{"i":"n440146450","la":-4.3462,"lo":15.263612,"cc":"CD","t":{"name":"ML-Station"}}
+{"i":"n440171118","la":-4.348975,"lo":15.239177,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"n440690401","la":-4.346915,"lo":15.263148,"cc":"CD","t":{"operator":"Engen"}}
+{"i":"n479996444","la":-4.320025,"lo":15.30499,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue des Huileries","name":"Cobil"}}
+{"i":"n616509873","la":-4.405733,"lo":15.256421,"cc":"CD","t":{"brand":"Cobil","compressed_air":"yes","name":"Station UPN","opening_hours":"Mo-Su,PH 09:00+","operator":"Cobil"}}
+{"i":"n617530315","la":-4.404461,"lo":15.412053,"cc":"CD","t":{}}
+{"i":"n655932310","la":2.798874,"lo":24.729916,"cc":"CD","t":{"addr:street":"en face de la gare","brand":"Shell","name":"Shell","operator":"Shell"}}
+{"i":"n790726761","la":-4.379413,"lo":15.335671,"cc":"CD","t":{"operator":"Total"}}
+{"i":"n1013079468","la":-4.440337,"lo":15.256754,"cc":"CD","t":{"brand":"Engen","compressed_air":"yes","name":"Engen","opening_hours":"Mo-Sa 08:00-18:00"}}
+{"i":"n2144257231","la":-4.35124,"lo":15.300953,"cc":"CD","t":{"brand":"CoHydro","fuel:biodiesel":"no","fuel:diesel":"yes","fuel:octane_80":"no","shop":"yes"}}
+{"i":"n2149384519","la":-5.137008,"lo":15.059566,"cc":"CD","t":{}}
+{"i":"n2235123719","la":-4.349313,"lo":15.325136,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue de l'Université","addr:subdistrict":"Kalamu","brand":"Mobil","compressed_air":"no","fuel:adblue":"yes","fuel:diesel":"yes","name":"Station Engen","operator":"Engen","wheelchair":"yes"}}
+{"i":"n2235126179","la":-4.344517,"lo":15.325233,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue de l’Université","brand":"Cobil","compressed_air":"no","fuel:Essence":"yes","fuel:Gasoil":"yes","name":"Cobil F/S Cardinal","opening_hours":"Mo-Su,PH 09:00+","operator":"Cobil","self_service":"no"}}
+{"i":"n2473414556","la":0.054068,"lo":18.255092,"cc":"CD","t":{"brand":"ENGEN","name":"Engen"}}
+{"i":"n2533328480","la":-4.408484,"lo":15.256583,"cc":"CD","t":{"brand":"Engen","compressed_air":"yes","fuel:diesel":"yes","name":"Engen","opening_hours":"Mo-Su,PH 06:00-21:00+","operator":"Engen"}}
+{"i":"n2737524520","la":-11.669839,"lo":27.482331,"cc":"CD","t":{"compressed_air":"no","name":"Station MFS","opening_hours":"24/7"}}
+{"i":"n3681573737","la":-4.366944,"lo":15.341836,"cc":"CD","t":{"addr:city":"kinshasa","addr:locality":"limete","addr:street":"Petit Boulevard Residentiel","addr:suburb":"residentiel","name":"Total"}}
+{"i":"n3740388709","la":-11.696073,"lo":27.444732,"cc":"CD","t":{"brand":"La Boeme","name":"Station La Boeme"}}
+{"i":"n3816988472","la":-5.830226,"lo":13.462493,"cc":"CD","t":{"addr:city":"MATADI","fuel:diesel":"yes","fuel:octane_80":"yes","name":"Engen"}}
+{"i":"n3816988473","la":-5.830795,"lo":13.46271,"cc":"CD","t":{"addr:city":"MATADI","name":"Engen"}}
+{"i":"n3857588904","la":-11.676084,"lo":27.528857,"cc":"CD","t":{}}
+{"i":"n3883110453","la":-4.339928,"lo":15.329643,"cc":"CD","t":{"brand":"Engen","name":"Engen"}}
+{"i":"n3883350468","la":-11.657429,"lo":27.512581,"cc":"CD","t":{}}
+{"i":"n3883351081","la":-11.656174,"lo":27.518467,"cc":"CD","t":{}}
+{"i":"n3906155748","la":-11.657064,"lo":27.474643,"cc":"CD","t":{}}
+{"i":"n3959801357","la":-11.650878,"lo":27.468869,"cc":"CD","t":{"brand":"L","name":"LABOHEME"}}
+{"i":"n3994593039","la":-6.106714,"lo":23.59607,"cc":"CD","t":{"name":"Cohydro","operator":"La Congolaise des Hydrocarbures"}}
+{"i":"n4089545889","la":-11.642803,"lo":27.483569,"cc":"CD","t":{"name":"Petro Sil"}}
+{"i":"n4089558108","la":-11.659569,"lo":27.47549,"cc":"CD","t":{"name":"Formula 1"}}
+{"i":"n4092470138","la":-4.359663,"lo":15.307822,"cc":"CD","t":{"name":"MJ OIL"}}
+{"i":"n4096429658","la":-4.347286,"lo":15.311883,"cc":"CD","t":{"name":"Engen Bongolo"}}
+{"i":"n4096434799","la":-4.332336,"lo":15.315001,"cc":"CD","t":{"compressed_air":"no","name":"KM Oil"}}
+{"i":"n4130356489","la":-6.118633,"lo":23.590023,"cc":"CD","t":{"name":"F/S Diamant"}}
+{"i":"n4273038992","la":-11.667927,"lo":27.480402,"cc":"CD","t":{"compressed_air":"no","name":"MULYKAP"}}
+{"i":"n4378071291","la":-4.466675,"lo":15.235886,"cc":"CD","t":{"addr:street":"Route de Matadi","brand":"E.Leclerc","name":"Station Service Mazarine"}}
+{"i":"n4439962090","la":-1.644998,"lo":29.183778,"cc":"CD","t":{"addr:street":"Avenue du lac","name":"Station Modee","opening_hours":"Mo-Su 08:00-18:00"}}
+{"i":"n4472367894","la":-11.665916,"lo":27.419884,"cc":"CD","t":{"addr:street":"Boulevard Katumbi","name":"Station La Boème"}}
+{"i":"n4540238407","la":-11.641413,"lo":27.485569,"cc":"CD","t":{"compressed_air":"no","name":"ENGEN"}}
+{"i":"n4540238415","la":-11.641252,"lo":27.485045,"cc":"CD","t":{"compressed_air":"no","name":"ENGEN"}}
+{"i":"n4543118811","la":-11.628363,"lo":27.493277,"cc":"CD","t":{"brand":"PETROLEUM","fuel:HGV_diesel":"yes","fuel:octane_100":"yes","name":"Tawakal"}}
+{"i":"n4587841792","la":-11.638942,"lo":27.414823,"cc":"CD","t":{"addr:street":"Avenue Haute Tension","brand":"Total","compressed_air":"no","name":"Jenny 2","not:brand:wikidata":"Q154037"}}
+{"i":"n4587854592","la":-11.644666,"lo":27.43281,"cc":"CD","t":{"addr:street":"Avenue Munua","compressed_air":"no","name":"GPM Station service"}}
+{"i":"n4587883689","la":-11.646221,"lo":27.442352,"cc":"CD","t":{"addr:street":"Avenue Rubi","compressed_air":"no","name":"MERU"}}
+{"i":"n4650135991","la":-4.376418,"lo":15.370489,"cc":"CD","t":{}}
+{"i":"n4703377998","la":-4.313996,"lo":15.303075,"cc":"CD","t":{"brand":"Formula","shop":"yes"}}
+{"i":"n4703682019","la":-2.948308,"lo":25.926404,"cc":"CD","t":{"brand":"Total","name":"Station COHYDRO"}}
+{"i":"n4715908274","la":-3.317143,"lo":17.380924,"cc":"CD","t":{"brand":"Engen","fuel:HGV_diesel":"yes","fuel:diesel":"yes","name":"Engen"}}
+{"i":"n4793446056","la":-4.390332,"lo":15.370312,"cc":"CD","t":{"name":"Station ML"}}
+{"i":"n4795680545","la":-4.426921,"lo":15.36382,"cc":"CD","t":{"name":"Moisson Congo"}}
+{"i":"n4801959261","la":-4.40167,"lo":15.403294,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n4909413227","la":-4.410313,"lo":15.289079,"cc":"CD","t":{"brand":"Engen","compressed_air":"yes","fuel:diesel":"no","fuel:octane_98":"no","name":"Engen","opening_hours":"Mo-Su 06:30-22:00","operator":"Engen"}}
+{"i":"n4952940355","la":-11.672737,"lo":27.482504,"cc":"CD","t":{}}
+{"i":"n4977328878","la":-6.126152,"lo":23.580257,"cc":"CD","t":{"name":"Maison Fils La Gloire"}}
+{"i":"n5025255321","la":-11.656266,"lo":27.457577,"cc":"CD","t":{"compressed_air":"no","name":"ENGEN"}}
+{"i":"n5073043123","la":-5.894312,"lo":22.404338,"cc":"CD","t":{"name":"Engen Lulua"}}
+{"i":"n5073062621","la":-5.89708,"lo":22.438019,"cc":"CD","t":{"addr:street":"Avenue Lulua","name":"Filling station Biduaya Muamba"}}
+{"i":"n5073062721","la":-5.894878,"lo":22.395208,"cc":"CD","t":{"addr:street":"Avenue Lulua","name":"Oil med"}}
+{"i":"n5077848345","la":-4.43079,"lo":15.279725,"cc":"CD","t":{"addr:city":"kinshasa","addr:street":"Avenue de la Foire","compressed_air":"yes","name":"KM Oil","operator":"KM Oil"}}
+{"i":"n5109221814","la":-4.342988,"lo":15.277835,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue Kasa-Vubu","brand":"Cobil","name":"Cobil Bloc/Bisengo"}}
+{"i":"n5109221815","la":-4.341707,"lo":15.281731,"cc":"CD","t":{"brand":"TotalEnergies","fuel:diesel":"no","name":"Station Total","operator":"Total"}}
+{"i":"n5109221816","la":-4.345264,"lo":15.286206,"cc":"CD","t":{}}
+{"i":"n5115868202","la":-4.289523,"lo":28.859062,"cc":"CD","t":{"is_in:village":"Tubanga 1"}}
+{"i":"n5179956536","la":-4.343353,"lo":15.2756,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue Kasa-Vubu","name":"MinJun"}}
+{"i":"n5203431522","la":-11.648366,"lo":27.44792,"cc":"CD","t":{"compressed_air":"no"}}
+{"i":"n5236108222","la":-1.663794,"lo":29.182149,"cc":"CD","t":{"name":"Station Moisson Congo"}}
+{"i":"n5241163522","la":-1.667327,"lo":29.209744,"cc":"CD","t":{"name":"Station NiYetu"}}
+{"i":"n5241592816","la":-4.416002,"lo":15.314092,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue de l'Université","brand":"Cobil","compressed_air":"yes","fuel:diesel":"yes","name":"Station Cobil","opening_hours":"Mo-Su 08:00-21:00","operator":"Cobil","shop":"yes","wheelchair":"yes"}}
+{"i":"n5241628103","la":-4.389855,"lo":15.314768,"cc":"CD","t":{"brand":"Cobil","compressed_air":"no","fuel:diesel":"yes","name":"Station COBIL","operator":"Cobil","shop":"yes","wheelchair":"yes"}}
+{"i":"n5266024622","la":-4.344587,"lo":15.324635,"cc":"CD","t":{"compressed_air":"no","name":"Station La Gradi","operator":"La Gradi","shop":"no","wheelchair":"yes"}}
+{"i":"n5266024627","la":-4.340583,"lo":15.314131,"cc":"CD","t":{"brand":"Mobil","compressed_air":"no","name":"Station Cobil","operator":"Cobil","wheelchair":"yes"}}
+{"i":"n5273550366","la":-4.441755,"lo":15.262496,"cc":"CD","t":{"brand":"Total","compressed_air":"yes","fuel:diesel":"yes","name":"STATION SERVICE TOTAL","opening_hours":"Mo-Su 06:00-22:00","operator":"TOTAL"}}
+{"i":"n5333428050","la":-10.564974,"lo":26.308835,"cc":"CD","t":{"compressed_air":"no","name":"LIP Fuel Docks","opening_hours":"Mo-Su,PH 07:30-17:30"}}
+{"i":"n5333436569","la":-10.566084,"lo":26.194286,"cc":"CD","t":{}}
+{"i":"n5499269093","la":-4.350514,"lo":15.324673,"cc":"CD","t":{"brand":"COBIL","compressed_air":"no","fuel:adblue":"yes","fuel:diesel":"yes","name":"Station Cobil","operator":"Cobil","shop":"yes","wheelchair":"yes"}}
+{"i":"n5499321328","la":-4.341009,"lo":15.299264,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue Saio","addr:subdistrict":"Kalamu","fuel:adblue":"yes","fuel:diesel":"yes","name":"Station Mjop Saio","operator":"Mjop","payment:cash":"yes","payment:notes":"yes","payment:visa":"yes","shop":"no","wheelchair":"yes"}}
+{"i":"n5655635281","la":-3.413852,"lo":29.133484,"cc":"CD","t":{}}
+{"i":"n5713316223","la":-4.336241,"lo":15.324255,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n5713371821","la":-4.390854,"lo":15.375173,"cc":"CD","t":{"brand":"TotalEnergies","name":"TotalEnergies"}}
+{"i":"n5744960422","la":-11.654557,"lo":27.451579,"cc":"CD","t":{}}
+{"i":"n5805906168","la":-5.916197,"lo":29.190046,"cc":"CD","t":{"brand":"SEP Congo"}}
+{"i":"n5805938044","la":-5.912275,"lo":29.195078,"cc":"CD","t":{}}
+{"i":"n5811621872","la":-1.682852,"lo":29.235322,"cc":"CD","t":{}}
+{"i":"n5811621876","la":-1.684362,"lo":29.235007,"cc":"CD","t":{"fuel:GTL_diesel":"yes","fuel:diesel":"yes","name":"Station de l'unité"}}
+{"i":"n6018279286","la":-4.415445,"lo":15.31403,"cc":"CD","t":{"compressed_air":"yes","name":"Station Intendance Universitaire","opening_hours":"Mo-Sa 08:20-17:00"}}
+{"i":"n6030026398","la":-4.321889,"lo":15.305984,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue des Huileries","compressed_air":"yes","name":"Ariana Service"}}
+{"i":"n6142811537","la":-4.350203,"lo":15.211705,"cc":"CD","t":{"name":"Cobil/Pompage"}}
+{"i":"n6142816867","la":-4.344003,"lo":15.219356,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n6228141685","la":-5.932013,"lo":12.367557,"cc":"CD","t":{"name":"SODEP","opening_hours":"24/7"}}
+{"i":"n6255374424","la":-3.323312,"lo":17.3791,"cc":"CD","t":{"fuel:diesel":"yes","name":"GLD Oil"}}
+{"i":"n6255374437","la":-3.326692,"lo":17.38109,"cc":"CD","t":{"brand":"Station SVD","fuel:diesel":"yes","name":"SVD"}}
+{"i":"n6341175863","la":-4.375186,"lo":15.283053,"cc":"CD","t":{"name":"ENGEN"}}
+{"i":"n6341177941","la":-4.368918,"lo":15.284916,"cc":"CD","t":{"compressed_air":"no","name":"KM Oil"}}
+{"i":"n6341177980","la":-4.368236,"lo":15.285427,"cc":"CD","t":{"name":"KML oil"}}
+{"i":"n6468635333","la":-1.681322,"lo":29.238199,"cc":"CD","t":{"name":"Ihusi des Jeunes"}}
+{"i":"n6480090585","la":-4.35699,"lo":15.239914,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"n6574947758","la":-4.441051,"lo":15.375971,"cc":"CD","t":{"addr:city":"kinshasa","addr:housenumber":"98","addr:street":"matota","building":"mixed","building:condition":"average","building:levels":"1","building:material":"brick","is_in:admin_level7":"kimbanseke","is_in:admin_level8":"pierre_fokon","name":"Station Kimbanseke"}}
+{"i":"n6581917730","la":-4.410181,"lo":15.316415,"cc":"CD","t":{"addr:city":"Kinshasa","addr:housenumber":"54","addr:street":"Université","building":"yes","building:condition":"good","building:material":"metal","building:min_level":"1","compressed_air":"yes","is_in:admin_level7":"Lemba","is_in:admin_level8":"Livulu","name":"Station Africain Oil"}}
+{"i":"n6814910586","la":0.521146,"lo":25.201146,"cc":"CD","t":{"name":"Bomoko Kisangani"}}
+{"i":"n6886864288","la":-4.332549,"lo":15.270017,"cc":"CD","t":{"brand":"ENGEN","compressed_air":"yes","name":"ENGEN"}}
+{"i":"n7020685706","la":0.512216,"lo":25.193898,"cc":"CD","t":{"brand":"Engen","name":"Engen"}}
+{"i":"n7024251380","la":0.516246,"lo":25.189891,"cc":"CD","t":{"name":"Station Baaraan Petroleum"}}
+{"i":"n7024251382","la":0.518107,"lo":25.18965,"cc":"CD","t":{"name":"Petro Maisha"}}
+{"i":"n7024309398","la":0.505768,"lo":25.205364,"cc":"CD","t":{"brand":"Elmi Petroleum Ltd"}}
+{"i":"n7027173344","la":0.52514,"lo":25.188815,"cc":"CD","t":{"brand":"Brimo Petrole"}}
+{"i":"n7044949578","la":0.517249,"lo":25.249406,"cc":"CD","t":{"name":"Libax"}}
+{"i":"n7044949580","la":0.518003,"lo":25.242458,"cc":"CD","t":{}}
+{"i":"n7044960788","la":0.507277,"lo":25.224896,"cc":"CD","t":{}}
+{"i":"n7044960795","la":0.512985,"lo":25.18898,"cc":"CD","t":{"name":"Petrocam"}}
+{"i":"n7054739885","la":0.492319,"lo":29.477346,"cc":"CD","t":{"name":"KP Petroleum"}}
+{"i":"n7057908986","la":0.493848,"lo":29.472363,"cc":"CD","t":{"name":"Vihum"}}
+{"i":"n7060475085","la":0.494245,"lo":29.472086,"cc":"CD","t":{"name":"Beni Oil"}}
+{"i":"n7063212685","la":2.139513,"lo":21.493393,"cc":"CD","t":{"name":"Forabola Lisala Upoto"}}
+{"i":"n7074470189","la":-5.259782,"lo":14.859309,"cc":"CD","t":{"fuel:diesel":"yes","fuel:essence":"yes","name":"Station Engen"}}
+{"i":"n7100293288","la":-5.82705,"lo":13.462246,"cc":"CD","t":{"addr:city":"Matadi","brand":"Cobil","name":"Cobil"}}
+{"i":"n7150091161","la":-1.649547,"lo":29.240453,"cc":"CD","t":{"name":"Thanks maman Olive"}}
+{"i":"n7432750603","la":-4.305282,"lo":15.292352,"cc":"CD","t":{"brand":"Sonahydroc","fuel:diesel":"yes","name":"Sonahydroc"}}
+{"i":"n7528065485","la":0.010832,"lo":18.219878,"cc":"CD","t":{"name":"Sep Mbandaka"}}
+{"i":"n7644459813","la":-5.408227,"lo":12.953199,"cc":"CD","t":{"self_service":"no"}}
+{"i":"n7769196912","la":0.125343,"lo":29.293288,"cc":"CD","t":{"fuel:diesel":"yes","is_in:health_level10":"Matanda A","is_in:health_level8":"Vungi","name":"Station Jerryson Petroleum"}}
+{"i":"n7769196916","la":0.123101,"lo":29.293517,"cc":"CD","t":{"fuel:diesel":"yes","is_in:health_level10":"Rutsuru","is_in:health_level8":"Matanda","name":"Station Muda oil"}}
+{"i":"n7772370940","la":0.113624,"lo":29.294848,"cc":"CD","t":{"check:date":"2021-09-09","fuel:diesel":"Gazoil","is_in:health_level10":"Lusando A","is_in:health_level8":"Vutetse","name":"Station Ecy oil"}}
+{"i":"n7772370942","la":0.115313,"lo":29.295017,"cc":"CD","t":{"check:date":"2021-09-09","fuel:diesel":"yes","is_in:health_level10":"Kalimbute B","is_in:health_level8":"Vutetse","name":"Station Mico oil"}}
+{"i":"n7772401526","la":0.150287,"lo":29.29348,"cc":"CD","t":{"brand":"Chevron","fuel:diesel":"yes","name":"Station MFS","opening_hours":"Sa-Su 06:00-20:00","operator":"Privée","shop":"no","wheelchair":"no"}}
+{"i":"n7784260026","la":0.106582,"lo":29.294606,"cc":"CD","t":{"check:date":"2021-09-09","fuel:lpg":"yes","is_in:health_level10":"Base","is_in:health_level8":"Vutetse","name":"Station Lubero Business Service"}}
+{"i":"n7784260027","la":0.107345,"lo":29.296602,"cc":"CD","t":{"fuel:lpg":"yes","name":"Station Vuthanga oil"}}
+{"i":"n7784260035","la":0.100798,"lo":29.293187,"cc":"CD","t":{"fuel:lpg":"yes","name":"Station Kihydro 2"}}
+{"i":"n7791704001","la":0.101276,"lo":29.29455,"cc":"CD","t":{"fuel:lpg":"yes","name":"Station Congo Fuel Mao"}}
+{"i":"n7914415020","la":-4.337701,"lo":15.257619,"cc":"CD","t":{"name":"Victoire Business"}}
+{"i":"n7923569579","la":-3.358844,"lo":29.152253,"cc":"CD","t":{"name":"Station pétrolière"}}
+{"i":"n8021165984","la":0.12561,"lo":29.292891,"cc":"CD","t":{"is_in:health_level10":"Beni","is_in:health_level8":"Matanda","name":"Station KAKIN OIL"}}
+{"i":"n8039440344","la":1.532233,"lo":30.254292,"cc":"CD","t":{"name":"Station service Petro Maisha"}}
+{"i":"n8039440350","la":1.528753,"lo":30.255681,"cc":"CD","t":{"name":"Station Pamoja na yesu"}}
+{"i":"n8045217930","la":-4.341446,"lo":15.218947,"cc":"CD","t":{"brand":"TotalEnergies","name":"Mimosas"}}
+{"i":"n8065641972","la":0.105303,"lo":29.293968,"cc":"CD","t":{"check:date":"2021-09-09","is_in:health_level10":"Base","is_in:health_level8":"Vutetse","name":"Station-Service Victoire Oil","operator":"private"}}
+{"i":"n8093859099","la":0.140527,"lo":29.292402,"cc":"CD","t":{"is_in:health_level10":"Kitawite","is_in:health_level8":"Maman Musayi","name":"Station Geryson"}}
+{"i":"n8120771214","la":1.559938,"lo":30.248204,"cc":"CD","t":{"name":"Station Pacific"}}
+{"i":"n8121177796","la":1.543985,"lo":30.25025,"cc":"CD","t":{"description":"essences et mazout","name":"Cobil"}}
+{"i":"n8121215980","la":1.558933,"lo":30.247843,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n8121231458","la":1.559709,"lo":30.247845,"cc":"CD","t":{"description":"essences et mazout","name":"Oriental oil"}}
+{"i":"n8267986280","la":-4.333261,"lo":15.313606,"cc":"CD","t":{"brand":"KMOil","compressed_air":"yes"}}
+{"i":"n8428750929","la":0.128637,"lo":29.293091,"cc":"CD","t":{"is_in:health_level10":"COPHACO","is_in:health_level8":"Vungi","man_made":"pumping_station","name":"Takenga"}}
+{"i":"n8442577720","la":-4.344916,"lo":15.2171,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue CPA","compressed_air":"no","name":"Okapi"}}
+{"i":"n8528821031","la":0.490822,"lo":29.480598,"cc":"CD","t":{"name":"Station Zcheng"}}
+{"i":"n8599351603","la":0.493059,"lo":29.473348,"cc":"CD","t":{"name":"Kal-Mango"}}
+{"i":"n8686224656","la":0.48573,"lo":29.452767,"cc":"CD","t":{"name":"Station Kihydro","opening_hours":"Mo-Su 05:00-00:00"}}
+{"i":"n8820537828","la":-4.413719,"lo":15.381068,"cc":"CD","t":{"addr:street":"2e République","name":"ML Station service"}}
+{"i":"n9074120329","la":0.157413,"lo":29.293114,"cc":"CD","t":{"is_in:health_level10":"Furu","is_in:health_level8":"Vuthique","name":"Station Maman Getu"}}
+{"i":"n9076530617","la":-11.644695,"lo":27.43346,"cc":"CD","t":{"compressed_air":"no","name":"Petrosil","opening_hours":"Mo-Su 06:00-21:00"}}
+{"i":"n9079938961","la":0.154097,"lo":29.293249,"cc":"CD","t":{"fuel:diesel":"yes","name":"Station Mali"}}
+{"i":"n9079938965","la":0.156389,"lo":29.293258,"cc":"CD","t":{"fuel:diesel":"yes","name":"Station Molo"}}
+{"i":"n9084324711","la":0.120252,"lo":29.293344,"cc":"CD","t":{"is_in:health_level10":"Mahero","is_in:health_level8":"Vungi","name":"Mini station"}}
+{"i":"n9087924799","la":0.126445,"lo":29.292799,"cc":"CD","t":{"is_in:health_level10":"Batangi","is_in:health_level8":"Matanda","name":"Station Hydro"}}
+{"i":"n9099208635","la":0.099621,"lo":29.290973,"cc":"CD","t":{"is_in:health_level10":"Vusehi B","is_in:health_level8":"Mondo","name":"Station Oriental Oil"}}
+{"i":"n9158374613","la":0.13258,"lo":29.291715,"cc":"CD","t":{"brand":"Statoil","fuel:diesel":"yes","is_in:health_level8":"Makasi","name":"Station Sylkas"}}
+{"i":"n9161994227","la":0.046697,"lo":18.246432,"cc":"CD","t":{"brand":"Kobil","fuel:diesel":"yes","fuel:lpg":"yes","name":"Kobil","operator":"private","wheelchair":"yes"}}
+{"i":"n9211544617","la":-1.660677,"lo":29.202528,"cc":"CD","t":{"name":"Station"}}
+{"i":"n9266918786","la":0.493162,"lo":29.471899,"cc":"CD","t":{"name":"Station"}}
+{"i":"n9269287569","la":0.503778,"lo":29.476734,"cc":"CD","t":{"name":"station kvh"}}
+{"i":"n9283244899","la":-2.541186,"lo":28.863641,"cc":"CD","t":{}}
+{"i":"n9462460612","la":0.104794,"lo":29.294402,"cc":"CD","t":{"name":"Station Victoire oil service"}}
+{"i":"n9471502083","la":0.127046,"lo":29.293368,"cc":"CD","t":{"name":"Station Service KAMA"}}
+{"i":"n9519044917","la":-2.921801,"lo":18.51591,"cc":"CD","t":{"name":"220212 1er bidon depuso Bokoro"}}
+{"i":"n9519045117","la":-3.186719,"lo":18.766307,"cc":"CD","t":{"name":"220212 3ieme bidon depuis Bokoro"}}
+{"i":"n9519045417","la":-3.288578,"lo":18.931389,"cc":"CD","t":{"name":"120212 4ieme bidón 12 h 15"}}
+{"i":"n9519045418","la":-3.374426,"lo":19.30162,"cc":"CD","t":{"name":"220212 6ieme bidon  6 h 15"}}
+{"i":"n9519516317","la":-3.303118,"lo":19.008201,"cc":"CD","t":{"name":"220219 2ieme chgmt depuis Oshwe"}}
+{"i":"n9635402557","la":-5.850932,"lo":13.053088,"cc":"CD","t":{"name":"Station kuntuala"}}
+{"i":"n9666299426","la":0.496518,"lo":29.474336,"cc":"CD","t":{"name":"Station Jerryson"}}
+{"i":"n9976991396","la":-4.31177,"lo":15.288897,"cc":"CD","t":{"brand":"Total","fuel:GTL_diesel":"yes","fuel:diesel":"yes","name":"Totales Energies","operator":"Station Service"}}
+{"i":"n9977000444","la":-4.39554,"lo":15.307619,"cc":"CD","t":{"name":"Station Triangle"}}
+{"i":"n9977000457","la":-4.41031,"lo":15.289069,"cc":"CD","t":{"brand":"Total","compressed_air":"yes","name":"total energie","opening_hours":"Mo-Su,PH 07:30-20:45"}}
+{"i":"n9977033868","la":-4.357544,"lo":15.323437,"cc":"CD","t":{"brand":"SOGECS","name":"SOGECS KAPELA"}}
+{"i":"n9977033870","la":-4.35806,"lo":15.323182,"cc":"CD","t":{"brand":"ENGEN","name":"ENGEN"}}
+{"i":"n9977033873","la":-4.365563,"lo":15.320885,"cc":"CD","t":{"brand":"TOUT EST VANITE"}}
+{"i":"n9977033874","la":-4.366763,"lo":15.320431,"cc":"CD","t":{"brand":"LOG"}}
+{"i":"n9977038990","la":-4.331541,"lo":15.264124,"cc":"CD","t":{"brand":"Independent","fuel:HGV_diesel":"yes","fuel:diesel":"yes","name":"ENGEN KOMORIKO","operator":"ENGEN","shop":"kiosk"}}
+{"i":"n9977044007","la":-4.346529,"lo":15.302432,"cc":"CD","t":{"brand":"STATION-SERVICE"}}
+{"i":"n9977044012","la":-4.341482,"lo":15.31365,"cc":"CD","t":{"brand":"E.Leclerc","name":"Station Service E.Leclerc"}}
+{"i":"n9977044015","la":-4.339971,"lo":15.313777,"cc":"CD","t":{"brand":"STATION-SERVICE","compressed_air":"yes","opening_hours":"24/7"}}
+{"i":"n9977048917","la":-4.333776,"lo":15.314701,"cc":"CD","t":{"brand":"Cobil","compressed_air":"yes","opening_hours":"Mo-Fr 08:00-18:00"}}
+{"i":"n9977060283","la":-4.332255,"lo":15.314931,"cc":"CD","t":{"brand":"KMOil","compressed_air":"yes","name":"Station Sendwe KMOil","opening_hours":"Mo-Su,PH 09:00-22:00","operator":"KMOil"}}
+{"i":"n10008644781","la":-5.844121,"lo":13.464206,"cc":"CD","t":{"brand":"Independent","name":"COBIL"}}
+{"i":"n10016696194","la":1.564133,"lo":30.248864,"cc":"CD","t":{"name":"Na Ngulu"}}
+{"i":"n10016696195","la":1.564689,"lo":30.248887,"cc":"CD","t":{"name":"M. F. S. Petroleum"}}
+{"i":"n10033174615","la":1.566629,"lo":30.248354,"cc":"CD","t":{"name":"La grâce"}}
+{"i":"n10033174616","la":1.560924,"lo":30.248188,"cc":"CD","t":{"name":"3LX","official_name":"Trilex Petroleum"}}
+{"i":"n10033184824","la":1.52416,"lo":30.257693,"cc":"CD","t":{"name":"Zacosia"}}
+{"i":"n10033184834","la":1.54963,"lo":30.249025,"cc":"CD","t":{}}
+{"i":"n10033184835","la":1.549898,"lo":30.248985,"cc":"CD","t":{}}
+{"i":"n10033184848","la":1.560484,"lo":30.247868,"cc":"CD","t":{"name":"Engen"}}
+{"i":"n10033184849","la":1.561969,"lo":30.248622,"cc":"CD","t":{"name":"DMR"}}
+{"i":"n10075839798","la":1.576338,"lo":30.247754,"cc":"CD","t":{"name":"Station service Peniel"}}
+{"i":"n10313897399","la":1.572725,"lo":30.247515,"cc":"CD","t":{"name":"Station Dieu merci"}}
+{"i":"n10550761824","la":1.573898,"lo":30.247431,"cc":"CD","t":{"name":"Station Pacifique"}}
+{"i":"n10550761825","la":1.572699,"lo":30.247204,"cc":"CD","t":{"name":"Congo pétrole"}}
+{"i":"n10552323536","la":1.573434,"lo":30.247687,"cc":"CD","t":{"name":"Datation service"}}
+{"i":"n10660783646","la":-0.160298,"lo":29.230109,"cc":"CD","t":{"name":"Station Service"}}
+{"i":"n10969838397","la":-4.344062,"lo":15.240367,"cc":"CD","t":{"brand":"TotalEnergies","name":"Totalenergies Ozone"}}
+{"i":"n10983971263","la":-4.322408,"lo":15.328913,"cc":"CD","t":{}}
+{"i":"n11037702894","la":1.544529,"lo":30.250148,"cc":"CD","t":{"name":"Station de service"}}
+{"i":"n11038765235","la":1.543678,"lo":30.25048,"cc":"CD","t":{"name":"Station Jambo"}}
+{"i":"n11365279242","la":1.540385,"lo":30.247453,"cc":"CD","t":{"name":"Station Dieu-merci"}}
+{"i":"n12271228735","la":-5.739672,"lo":14.045782,"cc":"CD","t":{}}
+{"i":"n12384311128","la":-4.374394,"lo":15.318322,"cc":"CD","t":{"name":"KM oil"}}
+{"i":"n12384311129","la":-4.369599,"lo":15.320142,"cc":"CD","t":{"name":"Mwikas oil"}}
+{"i":"n13045908486","la":-11.66444,"lo":27.411932,"cc":"CD","t":{}}
+{"i":"n13103084501","la":-11.6454,"lo":27.439122,"cc":"CD","t":{"name":"Lumia"}}
+{"i":"n13167600201","la":-11.647242,"lo":27.478845,"cc":"CD","t":{"compressed_air":"no","name":"Petro Sil"}}
+{"i":"n13173332134","la":-4.365205,"lo":15.495082,"cc":"CD","t":{"name":"ML Station service"}}
+{"i":"n13330594810","la":-6.454028,"lo":20.792667,"cc":"CD","t":{}}
+{"i":"n13652097302","la":-10.681377,"lo":25.475383,"cc":"CD","t":{}}
+{"i":"n13901980352","la":-2.500037,"lo":28.852311,"cc":"CD","t":{"addr:housenumber":"N007","addr:street":"Avenue de la Poste","name":"Station Ihusi","opening_hours":"24/7","operator":"Ihusi"}}
+{"i":"n13914528644","la":-10.76711,"lo":25.528888,"cc":"CD","t":{"compressed_air":"no"}}
+{"i":"n13914862807","la":-10.780322,"lo":25.576126,"cc":"CD","t":{}}
+{"i":"n13938417363","la":1.933815,"lo":30.046644,"cc":"CD","t":{"name":"Station KSS"}}
+{"i":"n13938417364","la":1.929717,"lo":30.049497,"cc":"CD","t":{"name":"Station Dieu-Merci"}}
+{"i":"n14007258099","la":-5.836896,"lo":13.449796,"cc":"CD","t":{"name":"Station Total"}}
+{"i":"n14227228401","la":-11.649967,"lo":27.480762,"cc":"CD","t":{"name":"ENGEN"}}
+{"i":"n14266795801","la":-4.359503,"lo":15.24126,"cc":"CD","t":{"name":"Station Service CADECO"}}
+{"i":"n14307472587","la":-5.897674,"lo":22.409305,"cc":"CD","t":{"name":"ML Station Services"}}
+{"i":"n14318108733","la":0.512985,"lo":25.172245,"cc":"CD","t":{"name":"Sation"}}
+{"i":"n14318108734","la":0.512718,"lo":25.173313,"cc":"CD","t":{"fuel:diesel":"yes","name":"Sation"}}
+{"i":"w195748206","la":-1.687741,"lo":29.238243,"cc":"CD","t":{"building":"roof","name":"Station service"}}
+{"i":"w195748235","la":-1.687448,"lo":29.237177,"cc":"CD","t":{"building":"yes"}}
+{"i":"w196168010","la":0.511289,"lo":25.19398,"cc":"CD","t":{"building":"yes","name":"COHIDRO"}}
+{"i":"w196168125","la":0.512296,"lo":25.193384,"cc":"CD","t":{"brand":"Shell","building":"yes","name":"shell"}}
+{"i":"w196170688","la":0.515686,"lo":25.194544,"cc":"CD","t":{"building":"yes","name":"Station Engen"}}
+{"i":"w341037532","la":-4.346533,"lo":15.302433,"cc":"CD","t":{"building":"roof","name":"Assossa"}}
+{"i":"w364509097","la":-2.510572,"lo":28.853952,"cc":"CD","t":{"building":"yes"}}
+{"i":"w366130559","la":-11.649088,"lo":27.47169,"cc":"CD","t":{"building":"yes","name":"Station Service - SIL","self_service":"no"}}
+{"i":"w388138960","la":-4.406726,"lo":15.37418,"cc":"CD","t":{"name":"Station ENGEN"}}
+{"i":"w397648834","la":-8.467625,"lo":28.899046,"cc":"CD","t":{"fuel:diesel":"yes","fuel:petrol":"yes","name":"Station Carburant"}}
+{"i":"w421156980","la":-4.394249,"lo":15.385855,"cc":"CD","t":{"building":"commercial","name":"Fina"}}
+{"i":"w429454222","la":-6.42089,"lo":20.792237,"cc":"CD","t":{"name":"GMT Petrole"}}
+{"i":"w439912813","la":-4.394107,"lo":15.332515,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"By Pass","building":"yes","building:condition":"average","building:levels":"1","compressed_air":"yes","is_in:admin_level7":"Lemba","name":"Station Salongo","opening_hours":"Mo-Su,PH 06:30-10:30"}}
+{"i":"w443722065","la":0.145051,"lo":29.2938,"cc":"CD","t":{"check:date":"2021-09-02","is_in:health_level10":"Musayi","is_in:health_level8":"Kyangike","name":"Station Carburant"}}
+{"i":"w450707101","la":-10.621776,"lo":26.319861,"cc":"CD","t":{"building":"yes"}}
+{"i":"w474384631","la":-10.719867,"lo":25.505715,"cc":"CD","t":{"name":"Station Service Groupe SIL","operator":"Groupe SIL"}}
+{"i":"w474398716","la":-10.721438,"lo":25.468181,"cc":"CD","t":{"addr:city":"Kolwezi","addr:street":"Avenue Kajama","name":"Station Service Engen Oil","operator":"Engen Oil"}}
+{"i":"w475080863","la":-10.709846,"lo":25.498977,"cc":"CD","t":{}}
+{"i":"w484222574","la":-4.398,"lo":15.371523,"cc":"CD","t":{"brand":"Cobil","building":"yes","fuel:diesel":"yes","name":"Station Cobil","operator":"Cobil"}}
+{"i":"w487176585","la":-4.398005,"lo":15.375815,"cc":"CD","t":{"building":"yes","name":"Station KM Oil"}}
+{"i":"w536112190","la":-4.347914,"lo":15.292356,"cc":"CD","t":{"name":"Cobil"}}
+{"i":"w536112191","la":-4.347858,"lo":15.292502,"cc":"CD","t":{}}
+{"i":"w536112192","la":-4.348487,"lo":15.291954,"cc":"CD","t":{}}
+{"i":"w536112193","la":-4.3482,"lo":15.291292,"cc":"CD","t":{}}
+{"i":"w536136560","la":-4.337683,"lo":15.304667,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue de la Victoire","building":"yes","compressed_air":"yes","name":"Station Cobil"}}
+{"i":"w547208299","la":-4.320409,"lo":15.317294,"cc":"CD","t":{"brand":"kabambare total","building":"roof","compressed_air":"yes"}}
+{"i":"w587918302","la":0.012665,"lo":18.2205,"cc":"CD","t":{"man_made":"reservoir_covered"}}
+{"i":"w587918303","la":0.012313,"lo":18.220439,"cc":"CD","t":{"man_made":"reservoir_covered"}}
+{"i":"w596520888","la":-4.385595,"lo":15.363068,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Boulevard Lumumba","brand":"Cobil","building":"yes","compressed_air":"no","fuel:Gasoil":"yes","fuel:super":"yes","operator":"Cobil","self_service":"no"}}
+{"i":"w596530410","la":-4.385088,"lo":15.358537,"cc":"CD","t":{"addr:city":"Kinshasa","addr:housenumber":"262","addr:street":"Boulevard Lumumba","building":"commercial","building:condition":"average","building:levels":"1","is_in:admin_level7":"Matete","is_in:admin_level8":"Malemba","name":"Dépôt carburant"}}
+{"i":"w596849567","la":-4.384343,"lo":15.358009,"cc":"CD","t":{"addr:city":"Kinshasa","addr:locality":"matete","addr:street":"Boulevard Lumumba","building":"commercial","building:condition":"good","building:levels":"1","building:material":"concrete","is_in:admin_level7":"Matete","is_in:admin_level8":"Malemba","name":"ENGEN"}}
+{"i":"w598016755","la":-4.379876,"lo":15.340955,"cc":"CD","t":{"building":"industrial","compressed_air":"no","name":"Station Cobil","operator":"Cobil"}}
+{"i":"w598156641","la":-4.391667,"lo":15.3457,"cc":"CD","t":{"building":"yes","building:levels":"1"}}
+{"i":"w599225136","la":-4.390027,"lo":15.345316,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue du Lokoro","brand":"TotalEnergies","building":"yes","building:levels":"1","name":"Station d'Essence Totale"}}
+{"i":"w607102348","la":-8.731096,"lo":25.000092,"cc":"CD","t":{"name":"LPS Station Service"}}
+{"i":"w617424179","la":-4.332307,"lo":15.306046,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue des Huileries","brand":"TotalEnergies","building":"yes","compressed_air":"yes","name":"Station Service Palais du Peuple","not:brand:wikidata":"Q1273376","opening_hours":"Mo-Su,PH 07:00-22:00"}}
+{"i":"w676271965","la":-4.326586,"lo":15.307233,"cc":"CD","t":{"building":"yes","changing_table":"yes","compressed_air":"no","name":"X-Congo","opening_hours":"Mo-Su 07:00-22:00","wheelchair":"limited"}}
+{"i":"w676994609","la":-4.38997,"lo":15.370554,"cc":"CD","t":{"building":"yes","fuel:diesel":"yes","fuel:octane_92":"yes","name":"ML Station Services"}}
+{"i":"w678203054","la":-4.381214,"lo":15.282902,"cc":"CD","t":{"brand":"TotalEnergies","compressed_air":"yes","name":"Total"}}
+{"i":"w678213041","la":-4.431107,"lo":15.258114,"cc":"CD","t":{"brand":"Total","compressed_air":"yes","name":"Total","opening_hours":"Mo-Su,PH 06:00-22:00+"}}
+{"i":"w682077183","la":-4.334382,"lo":15.270136,"cc":"CD","t":{"brand":"Total","building":"yes","compressed_air":"yes","fuel:diesel":"yes","fuel:octane_92":"yes","name":"Station Total OUA"}}
+{"i":"w685678171","la":-5.036283,"lo":18.833225,"cc":"CD","t":{"name":"Sonahydroc kikwit"}}
+{"i":"w700884852","la":-4.396719,"lo":15.369223,"cc":"CD","t":{"brand":"Engen","building":"yes","fuel:diesel":"yes","name":"Station Engen","operator":"Engen"}}
+{"i":"w711726844","la":-4.441316,"lo":15.37782,"cc":"CD","t":{"building":"yes","name":"Station Matota"}}
+{"i":"w729366298","la":-2.520788,"lo":28.855144,"cc":"CD","t":{"building":"yes"}}
+{"i":"w732031386","la":-2.500997,"lo":28.872284,"cc":"CD","t":{"building":"yes","name":"Station Service"}}
+{"i":"w772179331","la":-5.261156,"lo":14.859074,"cc":"CD","t":{"brand":"COBIL","fuel:diesel":"yes","fuel:gasoline":"yes","name":"COBIL Station service","operator":"COBIL","self_service":"no"}}
+{"i":"w791937841","la":-4.322764,"lo":15.278219,"cc":"CD","t":{"building":"roof","compressed_air":"no","name":"PetroCam","opening_hours":"24/7"}}
+{"i":"w831067629","la":-5.822434,"lo":13.457809,"cc":"CD","t":{"addr:housenumber":"18","addr:street":"Avenue de la Poste","brand":"ENGEN","name":"FS Du Port"}}
+{"i":"w889501527","la":-11.591903,"lo":27.498662,"cc":"CD","t":{"building":"yes"}}
+{"i":"w922771225","la":-4.059355,"lo":15.55293,"cc":"CD","t":{"building":"yes"}}
+{"i":"w964021143","la":1.597333,"lo":30.264828,"cc":"CD","t":{"building":"yes"}}
+{"i":"w1040323074","la":-4.37529,"lo":15.344017,"cc":"CD","t":{"brand":"TotalEnergies","building":"yes","compressed_air":"no","name":"TotalEnergies"}}
+{"i":"w1156639774","la":-11.631999,"lo":27.387055,"cc":"CD","t":{"compressed_air":"no","name":"Station Jenny 2","operator":"Privé"}}
+{"i":"w1192811719","la":-4.319213,"lo":15.293488,"cc":"CD","t":{"brand":"Ariana","building":"yes"}}
+{"i":"w1192811750","la":-4.321016,"lo":15.294749,"cc":"CD","t":{"building":"roof","level":"1"}}
+{"i":"w1201064413","la":-4.335197,"lo":15.322139,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue Sendwe","brand":"Total","fuel:Essence":"yes","fuel:Gasoil":"yes","name":"Total Stade","self_service":"no"}}
+{"i":"w1206385428","la":-4.343852,"lo":15.324546,"cc":"CD","t":{"brand":"Engen","fuel:Essence":"yes","fuel:Gasoil":"yes","name":"Engen Kauka","operator":"Engen","self_service":"no"}}
+{"i":"w1206385429","la":-4.343843,"lo":15.324536,"cc":"CD","t":{}}
+{"i":"w1208780969","la":-11.639334,"lo":27.414869,"cc":"CD","t":{"compressed_air":"no","name":"Global OIL"}}
+{"i":"w1208780970","la":-11.638969,"lo":27.414798,"cc":"CD","t":{"compressed_air":"no","name":"Station Jenny 2"}}
+{"i":"w1229068778","la":-4.383514,"lo":15.357412,"cc":"CD","t":{"addr:city":"Kinshasa","addr:locality":"limete","addr:suburb":"salongo"}}
+{"i":"w1352438479","la":-5.264053,"lo":14.852653,"cc":"CD","t":{"name":"FINA"}}
+{"i":"w1365080022","la":-4.540219,"lo":16.311669,"cc":"CD","t":{}}
+{"i":"w1365080023","la":-4.540116,"lo":16.311717,"cc":"CD","t":{}}
+{"i":"w1365080024","la":-4.540287,"lo":16.311753,"cc":"CD","t":{}}
+{"i":"w1371842311","la":-4.330757,"lo":15.320926,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue Luambo Makiadi","building":"yes","name":"KM Oil"}}
+{"i":"w1376467075","la":-4.325431,"lo":15.313128,"cc":"CD","t":{"addr:city":"Kinshasa","addr:street":"Avenue Kasa-Vubu","brand":"TotalEnergies","building":"station","building:levels":"1","compressed_air":"yes","name":"Station Total Service"}}
+{"i":"w1427305131","la":-4.383868,"lo":15.356752,"cc":"CD","t":{}}
+{"i":"w1433628602","la":-4.364245,"lo":15.495475,"cc":"CD","t":{"building":"service","name":"Total Énergie","not:brand:wikidata":"Q154037"}}
+{"i":"w1525212314","la":-2.502133,"lo":28.857905,"cc":"CD","t":{"name":"GPI Fuel Station","shop":"convenience"}}
+{"i":"w1525212327","la":-2.498464,"lo":28.854909,"cc":"CD","t":{"building":"yes"}}
+{"i":"w1561715037","la":-10.772027,"lo":25.538243,"cc":"CD","t":{"name":"ABIGA OIL"}}
+{"i":"w1565756136","la":-10.720958,"lo":25.478455,"cc":"CD","t":{}}
+{"i":"w1565756147","la":-10.720967,"lo":25.470506,"cc":"CD","t":{"addr:city":"KOLWEZI","addr:street":"Avenue Baobab","name":"Mulykap DILALA","operator":"MULYKAP SARL"}}
