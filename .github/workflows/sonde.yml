@@ -1,0 +1,22 @@
+name: sonde (essai de sources de prix)
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "adresses séparées par des espaces"
+        required: true
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Essayer chaque adresse
+        env:
+          URLS: ${{ github.event.inputs.urls }}
+        run: |
+          for u in $URLS; do
+            echo "=================== $u"
+            curl -sSL -m 120 -A "Mozilla/5.0 Mundoo" -o f.bin -D h.txt -w "code %{http_code} taille %{size_download} temps %{time_total}\n" "$u" || echo "ÉCHEC curl"
+            grep -i "^content-type\|^last-modified\|^access-control" h.txt || true
+            file f.bin; head -c 1500 f.bin | tr -d '\000'; echo; echo "--- fin:"; tail -c 400 f.bin; echo
+          done
