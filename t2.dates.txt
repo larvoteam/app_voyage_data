@@ -1,0 +1,13 @@
+TN : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+TN : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+TN : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+TN : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+TN : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+TN : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+TN 2026-12-08T19:06:49Z : 1 lieux gratuits (https://overpass-api.de/api/interpreter)
+US-MA : https://overpass-api.de/api/interpreter -> HTTP Error 502: Bad Gateway
+US-MA : https://overpass.private.coffee/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+US-MA : https://overpass.kumi.systems/api/interpreter -> Expecting value: line 1 column 1 (char 0)
+US-MA 2026-12-08T19:09:50Z : 8 lieux gratuits (https://overpass-api.de/api/interpreter)
+US-NJ 2026-12-08T19:10:51Z : 1 lieux gratuits (https://overpass-api.de/api/interpreter)
+NZ 2026-12-08T19:11:51Z : 263 lieux gratuits (https://overpass-api.de/api/interpreter)
