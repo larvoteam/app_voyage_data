@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Campings et aires de camping-car gratuits d'un pays par Overpass (OpenStreetMap), découpés exactement à la frontière :
-tourism=camp_site|caravan_site avec fee=no, ou camping sauvage (backcountry=yes, impromptu=yes) sans fee=yes.
+tourism=camp_site|caravan_site avec fee=no seulement (pas de camping sauvage ni de spots improvisés).
 Sortie : une ligne JSON par lieu : {"i": "n123", "la", "lo", "cc": "FR", "t": {étiquettes utiles}}.
 Usage : python3 overpass.py <code ISO du pays, ou d'une subdivision : US-CA> >> camps.jsonl   (date des données écrite sur la sortie d'erreur)"""
 import datetime
@@ -33,8 +33,9 @@ def demande(cc: str) -> dict:
     niveau = "" if cc in SANS_NIVEAU_2 else "[admin_level=2]"
     zone = f'area["ISO3166-2"="{sub}"]' if "-" in sub else f'area["ISO3166-1"="{cc}"]{niveau}'
     T = '["tourism"~"^(camp_site|caravan_site)$"]'
-    q = (f'[out:json][timeout:600];{zone}->.a;(nwr{T}["fee"="no"](area.a);nwr["tourism"="camp_site"]["backcountry"="yes"]["fee"!="yes"](area.a);'
-         f'nwr["tourism"="camp_site"]["impromptu"="yes"]["fee"!="yes"](area.a););out center tags;')
+    # seulement les campings et aires officiellement gratuits (fee=no) ; pas de camping sauvage ni de spots improvisés
+    # (choix de Sebastien, 8 décembre 2026 : ne rien proposer qui puisse être interdit selon les règles locales)
+    q = f'[out:json][timeout:600];{zone}->.a;nwr{T}["fee"="no"](area.a);out center tags;'
     err = None
     for essai in range(12):
         url = SERVEURS[essai % len(SERVEURS)]
