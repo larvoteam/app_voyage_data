@@ -1,0 +1,63 @@
+# Lieux « Pratique » depuis OpenStreetMap (toilettes, distributeurs, pharmacies, eau potable, laveries, Wi-Fi gratuit ; Overpass,
+# découpés aux frontières), pour l'onglet « Pratique » d'« Autour de moi » de l'appli Mundoo (0.84.0).
+# Lancé à la main (onglet Actions -> « Campings gratuits OSM » -> Run workflow) : un fichier par groupe de pays, rangés dans la
+# branche « pratique-brut » (remplacée à chaque fois, sans historique), ensuite découpés en carrés dans le dépôt de l'appli.
+# Données © contributeurs OpenStreetMap, licence ODbL.
+name: Pratique OSM
+on:
+  workflow_dispatch:
+    inputs:
+      lots:
+        description: "Groupes de pays (JSON) : pour ne relancer que certains pays, n'en mettre que ceux-là"
+        required: false
+        default: '[{"lot":"fr","pays":"FR"},{"lot":"de","pays":"DE"},{"lot":"pilote","pays":"NZ PT MA TH"}]'
+permissions:
+  contents: read
+jobs:
+  extraire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include: ${{ fromJSON(inputs.lots) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - name: Extraction
+        run: |
+          set -euo pipefail
+          mkdir -p sortie; touch sortie/pratique.jsonl
+          for cc in ${{ matrix.pays }}; do
+            python3 .github/pratique/overpass.py "$cc" > "sortie/$cc.part" 2>> sortie/dates.txt && cat "sortie/$cc.part" >> sortie/pratique.jsonl || echo "$cc" >> sortie/echecs.txt
+            rm -f "sortie/$cc.part"
+            tail -1 sortie/dates.txt
+            sleep 15
+          done
+          wc -l sortie/pratique.jsonl; if [ -f sortie/echecs.txt ]; then echo "::warning::Pays en échec : $(cat sortie/echecs.txt | tr '\n' ' ')"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pratique-${{ matrix.lot }}
+          path: sortie/
+          retention-days: 7
+  publier:
+    needs: extraire
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: brut
+      - name: Branche pratique-brut
+        run: |
+          set -euo pipefail
+          cd brut
+          for d in pratique-*; do mv "$d/pratique.jsonl" "${d#pratique-}.jsonl"; mv "$d/dates.txt" "${d#pratique-}.dates.txt" || true; mv "$d/echecs.txt" "${d#pratique-}.echecs.txt" 2>/dev/null || true; rmdir "$d" || true; done
+          ls -la; wc -l *.jsonl
+          git init -q -b pratique-brut && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Pratique OSM bruts ($(date -u +%F))"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pratique-brut
