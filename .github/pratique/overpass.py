@@ -27,27 +27,35 @@ SANS_NIVEAU_2 = {"HK", "MO", "RE", "YT", "GP", "MQ", "GF", "PM", "BL", "MF", "NC
                  "BM", "KY", "VG", "TC", "MS", "AI", "FK", "SH", "IO", "CK", "NU", "TK", "NF", "CX", "CC", "EH"}
 
 
-def demande(cc: str) -> dict:
+# une demande par groupe : une seule demande pour tout un pays était refusée par les serveurs (14 déc. 2026)
+GROUPES = [
+    ("toilettes et eau", 'nwr["amenity"~"^(toilets|drinking_water)$"](area.a);nwr["amenity"="fountain"]["drinking_water"="yes"](area.a);'),
+    ("distributeurs", 'nwr["amenity"="atm"](area.a);nwr["amenity"="bank"]["atm"="yes"](area.a);'),
+    ("pharmacies et laveries", 'nwr["amenity"="pharmacy"](area.a);nwr["shop"="laundry"](area.a);'),
+    ("wi-fi", 'nwr["internet_access"~"^(wlan|wifi|yes|public)$"]["internet_access:fee"~"^(no|customers)$"](area.a);'),
+]
+
+
+def demande(cc: str, quoi: str, corps: str) -> dict:
     # « US-CA » : une subdivision (État, province) pour les grands pays ; sinon le pays entier
     sub = TERRITOIRES.get(cc, cc)
     # Hong Kong, Macao (niveau 3 sous la Chine), territoires d'outre-mer français, néerlandais, britanniques, Groenland :
     # pas de frontière de niveau 2 à leur code -> sans admin_level
     niveau = "" if cc in SANS_NIVEAU_2 else "[admin_level=2]"
     zone = f'area["ISO3166-2"="{sub}"]' if "-" in sub else f'area["ISO3166-1"="{cc}"]{niveau}'
-    q = (f'[out:json][timeout:900][maxsize:2000000000];{zone}->.a;('
-         'nwr["amenity"~"^(toilets|atm|pharmacy|drinking_water)$"](area.a);'
-         'nwr["amenity"="bank"]["atm"="yes"](area.a);'
-         'nwr["amenity"="fountain"]["drinking_water"="yes"](area.a);'
-         'nwr["shop"="laundry"](area.a);'
-         'nwr["internet_access"~"^(wlan|wifi|yes|public)$"]["internet_access:fee"~"^(no|customers)$"](area.a);'
-         ');out center tags;')
+    # mêmes limites que les robots Campings et Carburants (au-delà, refus immédiat des serveurs)
+    q = f'[out:json][timeout:600];{zone}->.a;({corps});out center tags;'
     err = None
     for essai in range(12):
         url = SERVEURS[essai % len(SERVEURS)]
         try:
             req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=1000) as r:
-                j = json.load(r)
+            with urllib.request.urlopen(req, timeout=700) as r:
+                brut = r.read()
+            try:
+                j = json.loads(brut)
+            except ValueError:  # page d'erreur (serveur occupé, demande refusée) : on garde le début pour comprendre
+                raise RuntimeError("réponse non JSON : " + brut[:300].decode("utf-8", "replace").replace("\n", " "))
             if "remark" in j and "runtime error" in j["remark"]:
                 raise RuntimeError(j["remark"][:200])
             # certains serveurs ont une base ancienne ou abîmée (Royaume-Uni à 30 stations, Suisse à 0, données de juillet) :
@@ -65,9 +73,9 @@ def demande(cc: str) -> dict:
             return j
         except Exception as e:  # serveur occupé : on essaie le suivant, puis on attend
             err = e
-            print(f"{cc} : {url} -> {e}", file=sys.stderr)
+            print(f"{cc} {quoi} : {url} -> {e}", file=sys.stderr)
             time.sleep(min(20 * (essai + 1), 120))
-    raise SystemExit(f"{cc} : échec ({err})")
+    raise SystemExit(f"{cc} {quoi} : échec ({err})")
 
 
 def genres(t: dict) -> list:
@@ -89,20 +97,27 @@ def genres(t: dict) -> list:
 
 
 def main():
-    cc = sys.argv[1]
-    j = demande(cc)
-    n = 0
-    for o in j.get("elements", []):
-        t = o.get("tags") or {}
-        c = o if "lat" in o else o.get("center")
-        if not c:
-            continue
-        tags = {k: v for k, v in t.items() if k in GARDE}
-        for k in genres(t):
-            print(json.dumps({"i": o["type"][0] + str(o["id"]), "la": round(c["lat"], 6), "lo": round(c["lon"], 6), "cc": cc, "k": k, "t": tags},
-                             ensure_ascii=False, separators=(",", ":")))
-            n += 1
-    print(f"{cc} {(j.get('osm3s') or {}).get('timestamp_osm_base', '')} : {n} lieux pratiques ({j['serveur']})", file=sys.stderr)
+    cc, n, vu, base, serv = sys.argv[1], 0, set(), "", set()
+    for quoi, corps in GROUPES:
+        j = demande(cc, quoi, corps)
+        base = base or (j.get("osm3s") or {}).get("timestamp_osm_base", "")
+        serv.add(j["serveur"])
+        for o in j.get("elements", []):
+            t = o.get("tags") or {}
+            c = o if "lat" in o else o.get("center")
+            if not c:
+                continue
+            tags = {k: v for k, v in t.items() if k in GARDE}
+            for k in genres(t):
+                cle = o["type"][0] + str(o["id"]) + k  # un café avec Wi-Fi et toilettes peut revenir dans deux groupes
+                if cle in vu:
+                    continue
+                vu.add(cle)
+                print(json.dumps({"i": o["type"][0] + str(o["id"]), "la": round(c["lat"], 6), "lo": round(c["lon"], 6), "cc": cc, "k": k, "t": tags},
+                                 ensure_ascii=False, separators=(",", ":")))
+                n += 1
+        time.sleep(5)  # politesse envers les serveurs publics
+    print(f"{cc} {base} : {n} lieux pratiques ({', '.join(sorted(serv))})", file=sys.stderr)
 
 
 if __name__ == "__main__":

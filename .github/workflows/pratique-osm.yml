@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 2
       matrix:
         include: ${{ fromJSON(inputs.lots) }}
     steps:
@@ -33,7 +33,7 @@ jobs:
           for cc in ${{ matrix.pays }}; do
             python3 .github/pratique/overpass.py "$cc" > "sortie/$cc.part" 2>> sortie/dates.txt && cat "sortie/$cc.part" >> sortie/pratique.jsonl || echo "$cc" >> sortie/echecs.txt
             rm -f "sortie/$cc.part"
-            tail -1 sortie/dates.txt
+            grep "^$cc " sortie/dates.txt | tail -8 || true
             sleep 15
           done
           wc -l sortie/pratique.jsonl; if [ -f sortie/echecs.txt ]; then echo "::warning::Pays en échec : $(cat sortie/echecs.txt | tr '\n' ' ')"; fi
