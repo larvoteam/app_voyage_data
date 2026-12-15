@@ -4,6 +4,7 @@ d'« Autour de moi » (appli Mundoo, 0.84.0) : toilettes, distributeurs de bille
 Sortie : une ligne JSON par lieu : {"i": "n123", "la", "lo", "cc": "FR", "k": "t|a|p|e|l|w", "t": {étiquettes utiles}}.
 Un même objet peut donner plusieurs lignes (un café avec Wi-Fi et des toilettes publiques, une banque avec un distributeur…).
 Usage : python3 overpass.py <code ISO du pays, ou d'une subdivision : US-CA> >> pratique.jsonl   (date sur la sortie d'erreur)"""
+import os
 import datetime
 import json
 import sys
@@ -46,7 +47,7 @@ def demande(cc: str, quoi: str, corps: str) -> dict:
     # mêmes limites que les robots Campings et Carburants (au-delà, refus immédiat des serveurs)
     q = f'[out:json][timeout:600];{zone}->.a;({corps});out center tags;'
     err = None
-    for essai in range(12):
+    for essai in range(int(os.environ.get("ESSAIS", "12"))):
         url = SERVEURS[essai % len(SERVEURS)]
         try:
             req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": UA})
@@ -74,7 +75,7 @@ def demande(cc: str, quoi: str, corps: str) -> dict:
         except Exception as e:  # serveur occupé : on essaie le suivant, puis on attend
             err = e
             print(f"{cc} {quoi} : {url} -> {e}", file=sys.stderr)
-            time.sleep(min(20 * (essai + 1), 120))
+            time.sleep(min(30 * (essai + 1), 300))
     raise SystemExit(f"{cc} {quoi} : échec ({err})")
 
 
